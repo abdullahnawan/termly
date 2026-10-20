@@ -1,0 +1,7 @@
+# Vercel builds from source; local build output and deps must not be uploaded.
+node_modules
+.next
+tsconfig.tsbuildinfo
+
+# Not needed by the build.
+tests
