@@ -14,9 +14,11 @@ schema, Termly can eventually say the thing none of them could alone: *your
 ENGG\*2120 midterm is in 9 days and you have missed the same thermo step four
 times.*
 
+**Live at [termly-beige.vercel.app](https://termly-beige.vercel.app)**
+
 > **Status: Phase 1 of 8.** Schema, row-level security, Google sign-in, landing
-> page and waitlist are built and verified locally. Not yet deployed. See
-> [Build status](#build-status).
+> page and waitlist are built and deployed, and the waitlist is verified end to
+> end against production. See [Build status](#build-status).
 
 ## Stack
 
@@ -229,7 +231,7 @@ since it creates and deletes users.
 
 | Phase | Week | Scope | State |
 | --- | --- | --- | --- |
-| 1 | Oct 19–25 | Foundation: schema, RLS, Google sign-in, landing page + waitlist | built; **deployment pending** |
+| 1 | Oct 19–25 | Foundation: schema, RLS, Google sign-in, landing page + waitlist | deployed; **Google sign-in pending** the production origin |
 | 2 | Oct 26–Nov 1 | Syllabus Sync core: PDF upload, AI extraction, review screen, `.ics` feed | not started |
 | 3 | Nov 2–8 | Syllabus Sync polish + private beta | not started |
 | 4 | Nov 9–15 | CheckMyWork core | not started |
@@ -238,13 +240,33 @@ since it creates and deletes users.
 | 7 | Nov 30–Dec 6 | Co-op planning + a second school | not started |
 | 8 | Dec 7–13 | Dashboard, onboarding, delete-my-data, Lighthouse 90+ | not started |
 
-**Verified so far:** 14 schema tests and 25 RLS tests pass against live
-Postgres; `typecheck`, `lint` and `build` are clean; Supabase's security advisor
-reports no warnings. **Not yet verified:** the browser sign-in round trip and
-the waitlist form end to end, which need the app running against the configured
-Google client.
+**Verified:** 14 schema tests and 25 RLS tests pass against live Postgres;
+`typecheck`, `lint` and `build` are clean; Supabase's security advisor reports
+no warnings. Against the deployed site: the waitlist route saves a real row,
+rejects a malformed address with a readable message, treats a duplicate as
+success rather than an error; `/dashboard` 307s to `/login?next=/dashboard`
+while signed out; and `GET /auth/signout` is refused with a 405.
 
-Phase 1 closes when sign-in works on the deployed URL and waitlist emails save.
+**Not yet verified:** the Google sign-in round trip in a browser. It needs
+`https://termly-beige.vercel.app` added to the OAuth client's authorized
+JavaScript origins and `/auth/callback` on that domain added to Supabase's
+redirect list — until both are in, sign-in fails with `redirect_uri_mismatch`.
+
+Phase 1 closes when sign-in works on the deployed URL. Waitlist emails already
+save.
+
+### Deployment
+
+Vercel builds from source with `NEXT_PUBLIC_SUPABASE_URL`,
+`NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`, `SUPABASE_SERVICE_ROLE_KEY` and
+`NEXT_PUBLIC_SITE_URL` configured per environment. The last one is read at
+module load and inlined into the client bundle, so it must be correct *before*
+the build rather than fixed afterwards.
+
+Push-to-deploy is not connected yet: the Vercel GitHub App has no access to the
+repository, so `gitRepository` linking fails with `repo_not_found`. Connect it
+from the project's Settings → Git, or run `vercel git connect`, once the app is
+installed.
 
 ## Notes for anyone running this
 

@@ -3,5 +3,12 @@ node_modules
 .next
 tsconfig.tsbuildinfo
 
+# Secrets. Vercel's own environment variables are the source of truth in a
+# deployment, so uploading these would at best be redundant and at worst would
+# ship a service-role key into the build context.
+.env
+.env.local
+.env.*.local
+
 # Not needed by the build.
 tests
