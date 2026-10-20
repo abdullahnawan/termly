@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+/*
+  Termly's surface is a course outline: graph-paper ground, slate-teal ink,
+  and ochre reserved for exactly one meaning -- assessment load. When ochre
+  appears, something is due or a week is overloaded. Nothing decorative uses
+  it, which is what makes it readable at a glance.
+*/
+
+@theme {
+  --color-paper: #f4f6f3;
+  --color-paper-raised: #fbfcfa;
+  --color-ink: #102a2e;
+  --color-ink-soft: #46605f;
+  --color-ink-faint: #7d9391;
+  --color-rule: #c9d3ce;
+  --color-rule-soft: #e2e8e3;
+
+  /* Load: ochre means weight, a due date, or a crunched week. Only that. */
+  --color-load: #b4791a;
+  --color-load-wash: #f3e6cd;
+
+  /* Ordinary assessment blocks, and links. */
+  --color-cool: #3f6f7a;
+  --color-cool-wash: #dde8ea;
+
+  --font-sans: var(--font-plex), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-plex-condensed), var(--font-plex), sans-serif;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+  }
+
+  body {
+    font-family: var(--font-sans);
+    /* Graph paper, barely there: a 28px grid at 3% ink. Visible as texture,
+       never as pattern. */
+    background-image:
+      linear-gradient(to right, rgba(16, 42, 46, 0.035) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(16, 42, 46, 0.035) 1px, transparent 1px);
+    background-size: 28px 28px;
+  }
+
+  /* Percentages and dates sit in columns throughout, so figures must not
+     reflow as they change. */
+  table,
+  .tnum {
+    font-variant-numeric: tabular-nums;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-cool);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* The one piece of motion on the page: the crunch-week band settles into the
+   term grid once, on load, to point at the thing worth noticing. */
+@keyframes settle-in {
+  from {
+    opacity: 0;
+    transform: scaleX(0.82);
+  }
+  to {
+    opacity: 1;
+    transform: scaleX(1);
+  }
+}
+
+.crunch-band {
+  transform-origin: left center;
+  animation: settle-in 620ms cubic-bezier(0.2, 0.7, 0.2, 1) 420ms both;
+}
