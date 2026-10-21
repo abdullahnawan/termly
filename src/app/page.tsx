@@ -190,8 +190,8 @@ export default function LandingPage() {
       <footer className="border-t border-rule-soft">
         <div className="mx-auto flex max-w-[64rem] flex-col gap-1.5 px-4 py-5 text-[0.8125rem] text-ink-faint sm:flex-row sm:items-center sm:justify-between sm:px-6">
           <p>
-            Being built in the open — Syllabus Sync is next. Nothing here is
-            launched yet.
+            Being built in the open — sign-in and the waitlist are live.
+            Syllabus Sync is next.
           </p>
           <p>Guelph, Ontario</p>
         </div>
