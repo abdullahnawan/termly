@@ -10,11 +10,8 @@ import {
 const UNIQUE_VIOLATION = "23505";
 
 /**
- * Joins the waitlist.
- *
- * `waitlist` has RLS enabled with zero policies, so neither an anonymous nor a
- * signed-in client can touch it directly. This route is the only way in, which
- * is why it uses the service-role client.
+ * The waitlist table has RLS on with no policies, so nothing can write to it
+ * from the browser. This route is the only way in, hence the admin client.
  */
 export async function POST(request: Request) {
   let body: unknown;
@@ -38,13 +35,11 @@ export async function POST(request: Request) {
   const { error } = await admin.from("waitlist").insert({ email, source });
 
   if (error) {
-    // Already signed up. Say so plainly rather than showing a failure: the
-    // address is the user's own, so this reveals nothing they do not know.
+    // Already on the list. It's their own address, so just tell them.
     if (error.code === UNIQUE_VIOLATION) {
       return json({ ok: true, alreadyJoined: true });
     }
-    // Anything else is ours, not theirs. Log it server-side and stay vague in
-    // the response rather than echoing database detail to the browser.
+    // Our problem, not theirs. Log the detail, don't send it to the browser.
     console.error("waitlist insert failed", {
       code: error.code,
       message: error.message,

@@ -1,23 +1,18 @@
 /**
- * Per-model token prices, and the cost arithmetic built on them.
- *
- * Every AI call records what it cost, so these numbers feed both the spend
- * ceiling and the "AI cost per active user" metric. Getting them wrong makes a
- * resume figure wrong, so they live in one table with no duplicates.
- *
- * Rates are USD per million tokens, from Anthropic's published pricing.
- * Re-check them before quoting the metric anywhere public.
+ * USD per million tokens, from Anthropic's pricing page. These feed both the
+ * spending limit and the cost-per-user number, so keep them in one place and
+ * check them against the page before quoting that number anywhere.
  */
 
 export const MODELS = {
-  /** Syllabus extraction: cheap, and the task is structured extraction. */
+  /** Pulling structured fields out of a PDF. Cheap model is plenty. */
   syllabusParse: "claude-haiku-5-5",
-  /** The leak guard's second pass — rules first, this only when needed. */
+  /** Second pass on CheckMyWork output. Rules first, this only if needed. */
   leakGuard: "claude-haiku-5-5",
   /**
-   * CheckMyWork. Provisional: Phase 4 runs the 20-problem eval across
-   * haiku/sonnet/opus and the cheapest model clearing 80% wins. Opus costs
-   * roughly 17x Haiku per check, so this choice dominates the bill.
+   * Not settled. Phase 4 runs the 20-problem set against haiku, sonnet and
+   * opus and the cheapest one over 80% wins. Opus is ~17x haiku per check,
+   * so this single line decides most of the bill.
    */
   checkMyWork: "claude-opus-5-5",
 } as const;
@@ -25,7 +20,7 @@ export const MODELS = {
 type Rate = {
   /** USD per million input tokens. */
   input: number;
-  /** USD per million output tokens. Thinking tokens bill as output. */
+  /** USD per million output tokens. Thinking counts as output. */
   output: number;
   /** USD per million tokens read from the prompt cache. */
   cacheRead: number;
@@ -75,10 +70,8 @@ export type TokenUsage = {
 const PER_MILLION = 1_000_000;
 
 /**
- * What one call cost, in USD.
- *
- * Throws on an unknown model rather than silently costing it at zero: a
- * mispriced call would quietly erode the spend ceiling that depends on this.
+ * What one call cost. Throws on an unknown model instead of returning 0,
+ * because a call priced at nothing quietly eats into the monthly limit.
  */
 export function costOf(model: string, usage: TokenUsage): number {
   const rate = PRICING[model];
@@ -105,8 +98,8 @@ export function costOf(model: string, usage: TokenUsage): number {
       (usage.cacheWriteTokens ?? 0) * rate.cacheWrite) /
     PER_MILLION;
 
-  // ai_usage.cost_usd is numeric(10,6); rounding here keeps what we compare
-  // against the ceiling identical to what the database stores.
+  // cost_usd is numeric(10,6), so round the same way here. Otherwise what we
+  // check against the limit drifts from what's actually in the table.
   return Math.round(usd * 1e6) / 1e6;
 }
 

@@ -7,11 +7,8 @@ import { env } from "@/lib/env";
 import { createClient } from "@/lib/supabase/client";
 
 /**
- * Starts Google OAuth.
- *
- * Google is configured to return to Supabase, which forwards to
- * /auth/callback with a one-time code. `next` rides along so a student who hit
- * a protected page lands back on it after signing in.
+ * Google sends people back to Supabase, which forwards to /auth/callback.
+ * `next` tags along so someone who hit a signed-in page gets back to it.
  */
 export function GoogleSignInButton({ next }: { next?: string }) {
   const [state, setState] = useState<"idle" | "starting" | "failed">("idle");
@@ -29,7 +26,7 @@ export function GoogleSignInButton({ next }: { next?: string }) {
       options: {
         redirectTo: callback.toString(),
         queryParams: {
-          // Students pick the wrong account constantly -- school vs personal.
+          // Always ask which account. School vs personal gets mixed up a lot.
           prompt: "select_account",
         },
       },

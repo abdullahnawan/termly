@@ -4,17 +4,14 @@ type Item = {
   week: number;
   weight: number;
   name: string;
-  /** Exams and midterms carry the weight, so they read in ochre. */
+  /** Midterms and exams, which get the stronger colour. */
   heavy?: boolean;
 };
 
 type Course = { code: string; title: string; items: Item[] };
 
-/**
- * One term as it actually arrives: three courses whose midterms all land in
- * the same week. Nobody plans that -- it is just what three separate PDFs add
- * up to, which is the thing Termly exists to show you in August.
- */
+// Three courses whose midterms all land in week 7. Nobody planned that, it's
+// just what three separate PDFs add up to once you line them up.
 const COURSES: Course[] = [
   {
     code: "ENGG*2120",
@@ -53,7 +50,7 @@ const crunch = COURSES.flatMap((c) =>
 const crunchWeight = crunch.reduce((sum, i) => sum + i.weight, 0);
 
 export function TermGrid() {
-  // Column 1 holds course codes, so week n lives in column n + 1.
+  // First column is the course code, so week n sits in column n + 1.
   const columns = `6.5rem repeat(${WEEKS}, minmax(0, 1fr))`;
 
   return (
@@ -86,7 +83,7 @@ export function TermGrid() {
               </div>
             ))}
 
-            {/* The crunch column, drawn behind the blocks. */}
+            {/* Sits behind the blocks. */}
             <div
               aria-hidden
               className="crunch-band -mx-px rounded-sm bg-load-wash"

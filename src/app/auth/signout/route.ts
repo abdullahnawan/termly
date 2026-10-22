@@ -2,10 +2,8 @@ import { NextResponse } from "next/server";
 
 import { createClient } from "@/lib/supabase/server";
 
-/**
- * POST only. A GET sign-out can be triggered by any image tag or link
- * prefetch pointing at this path, which logs people out by accident.
- */
+// POST only. If this answered GET, a link prefetch or an <img> pointing here
+// would sign people out without them doing anything.
 export async function POST(request: Request) {
   const supabase = await createClient();
 

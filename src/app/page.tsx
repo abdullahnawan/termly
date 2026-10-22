@@ -6,9 +6,8 @@ import { WaitlistForm } from "@/components/WaitlistForm";
 import { getUser } from "@/lib/supabase/server";
 
 /**
- * The landing page is static. Reading the session needs cookies(), which is
- * request-time data, so that one link streams in behind a Suspense boundary
- * rather than making the whole marketing page render per request.
+ * Static page. Checking who's signed in needs cookies(), so that one nav link
+ * streams in separately instead of making the whole page render per request.
  */
 export default function LandingPage() {
   return (
@@ -37,16 +36,16 @@ export default function LandingPage() {
           </h1>
 
           <p className="mt-5 max-w-[56ch] text-[1.0625rem] leading-relaxed text-ink-soft">
-            Upload your course outlines. Termly reads out every assessment, its
-            due date and what it is worth. You check the result, and the term
-            goes into the calendar you already use.
+            Upload your course outlines. Termly pulls out every assessment,
+            when it’s due and what it’s worth. You check it over, then the
+            whole term goes into whatever calendar you already use.
           </p>
 
           <div className="mt-7">
             <WaitlistForm source="hero" />
             <p className="mt-2.5 text-[0.8125rem] text-ink-faint">
-              Built for University of Guelph first. Tell us your school when you
-              sign up.
+              Guelph first. Tell us your school when you sign up and we’ll know
+              where to go next.
             </p>
           </div>
 
@@ -100,9 +99,9 @@ export default function LandingPage() {
           </table>
 
           <p className="mt-3 text-[0.8125rem] leading-relaxed text-ink-soft">
-            Where the outline says “during the exam period” it leaves the date
-            empty rather than inventing one, and nothing reaches your calendar
-            until you have confirmed it.
+            If the outline just says “during the exam period”, it leaves the
+            date blank instead of making one up. Nothing reaches your calendar
+            until you’ve looked at it.
           </p>
         </Feature>
 
@@ -151,10 +150,11 @@ export default function LandingPage() {
           </div>
 
           <p className="mt-3 text-[0.8125rem] leading-relaxed text-ink-soft">
-            Never the full solution — in the prompt, in the response format, and
-            in what you see. That is what makes it safe to use under an academic
-            integrity policy. Every answer shows its confidence and tells you to
-            check with your TA.
+            It won’t give you the answer. That’s enforced in the prompt, in
+            the response format, and by a guard that strips anything past the
+            wrong step, which is what makes it safe to use under an academic
+            integrity policy. Every answer shows how sure it is and tells you
+            to check with your TA.
           </p>
         </Feature>
 
@@ -165,9 +165,9 @@ export default function LandingPage() {
         >
           <PrereqSketch />
           <p className="mt-3 text-[0.8125rem] leading-relaxed text-ink-soft">
-            It flags the course you cannot take because its prerequisite slipped,
-            and the one offered only in a term you will be on a work term — the
-            conflict a degree audit will not catch until it is too late to fix.
+            It catches the course you can’t take because a prereq slipped,
+            and the one that’s only offered in a term you’ll be away on co-op.
+            Those are the ones you find out about too late.
           </p>
         </Feature>
 
@@ -177,9 +177,10 @@ export default function LandingPage() {
             One login, one dataset, so it can connect things up.
           </h2>
           <p className="mt-4 max-w-[58ch] text-[1rem] leading-relaxed text-ink-soft">
-            Because the three share your data, Termly can eventually say the
-            thing none of them could alone: your thermo midterm is in nine days
-            and you have missed the same step four times.
+            Because all three write to the same place, Termly can eventually
+            tell you something none of them could on their own: your thermo
+            midterm is in nine days and you’ve missed the same step four
+            times.
           </p>
           <div className="mt-7">
             <WaitlistForm source="footer" />
@@ -203,7 +204,7 @@ export default function LandingPage() {
 const NAV_LINK =
   "text-cool underline decoration-rule underline-offset-4 hover:decoration-cool";
 
-/** The prerendered fallback, and what a signed-out visitor keeps. */
+/** Shown while the session loads, and kept if nobody's signed in. */
 function SignInLink() {
   return (
     <Link href="/login" className={NAV_LINK}>
@@ -251,7 +252,7 @@ function Feature({
   );
 }
 
-/** Four courses, one of them blocked and one colliding with a work term. */
+/** Four courses, one blocked, one clashing with a work term. */
 function PrereqSketch() {
   return (
     <svg
@@ -286,7 +287,7 @@ function PrereqSketch() {
       <Node x={304} y={82} label="MATH*2270" state="blocked" />
 
       <text x={304} y={128} fontSize="9.5" fill="#b4791a">
-        offered F only — you are on work term
+        fall only, and you&apos;re on co-op
       </text>
     </svg>
   );

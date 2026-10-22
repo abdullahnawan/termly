@@ -3,14 +3,11 @@ import posthog from "posthog-js";
 import { env } from "@/lib/env";
 
 /**
- * Analytics, with the key optional.
+ * With no PostHog key everything here does nothing, so dev and tests don't
+ * send events and call sites don't need to check.
  *
- * Without NEXT_PUBLIC_POSTHOG_KEY every function here is a no-op, so local
- * development and tests never send events and nothing has to be guarded at
- * the call site.
- *
- * Event names live in one place because these numbers end up on a resume:
- * a typo'd event name is a silently wrong metric, which is worse than none.
+ * Event names are all in one object. A typo'd name doesn't error, it just
+ * quietly gives you a wrong number, which is worse than no number.
  */
 
 export const EVENTS = {
@@ -19,7 +16,7 @@ export const EVENTS = {
   signedIn: "signed_in",
   syllabusUploaded: "syllabus_uploaded",
   syllabusParsed: "syllabus_parsed",
-  /** Fired per field the student corrected -- this is extraction accuracy. */
+  /** One per field they had to fix. This is how we measure accuracy. */
   assessmentEdited: "assessment_edited",
   assessmentsConfirmed: "assessments_confirmed",
   calendarFeedCopied: "calendar_feed_copied",
@@ -38,8 +35,7 @@ export function initAnalytics() {
 
   posthog.init(env.NEXT_PUBLIC_POSTHOG_KEY, {
     api_host: env.NEXT_PUBLIC_POSTHOG_HOST,
-    // Pageviews are captured from the provider so client-side route changes
-    // are counted too, which autocapture alone misses in the App Router.
+    // We send pageviews ourselves. Autocapture misses App Router navigations.
     capture_pageview: false,
     person_profiles: "identified_only",
   });
@@ -56,7 +52,7 @@ export function capturePageview(path: string) {
   posthog.capture("$pageview", { $current_url: path });
 }
 
-/** Called once a student signs in, so their prior anonymous events join up. */
+/** Call on sign-in so their earlier anonymous events get stitched together. */
 export function identify(userId: string, traits?: Record<string, unknown>) {
   if (!started) return;
   posthog.identify(userId, traits);

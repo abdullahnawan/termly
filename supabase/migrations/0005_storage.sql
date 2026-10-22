@@ -1,17 +1,15 @@
--- 0005  storage buckets
---
--- Two private buckets. Every object must be stored under a top-level folder
--- named with the owner's uid:
+-- Two private buckets. Everything goes under a folder named with the owner's
+-- uid:
 --
 --   syllabi/<uid>/<course>/<file>.pdf
 --   checkmywork/<uid>/<attempt>/<n>.jpg
 --
--- The policies compare that first path segment to auth.uid(), so the path is
--- the authorisation boundary. Signed URLs are issued server-side for reads.
+-- The policies check that first folder against auth.uid(), so the path is
+-- what decides access. Reads go through signed URLs from the server.
 --
--- If this file fails with "must be owner of table objects", create the two
--- buckets from the Storage UI and add these four policies there instead: the
--- SQL role is not always granted policy rights on storage.objects.
+-- If this fails with "must be owner of table objects", make the buckets from
+-- the Storage UI and add the policies there. The SQL editor role doesn't
+-- always get policy rights on storage.objects.
 
 insert into storage.buckets (id, name, public, file_size_limit, allowed_mime_types)
 values

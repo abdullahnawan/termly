@@ -1,16 +1,12 @@
 import { z } from "zod";
 
 /**
- * Environment access, validated once at module load.
+ * Checked once, at import. A missing variable should fail the build with
+ * something readable, not turn into a confusing 401 from Supabase later.
  *
- * A missing variable should break the build or the first request with a
- * readable message, not surface later as an opaque 401 from Supabase.
- *
- * Public and server values are deliberately separate. NEXT_PUBLIC_* values are
- * inlined into the browser bundle at build time, so they are referenced as
- * literal `process.env.NEXT_PUBLIC_…` property accesses below — Next replaces
- * those statically and a dynamic lookup would come back undefined in the
- * browser.
+ * The NEXT_PUBLIC_ ones have to be written out as full property accesses
+ * below. Next swaps them in at build time by matching the literal text, so
+ * anything dynamic comes back undefined in the browser.
  */
 
 const publicSchema = z.object({
@@ -46,9 +42,8 @@ function readPublic() {
 export const env = readPublic();
 
 /**
- * The service-role secret. Bypasses row-level security, so it is read through
- * a function that throws if called anywhere a bundle could reach — never
- * exported as a value that could be captured into client code.
+ * Behind a function rather than exported as a value, so it can't get captured
+ * into a client bundle by accident. Throws loudly if it ever runs in a browser.
  */
 export function serviceRoleKey(): string {
   if (typeof window !== "undefined") {

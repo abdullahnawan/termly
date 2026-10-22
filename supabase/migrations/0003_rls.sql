@@ -1,14 +1,12 @@
--- 0003  row-level security
---
--- Every table has RLS enabled, in four patterns:
+-- RLS on everything, in four shapes:
 --
 --   owner read/write  profiles, courses, syllabi, assessments, attempts
 --   owner read-only   ai_usage, usage_daily, calendar_tokens
 --   signed-in read    catalog, prereqs, shared_syllabi
 --   sealed            waitlist
 --
--- Every auth.uid() is written (select auth.uid()). Postgres then evaluates it
--- once per statement as an InitPlan rather than once per row.
+-- auth.uid() is always wrapped as (select auth.uid()). Postgres then works it
+-- out once for the query instead of once for every row.
 
 alter table public.profiles        enable row level security;
 alter table public.courses         enable row level security;
@@ -23,9 +21,9 @@ alter table public.prereqs         enable row level security;
 alter table public.ai_usage        enable row level security;
 alter table public.waitlist        enable row level security;
 
--- ===============================================  owner read/write  profiles
--- No insert policy: the on_auth_user_created trigger (0004) owns creation.
--- No delete policy: deleting the auth user cascades.
+-- profiles -------------------------------------------------------------
+-- No insert policy, the trigger in 0004 makes these. No delete either, that
+-- cascades from auth.users.
 
 create policy "profiles: owner reads"
   on public.profiles for select
@@ -74,11 +72,11 @@ create policy "syllabi: owner deletes"
   on public.syllabi for delete
   using (user_id = (select auth.uid()));
 
--- ============================================  owner read/write  assessments
--- assessments.user_id is trigger-filled from the parent course (0004). The
--- trigger runs BEFORE this WITH CHECK, so attaching an assessment to someone
--- else's course writes the real owner's id and is then rejected here: a client
--- cannot forge ownership even by lying in the payload.
+-- assessments ----------------------------------------------------------
+-- user_id gets filled in by a trigger (0004) from whoever owns the course.
+-- That runs before this WITH CHECK, so pointing an assessment at someone
+-- else's course writes their id and then fails the policy. You can't claim
+-- ownership by lying in the request.
 
 create policy "assessments: owner reads"
   on public.assessments for select
@@ -97,10 +95,9 @@ create policy "assessments: owner deletes"
   on public.assessments for delete
   using (user_id = (select auth.uid()));
 
--- ===============================================  owner read/write  attempts
--- Insert and delete are the student's (delete-my-data). Update is theirs too,
--- but narrowed to the feedback columns by the column grant below, so a student
--- cannot rewrite the AI's verdict and skew the helpful-rate metric.
+-- attempts -------------------------------------------------------------
+-- They can add and delete their own. Update too, but see the column grant
+-- below, which is what stops anyone editing the AI's answer.
 
 create policy "attempts: owner reads"
   on public.attempts for select
@@ -119,40 +116,39 @@ create policy "attempts: owner deletes"
   on public.attempts for delete
   using (user_id = (select auth.uid()));
 
--- RLS cannot restrict columns, so do it with the grant: the only columns a
--- student may write are their own feedback.
+-- RLS can't do columns, so the grant does. Thumbs up and the flag button,
+-- nothing else.
 revoke update on public.attempts from authenticated;
 grant update (helpful, flagged) on public.attempts to authenticated;
 
--- ==============================================  owner read-only  ai_usage
--- Append-only ledger. Writes go through the service-role key. If a student
--- could delete usage rows the daily AI cap would be trivially defeatable.
+-- ai_usage -------------------------------------------------------------
+-- Read-only here, written with the service key. If you could delete your own
+-- rows the daily limit would mean nothing.
 
 create policy "ai_usage: owner reads"
   on public.ai_usage for select
   using (user_id = (select auth.uid()));
 
--- ============================================  owner read-only  usage_daily
--- Same reasoning: the student may see their remaining checks, never reset them.
+-- usage_daily ----------------------------------------------------------
+-- Same idea. You can see how many checks you have left, not change it.
 
 create policy "usage_daily: owner reads"
   on public.usage_daily for select
   using (user_id = (select auth.uid()));
 
--- ========================================  owner read-only  calendar_tokens
--- The student reads their feed URL. Rotation is a server route using the
--- service-role key, so a new token is always cryptographically strong rather
--- than whatever a client chose to write.
+-- calendar_tokens ------------------------------------------------------
+-- Read your own feed URL. Resetting it goes through the server, so the new
+-- token is actually random instead of whatever the client sent.
 
 create policy "calendar_tokens: owner reads"
   on public.calendar_tokens for select
   using (user_id = (select auth.uid()));
 
--- ==============================================  signed-in read  reference
--- Any signed-in student reads these. No client writes: catalog and prereqs
--- come from the seed script, and shared_syllabi is written by a server route
--- that verifies the contributor confirmed that syllabus themselves. Direct
--- inserts would let one student push bad deadlines to a whole class.
+-- reference tables -----------------------------------------------------
+-- Anyone signed in can read. Nobody writes from the browser. catalog and
+-- prereqs come from the seed script; shared_syllabi goes through a route that
+-- checks you actually confirmed that syllabus first. Otherwise one person
+-- could push wrong dates to a whole class.
 
 create policy "catalog: signed-in reads"
   on public.catalog for select
@@ -169,7 +165,6 @@ create policy "shared_syllabi: signed-in reads"
   to authenticated
   using (true);
 
--- ==========================================================  sealed  waitlist
--- RLS enabled with zero policies: no anon or authenticated request gets a row
--- in or out. Only the service-role key, which bypasses RLS, can write it.
--- Deliberately empty.
+-- waitlist -------------------------------------------------------------
+-- RLS on, no policies. Nothing gets in or out except with the service key.
+-- Empty on purpose.

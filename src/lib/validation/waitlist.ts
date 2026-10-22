@@ -1,12 +1,8 @@
 import { z } from "zod";
 
 /**
- * Waitlist signup input.
- *
- * All API input is validated before it reaches the database, the same rule the
- * AI output follows. The email is lowercased and trimmed here so the stored
- * value is canonical; waitlist.email is citext, so the uniqueness check is
- * case-insensitive either way, but normalising keeps what we store tidy.
+ * Lowercased and trimmed before it's stored. The column is citext so the
+ * uniqueness check doesn't care either way, but it keeps the data tidy.
  */
 export const waitlistInputSchema = z.object({
   email: z

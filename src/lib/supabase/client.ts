@@ -3,12 +3,7 @@ import { createBrowserClient } from "@supabase/ssr";
 import { env } from "@/lib/env";
 import type { Database } from "@/types/database";
 
-/**
- * Permission level: the signed-in student, in the browser.
- *
- * Uses the publishable key, so row-level security applies to every query.
- * Safe to import from a client component.
- */
+/** Browser client. Publishable key, so RLS applies to everything it does. */
 export function createClient() {
   return createBrowserClient<Database>(
     env.NEXT_PUBLIC_SUPABASE_URL,

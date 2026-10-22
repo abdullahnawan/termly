@@ -5,33 +5,24 @@ import { createClient, getUser } from "@/lib/supabase/server";
 
 export const metadata = { title: "Your term — Termly" };
 
-/**
- * Every part of this page is the signed-in student's own data, so there is no
- * URL-independent shell worth prerendering. Blocking is the honest choice here
- * rather than wrapping the whole body in a Suspense boundary that would only
- * ever flash.
- */
+// All of this is the signed-in user's own data, so there's no shell worth
+// prerendering. Wrapping it in Suspense would just flash.
 export const instant = false;
 
 /**
- * The dashboard shell.
- *
- * Phase 1 proves the loop: sign in, a profile row exists, and the three
- * features are named but honestly marked as not built. The real dashboard
- * (next 14 days, crunch weeks, recent mistakes) arrives with the features
- * that feed it.
+ * Not much here yet. Once Syllabus Sync lands this becomes the next 14 days,
+ * crunch weeks and recent mistakes.
  */
 export default async function DashboardPage() {
   const user = await getUser();
 
-  // proxy.ts already guards this route; this is the belt to its braces, and it
-  // also narrows the type.
+  // proxy.ts already covers this. Here for the type narrowing, mostly.
   if (!user) redirect("/login?next=/dashboard");
 
   const supabase = await createClient();
 
-  // Reading through the student's own client, so RLS is what scopes this to
-  // their row -- not the filter below.
+  // Their own client, so RLS is what limits this to their row. The .eq() is
+  // just to get a single result.
   const { data: profile } = await supabase
     .from("profiles")
     .select("school, program, daily_ai_cap")
@@ -68,8 +59,8 @@ export default async function DashboardPage() {
           {name ? `Hello, ${name}.` : "Your term"}
         </h1>
         <p className="mt-2.5 max-w-[56ch] text-[0.9375rem] leading-relaxed text-ink-soft">
-          Your account is set up. There is nothing in your term yet because
-          Syllabus Sync is still being built — it is the next thing to land.
+          Account’s set up. Nothing in your term yet, because Syllabus Sync
+          isn’t built. That’s what I’m working on next.
         </p>
 
         <dl className="mt-8 grid max-w-[34rem] grid-cols-[auto_1fr] gap-x-6 gap-y-2 border-t border-rule pt-4 text-[0.875rem]">

@@ -6,21 +6,12 @@ import { env, serviceRoleKey } from "@/lib/env";
 import type { Database } from "@/types/database";
 
 /**
- * Permission level: nobody. BYPASSES ROW-LEVEL SECURITY ENTIRELY.
+ * Service-role client. This skips row-level security, so scope your own
+ * queries by user id. Nothing else will do it for you.
  *
- * The `import "server-only"` above makes pulling this into a client component
- * a build error rather than a leaked secret.
- *
- * Every caller must scope its own query by user id, because the database will
- * not do it here. There are exactly four jobs this client exists for:
- *
- *   1. waitlist inserts        - the table is sealed (RLS on, zero policies)
- *   2. ai_usage / usage_daily  - read-only to students, so the cap holds
- *   3. shared_syllabi writes   - only after verifying the contributor
- *                                confirmed that syllabus themselves
- *   4. the .ics feed           - authenticated by URL token, not by cookie
- *
- * Anything else should use lib/supabase/server.ts and let RLS do the work.
+ * Only four things need it: waitlist inserts, the AI usage tables, publishing
+ * to shared_syllabi, and the .ics feed (which authenticates on a URL token,
+ * not a cookie). For anything else use server.ts and let RLS do its job.
  */
 export function createAdminClient() {
   return createSupabaseClient<Database>(

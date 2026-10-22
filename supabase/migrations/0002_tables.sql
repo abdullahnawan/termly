@@ -1,17 +1,15 @@
--- 0002  tables
--- Twelve tables: the union of the four spec files. Ownership columns are
--- named user_id throughout so every owner-scoped RLS policy is the same shape.
+-- Twelve tables. The owner column is called user_id everywhere so the RLS
+-- policies all come out the same shape.
 
 -- ===========================================================  shared / auth
 
--- One row per auth user, created by a trigger (see 0004) so no code path ever
--- sees a signed-in user without a profile.
+-- Made by a trigger (0004) when the auth user appears, so nothing downstream
+-- has to deal with a signed-in user that has no profile.
 create table public.profiles (
   id             uuid primary key references auth.users (id) on delete cascade,
   school         text,
   program        text,
-  -- Academic/work-term sequence, e.g. {F24:A, W25:A, S25:WT, F25:A}.
-  -- ":A" = academic term, ":WT" = co-op work term. PathPlanner reads this.
+  -- e.g. {F24:A, W25:A, S25:WT}. :A is a school term, :WT a work term.
   term_sequence  text[] not null default '{}',
   daily_ai_cap   integer not null default 10 check (daily_ai_cap >= 0),
   created_at     timestamptz not null default now(),
@@ -54,20 +52,20 @@ create index syllabi_course_id_idx on public.syllabi (course_id);
 create table public.assessments (
   id             uuid primary key default gen_random_uuid(),
   course_id      uuid not null references public.courses (id) on delete cascade,
-  -- Denormalised from courses.user_id and filled by a trigger (0004) so RLS is
-  -- a column compare instead of a per-row subquery through courses.
+  -- Copied from the course by a trigger (0004). Means RLS is a column
+  -- compare instead of a subquery back through courses on every row.
   user_id        uuid not null references auth.users (id) on delete cascade,
   name           text not null,
   type           public.assessment_type not null default 'other',
-  -- Null when the syllabus gave a vague date (Week 7, TBA). Never guessed.
+  -- Null when the outline says something like "Week 7" or "TBA".
   due_at         timestamptz,
-  -- True when due_at carries a real time; false means render as all-day.
+  -- False means show it as all-day.
   has_due_time   boolean not null default false,
   weight_pct     numeric(5, 2) check (weight_pct >= 0 and weight_pct <= 100),
   confidence     numeric(3, 2) check (confidence >= 0 and confidence <= 1),
-  -- The syllabus text each value came from, shown on the review screen.
+  -- The line this came from, shown on the review screen.
   source_quote   text,
-  -- No unconfirmed AI date reaches a calendar; the .ics route filters on this.
+  -- The .ics feed filters on this. Nothing unconfirmed gets out.
   confirmed      boolean not null default false,
   grade_received numeric(5, 2),
   created_at     timestamptz not null default now(),
@@ -79,15 +77,15 @@ create index assessments_course_id_idx on public.assessments (course_id);
 create index assessments_user_confirmed_due_idx
   on public.assessments (user_id, confirmed, due_at);
 
--- Secret, revocable token authenticating the per-user .ics feed. Separate from
--- profiles so Reset link rotates one row and never touches profile data.
+-- The secret in the .ics feed URL. Its own table so resetting the link
+-- touches one row and nothing else.
 create table public.calendar_tokens (
   user_id    uuid primary key references auth.users (id) on delete cascade,
   token      text not null unique,
   created_at timestamptz not null default now()
 );
 
--- Class-sourced deadlines: no user_id, no grades. One row per course offering.
+-- Deadlines shared between classmates. No user_id, no grades.
 create table public.shared_syllabi (
   id                 uuid primary key default gen_random_uuid(),
   school             text not null,
@@ -107,21 +105,21 @@ create table public.attempts (
   user_id          uuid not null references auth.users (id) on delete cascade,
   course_id        uuid references public.courses (id) on delete set null,
   topic            text,
-  -- 1-3 photos: the question and the student's work.
+  -- 1 to 3 photos: the question, and their working.
   image_paths      text[] not null default '{}',
   question_text    text,
   verdict          public.cmw_verdict not null,
-  -- Index into the steps the model read back; null unless verdict=error_found.
+  -- Points into the steps it read back. Null unless something was wrong.
   wrong_step_index integer,
   wrong_step_text  text,
   explanation      text,
   hint             text,
-  -- Short label such as sign-error or unit-conversion. Powers weak-spots.
+  -- Short label like sign-error or unit-conversion.
   mistake_tag      text,
   confidence       numeric(3, 2) check (confidence >= 0 and confidence <= 1),
   helpful          boolean,          -- null until the student votes
   flagged          boolean not null default false,
-  -- Set when the leak guard had to cut a solution out of the response.
+  -- True if the guard had to cut a solution out of the response.
   leak_guard_hit   boolean not null default false,
   model            text,
   token_cost       numeric(10, 6),
@@ -133,8 +131,8 @@ create index attempts_user_course_idx on public.attempts (user_id, course_id);
 create index attempts_user_tag_idx on public.attempts (user_id, mistake_tag)
   where verdict = 'error_found';
 
--- Cheap per-day counter so the daily cap is enforced without aggregating
--- ai_usage on every request. ai_usage remains the authoritative cost ledger.
+-- Just a counter, so checking someone's daily limit doesn't mean summing
+-- ai_usage on every request.
 create table public.usage_daily (
   user_id     uuid not null references auth.users (id) on delete cascade,
   day         date not null default current_date,
@@ -163,13 +161,13 @@ create table public.prereqs (
   school       text not null,
   course_code  text not null,
   kind         public.prereq_kind not null default 'prereq',
-  -- Boolean tree, not flat pairs:
+  -- A tree, not flat pairs, because prereqs read like "A and (B or C)":
   -- {"op":"and","items":["ENGG*1500",{"op":"or","items":["MATH*1200","MATH*1210"]}]}
   expression   jsonb not null,
-  -- Kept beside the tree so a bad parse is always fixable by hand.
+  -- Keep the original text. A bad parse needs something to fix it from.
   raw_text     text not null,
-  -- True when the rule-based parser could not handle the line and the AI
-  -- produced the tree. Surfaced for manual review before it is trusted.
+  -- The parser couldn't handle this one and the AI did it instead. Worth
+  -- a look before trusting it.
   needs_review boolean not null default false,
   unique (school, course_code, kind)
 );
@@ -177,8 +175,8 @@ create index prereqs_school_course_idx on public.prereqs (school, course_code);
 
 -- ==================================================  cost ledger / waitlist
 
--- Append-only. The source for AI cost per active user, so clients may read
--- but never write: a student who could delete rows could defeat the cap.
+-- Append-only. Where the cost-per-user number comes from, and clients can't
+-- write to it: deleting your own rows would get you around the limit.
 create table public.ai_usage (
   id            uuid primary key default gen_random_uuid(),
   user_id       uuid not null references auth.users (id) on delete cascade,
@@ -191,7 +189,7 @@ create table public.ai_usage (
 );
 create index ai_usage_user_created_idx on public.ai_usage (user_id, created_at);
 
--- Pre-launch email capture. RLS on with zero policies (0003): service-role only.
+-- RLS on with no policies (0003), so only the service key gets in.
 create table public.waitlist (
   id         uuid primary key default gen_random_uuid(),
   email      citext not null unique,

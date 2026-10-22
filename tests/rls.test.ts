@@ -4,17 +4,14 @@ import { afterAll, beforeAll, describe, expect, it } from "vitest";
 import type { Database } from "@/types/database";
 
 /**
- * Row-level security, verified against real Postgres.
+ * Makes two throwaway users and has each one try to get at the other's data.
  *
- * Nothing proves RLS works except the database enforcing it, so this is the
- * actual verification of the security model -- the policies in
- * supabase/migrations/0003_rls.sql are only a claim until this passes.
+ * The policies in 0003 are only a claim until Postgres actually enforces
+ * them, which is what this checks. Both users are deleted at the end, so
+ * point it at a dev project rather than anything real.
  *
- * Two throwaway users are created, each tries to reach the other's data, and
- * both are deleted afterwards. Point it at a DEVELOPMENT project.
- *
- * It self-skips unless a URL, a publishable key and a service-role key are all
- * present in .env.local, so `npm test` stays runnable with no database.
+ * Skips itself if the keys aren't in .env.local, so `npm test` still works
+ * with no database around.
  */
 
 const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
@@ -23,7 +20,7 @@ const serviceKey = process.env.SUPABASE_SERVICE_ROLE_KEY;
 
 const configured = Boolean(url && publishableKey && serviceKey);
 
-/** Postgres: insufficient privilege -- a policy or column grant refused. */
+/** Postgres for "you're not allowed to do that". */
 const NOT_PERMITTED = "42501";
 
 type Client = SupabaseClient<Database>;
@@ -84,7 +81,7 @@ describe.skipIf(!configured)("row-level security", () => {
     alice = await makePerson("a");
     bob = await makePerson("b");
 
-    // Alice's own data, written through her own client so RLS allows it.
+    // Written as Alice, so the policies let it through.
     const course = await alice.client
       .from("courses")
       .insert({
@@ -144,7 +141,7 @@ describe.skipIf(!configured)("row-level security", () => {
   });
 
   afterAll(async () => {
-    // Deleting the auth users cascades every row they own.
+    // Deleting the auth user takes everything they own with it.
     for (const person of [alice, bob]) {
       if (person?.id) await admin.auth.admin.deleteUser(person.id);
     }
@@ -161,7 +158,7 @@ describe.skipIf(!configured)("row-level security", () => {
 
     expect(error).toBeNull();
     expect(data?.id).toBe(alice.id);
-    // The default cap, so CheckMyWork has a limit from the first request.
+    // Default cap, so there's a limit from the very first request.
     expect(data?.daily_ai_cap).toBe(10);
   });
 
@@ -173,7 +170,7 @@ describe.skipIf(!configured)("row-level security", () => {
       .single();
 
     expect(error).toBeNull();
-    // Two UUIDs with the dashes stripped.
+    // Two UUIDs, dashes removed.
     expect(data?.token).toMatch(/^[0-9a-f]{64}$/);
   });
 
@@ -233,7 +230,7 @@ describe.skipIf(!configured)("row-level security", () => {
       .eq("id", aliceCourseId)
       .select("id");
 
-    // The row is invisible to Bob, so the update matches nothing.
+    // Bob can't see the row, so there's nothing to update.
     expect(data ?? []).toHaveLength(0);
 
     const check = await alice.client
@@ -257,8 +254,8 @@ describe.skipIf(!configured)("row-level security", () => {
   // ------------------------------------------------- forged ownership attempt
 
   it("stops Bob attaching an assessment to Alice's course", async () => {
-    // The trigger overwrites user_id with the course's real owner before the
-    // RLS check runs, so claiming to be Alice does not help.
+    // The trigger replaces user_id with the course's real owner before the
+    // policy runs, so saying you're Alice gets you nowhere.
     const { error } = await bob.client.from("assessments").insert({
       course_id: aliceCourseId,
       user_id: bob.id,
@@ -294,7 +291,7 @@ describe.skipIf(!configured)("row-level security", () => {
       model: "test",
       cost_usd: 0,
     });
-    // Writable usage rows would make the daily cap defeatable.
+    // If you could write these, the daily limit wouldn't hold.
     expect(error).not.toBeNull();
   });
 
@@ -312,7 +309,7 @@ describe.skipIf(!configured)("row-level security", () => {
       term: "W27",
       assessments_json: [],
     });
-    // Direct inserts would let one student push bad deadlines to a whole class.
+    // Otherwise one person could push wrong dates to a whole class.
     expect(error).not.toBeNull();
   });
 
@@ -351,8 +348,8 @@ describe.skipIf(!configured)("row-level security", () => {
   });
 
   it("stops a student rewriting the AI's verdict on their own attempt", async () => {
-    // Only helpful and flagged are granted, so the helpful-rate metric cannot
-    // be gamed by editing the explanation or the verdict.
+    // Only helpful and flagged are writable. Editing the explanation would
+    // make the helpful-rate number meaningless.
     const { error } = await alice.client
       .from("attempts")
       .update({ explanation: "rewritten by the student" })
@@ -365,7 +362,7 @@ describe.skipIf(!configured)("row-level security", () => {
 
   it("keeps the waitlist unreadable without the service key", async () => {
     const { data, error } = await anon.from("waitlist").select("email");
-    // Zero policies: no rows come back, by policy rather than by filter.
+    // No policies, so nothing comes back. Not because of the filter.
     expect(error ? true : data?.length === 0).toBe(true);
   });
 
@@ -401,7 +398,7 @@ describe.skipIf(!configured)("row-level security", () => {
     const { error } = await bob.client.storage
       .from("syllabi")
       .upload(`${alice.id}/stolen.pdf`, new Blob(["x"], { type: "application/pdf" }));
-    // The first path segment must equal the uploader's own uid.
+    // First folder in the path has to be your own uid.
     expect(error).not.toBeNull();
   });
 });

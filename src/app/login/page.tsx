@@ -6,13 +6,11 @@ import { GoogleSignInButton } from "@/components/GoogleSignInButton";
 export const metadata = { title: "Sign in — Termly" };
 
 /**
- * The shell here is URL-independent, so it prerenders. `next` and `error` come
- * from searchParams, which is request-time data as of Next 16 — reading it in
- * the page body would tie the whole route to one URL, so the promise is passed
- * to a child inside <Suspense> instead.
+ * Everything but the two query params is the same for every visitor, so the
+ * page prerenders and the searchParams promise gets handed to a child inside
+ * Suspense. Reading it up here would tie the whole route to one URL.
  *
- * Signed-in students never reach this page: proxy.ts redirects them to the
- * dashboard first.
+ * Signed-in users never get here; proxy.ts sends them to the dashboard.
  */
 export default function LoginPage(props: PageProps<"/login">) {
   return (
@@ -33,7 +31,7 @@ export default function LoginPage(props: PageProps<"/login">) {
           Sign in to Termly
         </h1>
         <p className="mt-2.5 text-[0.9375rem] leading-relaxed text-ink-soft">
-          Google only, for now. Use the account you want your course calendar
+          Google only for now. Pick the account you want your course calendar
           attached to.
         </p>
 
@@ -42,15 +40,15 @@ export default function LoginPage(props: PageProps<"/login">) {
         </Suspense>
 
         <p className="mt-5 text-[0.8125rem] leading-relaxed text-ink-faint">
-          Termly reads your name and email address. It never reads your mail,
-          your files or your calendar.
+          Termly gets your name and email address, nothing else. It can’t
+          read your mail, your files or your calendar.
         </p>
       </main>
     </div>
   );
 }
 
-/** Rendered while the URL is still being read, and whenever it carries nothing. */
+/** Also the fallback, since a plain /login has neither param. */
 function SignInArea({ next, error }: { next?: string; error?: string }) {
   return (
     <>

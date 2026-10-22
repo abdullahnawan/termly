@@ -4,15 +4,13 @@ import { decideBudget } from "@/lib/ai/budget-policy";
 import { costOf, estimateCost, MODELS, PRICING } from "@/lib/ai/pricing";
 
 /**
- * The spend guards, tested as pure functions.
- *
- * These decide whether real money gets spent, so the edge cases — exactly at
- * the ceiling, one cent over, a zero cap — matter more than the happy path.
+ * These decide whether real money gets spent, so the edges matter more than
+ * the normal case: sitting exactly on the limit, a cent over, a cap of zero.
  */
 
 describe("costOf", () => {
   it("prices a typical syllabus parse at under a cent", () => {
-    // ~10 page PDF in, extracted JSON out.
+    // Ten-page PDF in, extracted JSON out.
     const cost = costOf("claude-haiku-5-5", {
       inputTokens: 20_000,
       outputTokens: 1_500,
@@ -33,7 +31,7 @@ describe("costOf", () => {
     const usage = { inputTokens: 4_200, outputTokens: 2_500 };
     const opus = costOf("claude-opus-5-5", usage);
     const haiku = costOf("claude-haiku-5-5", usage);
-    // The Phase 4 eval exists to find out whether the cheap one is good enough.
+    // Phase 4's eval is there to find out if the cheap one is good enough.
     expect(opus / haiku).toBeGreaterThan(15);
   });
 
@@ -59,7 +57,7 @@ describe("costOf", () => {
       inputTokens: 150_000,
       outputTokens: 1_000,
     });
-    // Not merely more tokens — a higher per-token rate as well.
+    // More tokens and a higher rate, so it should outpace the token ratio.
     expect(over / under).toBeGreaterThan(150_000 / 90_000);
   });
 
@@ -69,7 +67,7 @@ describe("costOf", () => {
       outputTokens: 1_000,
       cacheReadTokens: 60_000,
     });
-    // 120k total prompt is over the 100k band, so output bills at the high rate.
+    // 120k total is over the band, so output bills at the higher rate.
     expect(cost).toBeGreaterThan(
       costOf("claude-haiku-5-5", { inputTokens: 60_000, outputTokens: 1_000 }),
     );
@@ -131,8 +129,8 @@ describe("decideBudget", () => {
   });
 
   it("reports the global ceiling first when both are exhausted", () => {
-    // A student out of checks should not be told to come back tomorrow when
-    // the real problem is that the project is out of money for the month.
+    // Telling someone to come back tomorrow is wrong when the real problem
+    // is that the month's money is gone.
     const decision = decideBudget({
       ...base,
       monthlySpendUsd: 50,
@@ -180,7 +178,7 @@ describe("the budget holds against realistic load", () => {
   it("shows the same load would blow the ceiling on the strong model", () => {
     const perCheck = estimateCost("claude-opus-5-5", 4_200, 2_500);
     const checks = 30 * 5 * 14;
-    // This is the number that makes the ceiling worth having.
+    // This is the number that makes the limit worth having.
     expect(perCheck * checks).toBeGreaterThan(10);
   });
 });

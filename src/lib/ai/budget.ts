@@ -12,18 +12,13 @@ import {
 import { costOf, type TokenUsage } from "./pricing";
 
 /**
- * Spend guards. Nothing may call the Claude API without passing through here.
+ * Nothing calls Claude without going through here first.
  *
- * Two independent ceilings:
+ * Two limits. A monthly dollar cap across everyone, so a loop or a busy week
+ * can't run up a bill. And a per-student daily count, so one person can't eat
+ * the whole month on their own.
  *
- *   GLOBAL   a monthly USD cap across every user, so a bug, a loop or an
- *            enthusiastic class cannot produce a bill nobody agreed to.
- *   PER-USER a daily check count from profiles.daily_ai_cap, so one student
- *            cannot consume the global budget by themselves.
- *
- * The rules live in budget-policy.ts; this module is the I/O around them.
- * Both tables are select-only to clients, so a student sees their numbers and
- * changes none of them.
+ * The rules are in budget-policy.ts. This file is the database side of them.
  */
 
 type AiFeature = Database["public"]["Enums"]["ai_feature"];
@@ -39,11 +34,11 @@ export async function monthlySpendUsd(): Promise<number> {
 }
 
 /**
- * Reserve one check for a user, if both ceilings allow it.
+ * Takes one check off a student's daily allowance if both limits allow it.
  *
- * The daily check is consumed here, BEFORE the API call — a crash between the
- * call and the recording would otherwise hand out a free check. Call
- * `releaseCheck` when the call fails and costs nothing.
+ * Spend it here, before the API call. If we crashed between calling and
+ * recording, the check would come free. Use releaseCheck() if the call fails
+ * and costs nothing.
  */
 export async function reserveCheck(args: {
   userId: string;
@@ -62,8 +57,8 @@ export async function reserveCheck(args: {
 
   const dailyCap = profile?.daily_ai_cap ?? 0;
 
-  // Check the global ceiling before consuming anything, so a blocked month
-  // does not silently burn the student's daily allowance.
+  // Monthly limit first. If we're out of money for the month, don't take a
+  // check off someone for a call that was never going to happen.
   const globalOnly = decideBudget({
     monthlySpendUsd: spend,
     monthlyBudgetUsd: monthlyBudgetUsd(),
@@ -73,7 +68,7 @@ export async function reserveCheck(args: {
   });
   if (!globalOnly.allowed) return globalOnly;
 
-  // Atomic: returns the new count, or -1 when the cap was already reached.
+  // Returns the new count, or -1 if they were already at the cap.
   const { data: consumed, error: consumeError } = await admin.rpc(
     "consume_ai_check",
     { p_user_id: args.userId, p_cap: dailyCap },
@@ -98,12 +93,12 @@ export async function reserveCheck(args: {
   };
 }
 
-/** Hand a reserved check back after a failed call that cost nothing. */
+/** Give a check back when the call failed and cost nothing. */
 export async function releaseCheck(userId: string): Promise<void> {
   const admin = createAdminClient();
   const { error } = await admin.rpc("refund_ai_check", { p_user_id: userId });
   if (error) {
-    // Not fatal: the student loses one check from their daily allowance.
+    // Worst case they're down one check for the day. Not worth failing on.
     console.error("could not refund an AI check", {
       userId,
       error: error.message,
@@ -112,9 +107,9 @@ export async function releaseCheck(userId: string): Promise<void> {
 }
 
 /**
- * Record what a call actually cost. Append-only; this table is the source for
- * the AI-cost-per-user metric and for the ceiling above, so every call that
- * spends money must land here even when the response was unusable.
+ * Log what a call cost. Append-only. The monthly limit and the cost-per-user
+ * number both read this table, so anything that spent money has to land here,
+ * even when the response itself was useless.
  */
 export async function recordUsage(args: {
   userId: string;
@@ -135,8 +130,8 @@ export async function recordUsage(args: {
   });
 
   if (error) {
-    // Never fail the student's request because bookkeeping failed, but make
-    // the gap loud: an unrecorded call is money the ceiling cannot see.
+    // Don't fail someone's request over bookkeeping, but shout about it. A
+    // call we didn't record is money the monthly limit can't see.
     console.error("AI usage went unrecorded", {
       userId: args.userId,
       feature: args.feature,

@@ -1,12 +1,9 @@
 /**
- * The spend-ceiling policy: what the rules are, with no I/O.
- *
- * Kept apart from budget.ts so the rules that decide whether real money is
- * spent are directly unit-testable, rather than reachable only through a
- * server-only module that needs a database to exercise.
+ * The spending rules, with no database calls. Split out from budget.ts so
+ * the bit that decides whether real money gets spent can be tested on its own.
  */
 
-/** Default ceiling when AI_MONTHLY_BUDGET_USD is unset. Deliberately low. */
+/** Used when AI_MONTHLY_BUDGET_USD isn't set. Low on purpose. */
 export const DEFAULT_MONTHLY_BUDGET_USD = 10;
 
 export function monthlyBudgetUsd(): number {
@@ -40,11 +37,10 @@ export const GLOBAL_BUDGET_MESSAGE =
   "the start of next month.";
 
 /**
- * Whether a call may proceed.
+ * Whether a call can go ahead.
  *
- * The global ceiling is evaluated first: a student who is also out of daily
- * checks should be told the project is out of budget, because coming back
- * tomorrow would not help them.
+ * Monthly limit is checked first on purpose. If both have run out, telling
+ * someone to come back tomorrow is wrong, because tomorrow won't help.
  */
 export function decideBudget(input: {
   monthlySpendUsd: number;
@@ -62,8 +58,8 @@ export function decideBudget(input: {
     dailyCap,
   } = input;
 
-  // Compare the projected total, not the current one: a call that would cross
-  // the ceiling must be refused before it is made, not noticed afterwards.
+  // Check where this call would land, not where we are now. Catching it
+  // afterwards means the money is already gone.
   if (monthlySpendUsd + estimatedCostUsd > budget) {
     return {
       allowed: false,

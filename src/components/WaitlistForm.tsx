@@ -29,7 +29,6 @@ export function WaitlistForm({ source }: { source?: string }) {
         body: JSON.stringify({ email, source }),
       });
 
-      // The route's shape is validated on the way in and on the way out.
       const body = waitlistResponseSchema.safeParse(await response.json());
 
       if (!body.success) {

@@ -5,12 +5,8 @@ import { env } from "@/lib/env";
 import type { Database } from "@/types/database";
 
 /**
- * Permission level: the signed-in student, on the server.
- *
- * Still the publishable key, so row-level security applies exactly as it does
- * in the browser. A server component is not a privilege escalation.
- *
- * `cookies()` is async-only as of Next 16, hence the await.
+ * Server-side client, still on the publishable key. Being on the server
+ * doesn't get you extra access; RLS applies the same as in the browser.
  */
 export async function createClient() {
   const cookieStore = await cookies();
@@ -29,9 +25,8 @@ export async function createClient() {
               cookieStore.set(name, value, options);
             }
           } catch {
-            // Writing cookies from a Server Component is not allowed. The
-            // refresh in proxy.ts already keeps the session current, so this
-            // is the expected no-op rather than an error worth surfacing.
+            // Server Components can't set cookies. proxy.ts already refreshes
+            // the session, so there's nothing to do here.
           }
         },
       },
@@ -40,11 +35,10 @@ export async function createClient() {
 }
 
 /**
- * The authenticated user, or null.
+ * The signed-in user, or null.
  *
- * Always getUser(), never getSession(). getSession() returns whatever the
- * cookie claims without verifying it against the auth server, and a cookie is
- * attacker-controlled — it must never be what gates access to data.
+ * getUser() and not getSession(): getSession() just reads the cookie and
+ * believes it. Cookies can be edited, so don't gate anything on one.
  */
 export async function getUser() {
   const supabase = await createClient();

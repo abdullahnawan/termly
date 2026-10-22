@@ -1,10 +1,9 @@
 @import "tailwindcss";
 
 /*
-  Termly's surface is a course outline: graph-paper ground, slate-teal ink,
-  and ochre reserved for exactly one meaning -- assessment load. When ochre
-  appears, something is due or a week is overloaded. Nothing decorative uses
-  it, which is what makes it readable at a glance.
+  Graph paper and ink, because that's what a course outline looks like.
+  Ochre only ever means workload: something due, or a week with too much in
+  it. Nothing decorative uses it, which is what makes it readable at a glance.
 */
 
 @theme {
@@ -16,7 +15,7 @@
   --color-rule: #c9d3ce;
   --color-rule-soft: #e2e8e3;
 
-  /* Load: ochre means weight, a due date, or a crunched week. Only that. */
+  /* Workload only. See above. */
   --color-load: #b4791a;
   --color-load-wash: #f3e6cd;
 
@@ -36,16 +35,14 @@
 
   body {
     font-family: var(--font-sans);
-    /* Graph paper, barely there: a 28px grid at 3% ink. Visible as texture,
-       never as pattern. */
+    /* 28px grid at 3% ink. Should read as texture, not as a pattern. */
     background-image:
       linear-gradient(to right, rgba(16, 42, 46, 0.035) 1px, transparent 1px),
       linear-gradient(to bottom, rgba(16, 42, 46, 0.035) 1px, transparent 1px);
     background-size: 28px 28px;
   }
 
-  /* Percentages and dates sit in columns throughout, so figures must not
-     reflow as they change. */
+  /* Keeps percentages and dates from jittering as they change. */
   table,
   .tnum {
     font-variant-numeric: tabular-nums;
@@ -67,8 +64,7 @@
   }
 }
 
-/* The one piece of motion on the page: the crunch-week band settles into the
-   term grid once, on load, to point at the thing worth noticing. */
+/* Only animation on the page. Runs once, to draw the eye to week 7. */
 @keyframes settle-in {
   from {
     opacity: 0;

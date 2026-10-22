@@ -1,14 +1,11 @@
--- 0004  triggers
---
--- Every function is security definer with an empty search_path, so a rogue
--- schema earlier in a caller's path cannot shadow the objects these touch.
--- Identifiers are therefore fully qualified. (pg_catalog is always implicitly
--- searched, so built-ins like encode and gen_random_uuid resolve unqualified.)
+-- These run as security definer with an empty search_path, so nothing earlier
+-- in a caller's path can shadow what they touch. That's why everything is
+-- schema-qualified. pg_catalog is always searched, so built-ins are fine
+-- unqualified.
 
--- ============================================================  new auth user
--- Creates the profile and the calendar token the moment the auth user appears,
--- so no code path ever sees a signed-in user without a profile and no
--- provisioning logic is needed in the app.
+-- Makes the profile and the calendar token as soon as the auth user exists,
+-- so there's no setup code in the app and no window where a signed-in user
+-- doesn't have a profile.
 
 create or replace function public.handle_new_user()
 returns trigger
@@ -21,8 +18,8 @@ begin
   values (new.id)
   on conflict (id) do nothing;
 
-  -- Two v4 UUIDs with the dashes stripped: 64 hex characters, ~244 bits of
-  -- randomness. Unguessable, and no pgcrypto dependency.
+  -- Two UUIDs with the dashes taken out. 64 hex chars, plenty random, and
+  -- no pgcrypto needed.
   insert into public.calendar_tokens (user_id, token)
   values (
     new.id,
@@ -39,11 +36,9 @@ create trigger on_auth_user_created
   after insert on auth.users
   for each row execute function public.handle_new_user();
 
--- =======================================================  assessment owner
--- Derives assessments.user_id from the parent course instead of trusting the
--- payload. Being a BEFORE trigger, it runs ahead of the RLS WITH CHECK: an
--- insert aimed at another student's course gets that owner's id written here
--- and is then rejected by the policy. Ownership cannot be forged.
+-- Takes user_id from the course rather than believing the request. It's a
+-- BEFORE trigger, so it runs ahead of the RLS check: aim an assessment at
+-- someone else's course and this writes their id, then the policy rejects it.
 
 create or replace function public.set_assessment_user_id()
 returns trigger

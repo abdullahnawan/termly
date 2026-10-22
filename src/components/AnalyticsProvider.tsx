@@ -5,12 +5,7 @@ import { Suspense, useEffect, type ReactNode } from "react";
 
 import { capturePageview, initAnalytics } from "@/lib/analytics/posthog";
 
-/**
- * Starts analytics and records a pageview on every route change.
- *
- * With no PostHog key configured, every call inside is a no-op, so this is
- * safe to mount unconditionally.
- */
+// Fine to mount with no PostHog key; everything inside turns into a no-op.
 function PageviewTracker() {
   const pathname = usePathname();
   const searchParams = useSearchParams();
@@ -30,8 +25,8 @@ function PageviewTracker() {
 export function AnalyticsProvider({ children }: { children: ReactNode }) {
   return (
     <>
-      {/* useSearchParams needs a Suspense boundary or it opts the whole route
-          out of static rendering. */}
+      {/* useSearchParams without a Suspense boundary makes the whole route
+          render per request. */}
       <Suspense fallback={null}>
         <PageviewTracker />
       </Suspense>

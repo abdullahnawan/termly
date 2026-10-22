@@ -17,16 +17,12 @@ function matches(pathname: string, routes: string[]) {
 }
 
 /**
- * Refreshes the Supabase auth cookie and enforces the signed-in boundary.
+ * Refreshes the auth cookie and keeps signed-out users out of the app.
  *
- * Called from src/proxy.ts on every matched request. Two details are easy to
- * get wrong and both silently break sessions:
- *
- *  - The response that carries the refreshed cookies is the one that must be
- *    returned. Building a fresh NextResponse instead drops them and the user
- *    is logged out on the next navigation.
- *  - On a redirect, those cookies have to be copied onto the redirect response
- *    for the same reason.
+ * Careful with the response object here. The refreshed cookies live on the
+ * one `setAll` rebuilt, so that's the one to return. Build a fresh
+ * NextResponse instead and the cookies vanish, and the user gets logged out
+ * on their next click. Same reason redirects have to copy them across.
  */
 export async function updateSession(request: NextRequest) {
   let response = NextResponse.next({ request });
@@ -52,9 +48,7 @@ export async function updateSession(request: NextRequest) {
     },
   );
 
-  // getUser(), not getSession(): this verifies the token with the auth server
-  // rather than trusting the cookie's claims, and it is also what triggers the
-  // refresh whose cookies the setAll above captures.
+  // This call is what actually triggers the refresh that setAll catches.
   const {
     data: { user },
   } = await supabase.auth.getUser();

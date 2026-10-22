@@ -1,6 +1,5 @@
--- 0001  extensions and enumerated types
--- Enums rather than text + check constraints: a bad value fails at the type
--- level, and the allowed set is discoverable from the schema.
+-- Enums instead of text plus a check constraint. A bad value fails on the
+-- type, and you can see what's allowed by looking at the schema.
 
 create extension if not exists citext;      -- case-insensitive waitlist email
 
@@ -18,12 +17,12 @@ create type public.assessment_type as enum (
 create type public.cmw_verdict as enum ('correct', 'error_found', 'unreadable');
 
 -- PathPlanner --------------------------------------------------------------
--- Terms a course is offered in: Fall / Winter / Summer.
+-- Fall, Winter, Summer.
 create type public.term_offering as enum ('F', 'W', 'S');
 
--- A prerequisite row is one of three relationships to its course.
+-- How a prereq row relates to its course.
 create type public.prereq_kind as enum ('prereq', 'coreq', 'restriction');
 
 -- Shared -------------------------------------------------------------------
--- Which feature spent the tokens, for per-feature cost reporting.
+-- Which feature spent the tokens.
 create type public.ai_feature as enum ('syllabus_parse', 'checkmywork', 'prereq_parse', 'leak_guard');
