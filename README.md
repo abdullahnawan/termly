@@ -166,4 +166,4 @@ If vitest says `Cannot find native binding`, npm dropped rolldown's platform bin
 
 ## Security
 
-Found something? Email 1abdullah0awan1@gmail.com rather than opening an issue.
+Found something? Email 1abdullah0awan1@gmail.com
