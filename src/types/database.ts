@@ -460,7 +460,18 @@ export type Database = {
       [_ in never]: never
     }
     Functions: {
-      [_ in never]: never
+      ai_spend_this_month: {
+        Args: Record<PropertyKey, never>
+        Returns: number
+      }
+      consume_ai_check: {
+        Args: { p_user_id: string; p_cap: number }
+        Returns: number
+      }
+      refund_ai_check: {
+        Args: { p_user_id: string }
+        Returns: undefined
+      }
     }
     Enums: {
       ai_feature:

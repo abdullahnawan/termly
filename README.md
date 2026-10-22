@@ -55,6 +55,7 @@ npm run dev
 | `NEXT_PUBLIC_SITE_URL` | `http://localhost:3000` locally, the real origin in production |
 | `NEXT_PUBLIC_POSTHOG_KEY` | optional — analytics is a no-op without it |
 | `ANTHROPIC_API_KEY` | not needed until Phase 2 |
+| `AI_MONTHLY_BUDGET_USD` | hard ceiling on AI spend per month; defaults to 10 |
 
 ### Applying the schema
 
@@ -67,6 +68,7 @@ supabase/migrations/0003_rls.sql
 supabase/migrations/0004_triggers.sql
 supabase/migrations/0005_storage.sql
 supabase/migrations/0006_harden_extension_and_function_grants.sql
+supabase/migrations/0007_ai_budget_guards.sql
 ```
 
 `0005` creates the storage buckets and their policies. If it fails with *must be
@@ -192,9 +194,16 @@ data, so it sets `export const instant = false` and blocks.
 - **CheckMyWork never returns a full solution.** Enforced in the system prompt,
   in the output schema, in a leak guard that strips any final answer or any step
   past the wrong one, and stated in the UI.
-- **Every AI call is capped and costed.** `ai_usage` is the append-only cost
-  ledger; `usage_daily` is the cheap per-day counter that enforces
-  `profiles.daily_ai_cap` without aggregating the ledger per request.
+- **Every AI call is capped and costed, by the database.** Two independent
+  ceilings, both in `supabase/migrations/0007_ai_budget_guards.sql`:
+  `ai_spend_this_month()` enforces a global monthly USD cap
+  (`AI_MONTHLY_BUDGET_USD`) so no bug or busy week can produce a bill nobody
+  agreed to, and `consume_ai_check()` atomically spends one of a student's
+  `profiles.daily_ai_cap` checks so one person cannot exhaust it. The check is
+  consumed *before* the API call, and `refund_ai_check()` returns it when the
+  call fails and costs nothing. All three are revoked from `anon` and
+  `authenticated` — they take a user id, so a public RPC endpoint would let
+  anyone burn another student's quota.
 - **All AI output is validated with Zod** before anything is saved.
 
 ## Commands
