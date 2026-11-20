@@ -57,12 +57,3 @@ export function serviceRoleKey(): string {
   }
   return key;
 }
-
-export function anthropicApiKey(): string {
-  if (typeof window !== "undefined") {
-    throw new Error("anthropicApiKey() was called in the browser.");
-  }
-  const key = process.env.ANTHROPIC_API_KEY;
-  if (!key) throw new Error("ANTHROPIC_API_KEY is not set.");
-  return key;
-}

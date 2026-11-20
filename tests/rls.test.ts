@@ -20,9 +20,6 @@ const serviceKey = process.env.SUPABASE_SERVICE_ROLE_KEY;
 
 const configured = Boolean(url && publishableKey && serviceKey);
 
-/** Postgres for "you're not allowed to do that". */
-const NOT_PERMITTED = "42501";
-
 type Client = SupabaseClient<Database>;
 
 type Person = {
@@ -42,7 +39,6 @@ describe.skipIf(!configured)("row-level security", () => {
   let aliceCourseId: string;
   let aliceSyllabusId: string;
   let aliceAssessmentId: string;
-  let aliceAttemptId: string;
 
   async function makePerson(tag: string): Promise<Person> {
     const email = `rls-${tag}-${Date.now()}-${Math.random()
@@ -123,21 +119,6 @@ describe.skipIf(!configured)("row-level security", () => {
     }
     aliceAssessmentId = assessment.data.id;
 
-    const attempt = await alice.client
-      .from("attempts")
-      .insert({
-        user_id: alice.id,
-        course_id: aliceCourseId,
-        topic: "thermo",
-        verdict: "error_found",
-        wrong_step_index: 1,
-        explanation: "net force is not just gravity",
-        mistake_tag: "missing-force",
-      })
-      .select("id")
-      .single();
-    if (attempt.error) throw new Error(`seed attempt: ${attempt.error.message}`);
-    aliceAttemptId = attempt.data.id;
   });
 
   afterAll(async () => {
@@ -196,14 +177,6 @@ describe.skipIf(!configured)("row-level security", () => {
       .from("assessments")
       .select("id")
       .eq("id", aliceAssessmentId);
-    expect(data).toHaveLength(0);
-  });
-
-  it("hides Alice's attempts from Bob", async () => {
-    const { data } = await bob.client
-      .from("attempts")
-      .select("id, explanation")
-      .eq("id", aliceAttemptId);
     expect(data).toHaveLength(0);
   });
 
@@ -287,9 +260,8 @@ describe.skipIf(!configured)("row-level security", () => {
   it("stops a student writing ai_usage", async () => {
     const { error } = await alice.client.from("ai_usage").insert({
       user_id: alice.id,
-      feature: "checkmywork",
+      feature: "syllabus_parse",
       model: "test",
-      cost_usd: 0,
     });
     // If you could write these, the daily limit wouldn't hold.
     expect(error).not.toBeNull();
@@ -313,49 +285,12 @@ describe.skipIf(!configured)("row-level security", () => {
     expect(error).not.toBeNull();
   });
 
-  it("stops a student writing the course catalog", async () => {
-    const { error } = await alice.client
-      .from("catalog")
-      .insert({ school: "guelph", course_code: "FAKE*9999" });
-    expect(error).not.toBeNull();
-  });
-
-  it("stops a student writing prerequisites", async () => {
-    const { error } = await alice.client.from("prereqs").insert({
-      school: "guelph",
-      course_code: "FAKE*9999",
-      expression: { op: "and", items: [] },
-      raw_text: "none",
-    });
-    expect(error).not.toBeNull();
-  });
-
-  it("lets any signed-in student read the reference tables", async () => {
-    for (const table of ["catalog", "prereqs", "shared_syllabi"] as const) {
-      const { error } = await bob.client.from(table).select("*").limit(1);
-      expect(error, `${table} should be readable`).toBeNull();
-    }
-  });
-
-  // ------------------------------------------------ attempts column grant
-
-  it("lets a student rate their own attempt", async () => {
-    const { error } = await alice.client
-      .from("attempts")
-      .update({ helpful: true, flagged: false })
-      .eq("id", aliceAttemptId);
+  it("lets any signed-in student read the shared syllabi", async () => {
+    const { error } = await bob.client
+      .from("shared_syllabi")
+      .select("*")
+      .limit(1);
     expect(error).toBeNull();
-  });
-
-  it("stops a student rewriting the AI's verdict on their own attempt", async () => {
-    // Only helpful and flagged are writable. Editing the explanation would
-    // make the helpful-rate number meaningless.
-    const { error } = await alice.client
-      .from("attempts")
-      .update({ explanation: "rewritten by the student" })
-      .eq("id", aliceAttemptId);
-
-    expect(error?.code).toBe(NOT_PERMITTED);
   });
 
   // -------------------------------------------------------- sealed waitlist
