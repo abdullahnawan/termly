@@ -81,7 +81,7 @@ export default async function DashboardPage() {
             )}
           </dd>
 
-          <dt className="text-ink-faint">Daily AI checks</dt>
+          <dt className="text-ink-faint">Daily syllabus parses</dt>
           <dd className="tnum text-ink">{profile?.daily_ai_cap ?? 10}</dd>
         </dl>
 
@@ -89,15 +89,7 @@ export default async function DashboardPage() {
           {[
             {
               name: "Syllabus Sync",
-              detail: "Upload an outline, confirm the dates, subscribe to the feed.",
-            },
-            {
-              name: "CheckMyWork",
-              detail: "Photograph your work and find the first wrong step.",
-            },
-            {
-              name: "PathPlanner",
-              detail: "Your degree as a graph, planned around work terms.",
+              detail: "Upload an outline, confirm the dates, and they go in your calendar.",
             },
           ].map((feature) => (
             <li

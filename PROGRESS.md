@@ -1,7 +1,7 @@
 # Termly — progress
 
-Last updated 2026-11-19. Supersedes the 8-phase roadmap in `termly-instructions.md` and the
-"three features" framing in `README.md` — both still describe the old plan and need updating.
+Last updated 2026-11-19. This is the plan of record. `README.md`, `termly-instructions.md` and
+`syllabussync-instructions.md` were rewritten the same day to match it.
 
 ## The plan now
 
@@ -40,9 +40,9 @@ training corpus is the thing most likely to eat the schedule.
 | Landing page, `TermGrid`, waitlist API, sealed `waitlist` table | done | yes |
 | Dashboard shell | done | placeholder |
 | PostHog analytics | done | yes |
-| AI dollar-budget guards (`0007`, `src/lib/ai/*`) | done | **mostly obsolete** — see Decisions |
+| Parse rationing (`consume_ai_check`, `src/lib/ai/limits.ts`) | done | yes — dollars dropped, daily count kept |
 | Vercel hosting, Node pinned | done | yes — plus somewhere to run Python |
-| 34 unit tests passing (verified today) | done | `ai.budget.test.ts` goes with the budget code |
+| 22 unit tests passing (verified today) | done | yes — `ai.limits.test.ts` replaced the budget suite |
 
 ## What's left
 
@@ -135,31 +135,24 @@ to Lighthouse 90+. Tests for the calculator and the week grouping.
 
 ## Decisions waiting on you
 
-1. **The obsolete spend machinery.** `ai_spend_this_month()`, `src/lib/ai/budget.ts`,
-   `pricing.ts`, `syllabi.model`, `syllabi.token_cost` and `tests/ai.budget.test.ts` all exist
-   to meter dollars against an API you are no longer calling. Recommendation: delete the
-   dollar budget, keep `consume_ai_check()` and `daily_ai_cap` as an uploads-per-day limit —
-   self-hosted still means finite compute and someone will upload 500 PDFs. Keep `ai_usage`
-   for latency and accuracy logging instead of cost.
-2. **The three dead tables** — `attempts`, `catalog`, `prereqs`. Harmless if left, but they
-   are in the README's architecture section and in an RLS test. Drop them in a migration?
-3. **Calendar scope.** `calendar.app.created` (own calendar only, safer, easier approval) vs
+Two of these are now settled and written: the dollar-budget machinery is deleted and replaced
+by a per-student daily parse count (`src/lib/ai/limits.ts`, rule split into `limit-policy.ts`),
+and the three dead tables are dropped in `0008` along with the cost columns and
+`ai_spend_this_month()`. `ai_usage` keeps latency and accuracy logging instead of cost.
+Neither has touched a database yet — see Loose ends.
+
+1. **Calendar scope.** `calendar.app.created` (own calendar only, safer, easier approval) vs
    full `calendar.events` (can write into their existing calendar, more to justify).
-4. **How the ML gets written up.** A trained classifier over PDF layout features is real,
+2. **How the ML gets written up.** A trained classifier over PDF layout features is real,
    defensible ML work for a co-op interview — but only if the eval harness and the held-out
    numbers exist. Build `evals/` as if a recruiter will ask what your accuracy is, because one
    will.
 
 ## Loose ends
 
-- `.gitignore` has an uncommitted change (ignores `.claude/`)
-- `README.md` sells three features, a Claude API stack and the old 8-phase roadmap. It is your
-  portfolio piece, so it needs the rewrite most
-- `termly-instructions.md`: Phases 4–7 gone, Claude API no longer the extraction path, and
-  "ask before adding dependencies" now has to cover a Python ML stack. It also points at
-  `syllabus-sync-instructions.md` (the file is `syllabussync-instructions.md`) and gives the
-  project path without `2027 Internship`
-- `syllabussync-instructions.md` still specifies Claude PDF input and lists Google Calendar
-  OAuth as out of scope. Both are now wrong
+- **`0008` has not been run anywhere.** The Supabase project is paused, so the live schema
+  still has the three dead tables and the cost columns, and `tests/rls.test.ts` as written
+  would fail against it. Unpause the project, apply `0008`, then `npm run test:rls`. It is
+  irreversible and drops a storage bucket, so read it once more before you run it
 - No screenshots in the README
 - `npm audit`: 5 highs, all lint-time `braces` via `eslint-config-next`, left alone on purpose

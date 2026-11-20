@@ -105,82 +105,15 @@ export default function LandingPage() {
           </p>
         </Feature>
 
-        {/* --------------------------------------------------- checkmywork */}
-        <Feature
-          name="CheckMyWork"
-          lede="Photograph a problem you have already worked through. Termly finds the first step that goes wrong."
-        >
-          <ol className="space-y-0 text-[0.875rem]">
-            {[
-              { step: "ΣF = ma", state: "ok" as const },
-              { step: "a = 9.8 / 2", state: "wrong" as const },
-              { step: "—", state: "stopped" as const },
-            ].map((row, i) => (
-              <li
-                key={i}
-                className={`flex gap-3 border-l-2 py-2 pl-3 ${
-                  row.state === "wrong"
-                    ? "border-load bg-load-wash/50"
-                    : "border-rule-soft"
-                }`}
-              >
-                <span className="tnum pt-px text-[0.75rem] text-ink-faint">
-                  {i + 1}
-                </span>
-                {row.state === "stopped" ? (
-                  <span className="text-ink-faint">
-                    Termly stops here. It will not finish the problem for you.
-                  </span>
-                ) : (
-                  <span className={row.state === "wrong" ? "text-ink" : "text-ink-soft"}>
-                    {row.step}
-                  </span>
-                )}
-              </li>
-            ))}
-          </ol>
-
-          <div className="mt-3 border-l-2 border-load bg-load-wash/50 py-2 pl-3 text-[0.875rem]">
-            <p className="text-ink">
-              You divided by mass, but the net force here is not just gravity.
-            </p>
-            <p className="mt-1 text-ink-soft">
-              Redraw the free-body diagram and include friction.
-            </p>
-          </div>
-
-          <p className="mt-3 text-[0.8125rem] leading-relaxed text-ink-soft">
-            It won’t give you the answer. That’s enforced in the prompt, in
-            the response format, and by a guard that strips anything past the
-            wrong step, which is what makes it safe to use under an academic
-            integrity policy. Every answer shows how sure it is and tells you
-            to check with your TA.
-          </p>
-        </Feature>
-
-        {/* ---------------------------------------------------- pathplanner */}
-        <Feature
-          name="PathPlanner"
-          lede="Your degree as a prerequisite graph, planned around co-op work terms."
-        >
-          <PrereqSketch />
-          <p className="mt-3 text-[0.8125rem] leading-relaxed text-ink-soft">
-            It catches the course you can’t take because a prereq slipped,
-            and the one that’s only offered in a term you’ll be away on co-op.
-            Those are the ones you find out about too late.
-          </p>
-        </Feature>
-
         {/* --------------------------------------------------------- closing */}
         <section className="border-t border-rule py-12 sm:py-16">
           <h2 className="max-w-[30ch] font-display text-[1.5rem] font-semibold leading-tight text-ink sm:text-[1.875rem]">
-            One login, one dataset, so it can connect things up.
+            It goes in the calendar you already use.
           </h2>
           <p className="mt-4 max-w-[58ch] text-[1rem] leading-relaxed text-ink-soft">
-            Because all three write to the same place, Termly can eventually
-            tell you something none of them could on their own: your thermo
-            midterm is in nine days and you’ve missed the same step four
-            times.
+            Once you’ve confirmed the table, every deadline is written into
+            your Google Calendar — or handed to you as a feed URL for Outlook
+            and Apple. Set up once, in the place you already check.
           </p>
           <div className="mt-7">
             <WaitlistForm source="footer" />
@@ -249,100 +182,5 @@ function Feature({
         </div>
       </div>
     </section>
-  );
-}
-
-/** Four courses, one blocked, one clashing with a work term. */
-function PrereqSketch() {
-  return (
-    <svg
-      viewBox="0 0 440 150"
-      className="h-auto w-full"
-      role="img"
-      aria-label="ENGG*1500 unlocks ENGG*2120, which unlocks ENGG*3240. MATH*2270 is only offered in a term spent on work term."
-    >
-      <defs>
-        <marker
-          id="arrow"
-          viewBox="0 0 8 8"
-          refX="7"
-          refY="4"
-          markerWidth="7"
-          markerHeight="7"
-          orient="auto"
-        >
-          <path d="M0,1 L7,4 L0,7 Z" fill="#7d9391" />
-        </marker>
-      </defs>
-
-      <g stroke="#7d9391" strokeWidth="1.25" markerEnd="url(#arrow)" fill="none">
-        <path d="M96,36 H146" />
-        <path d="M250,36 H300" />
-        <path d="M173,56 V96 H300" />
-      </g>
-
-      <Node x={8} y={22} label="ENGG*1500" state="done" />
-      <Node x={150} y={22} label="ENGG*2120" state="now" />
-      <Node x={304} y={22} label="ENGG*3240" state="open" />
-      <Node x={304} y={82} label="MATH*2270" state="blocked" />
-
-      <text x={304} y={128} fontSize="9.5" fill="#b4791a">
-        fall only, and you&apos;re on co-op
-      </text>
-    </svg>
-  );
-}
-
-function Node({
-  x,
-  y,
-  label,
-  state,
-}: {
-  x: number;
-  y: number;
-  label: string;
-  state: "done" | "now" | "open" | "blocked";
-}) {
-  const fill = {
-    done: "#dde8ea",
-    now: "#3f6f7a",
-    open: "#fbfcfa",
-    blocked: "#f3e6cd",
-  }[state];
-
-  const stroke = {
-    done: "#3f6f7a",
-    now: "#3f6f7a",
-    open: "#c9d3ce",
-    blocked: "#b4791a",
-  }[state];
-
-  const text = state === "now" ? "#f4f6f3" : "#102a2e";
-
-  return (
-    <g>
-      <rect
-        x={x}
-        y={y}
-        width={88}
-        height={28}
-        rx={2}
-        fill={fill}
-        stroke={stroke}
-        strokeWidth={1.25}
-        strokeDasharray={state === "open" ? "3 2" : undefined}
-      />
-      <text
-        x={x + 44}
-        y={y + 18}
-        fontSize="10.5"
-        textAnchor="middle"
-        fill={text}
-        fontWeight={state === "now" ? 600 : 400}
-      >
-        {label}
-      </text>
-    </g>
   );
 }
