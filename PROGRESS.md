@@ -1,7 +1,8 @@
 # Termly — progress
 
-Last updated 2026-11-21. This is the plan of record. `README.md`, `termly-instructions.md` and
-`syllabussync-instructions.md` were rewritten on 2026-11-19 to match it.
+Last updated 2026-11-21 (shared lookup + parse-on-miss). This is the plan of record.
+`README.md`, `termly-instructions.md` and `syllabussync-instructions.md` were rewritten
+on 2026-11-19 to match the one-feature scope.
 
 ## The plan now
 
@@ -83,8 +84,9 @@ important, not less — it is the thing standing between a misread date and a mi
 
 - [x] Onboarding: school + term into `profiles`
 - [x] Upload: drag-and-drop and mobile camera into Supabase Storage, row in `syllabi`
-- [ ] `shared_syllabi` lookup **before** parsing. Now a headline path, not a nicety: a
-      classmate-confirmed import costs zero compute and is more accurate than any parse
+- [x] `shared_syllabi` lookup **before** parsing. Now a headline path, not a nicety: a
+      classmate-confirmed import costs zero compute and is more accurate than any parse.
+      Miss path runs the local `rules-1` baseline and stores `raw_ai_json` as `parsed`.
 - [ ] Review screen: editable table, low-confidence fields highlighted, weight-sum flag,
       vague dates (`Week 7`, `TBA`) left null rather than guessed, "Confirm" sets
       `assessments.confirmed` and the course to `in_progress`

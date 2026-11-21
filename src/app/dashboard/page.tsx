@@ -18,7 +18,7 @@ export const instant = false;
 function statusLabel(status: string): string {
   switch (status) {
     case "pending":
-      return "uploaded";
+      return "ready to read";
     case "parsed":
       return "needs review";
     case "failed":
@@ -179,7 +179,17 @@ export default async function DashboardPage() {
                       )}
                     </div>
                     <span className="shrink-0 text-[0.8125rem] text-ink-faint">
-                      {statusLabel(row.parse_status)}
+                      {row.parse_status === "pending" ||
+                      row.parse_status === "failed" ? (
+                        <Link
+                          href={`/syllabus/${row.id}`}
+                          className="text-cool underline decoration-rule underline-offset-4 hover:decoration-cool"
+                        >
+                          {statusLabel(row.parse_status)}
+                        </Link>
+                      ) : (
+                        statusLabel(row.parse_status)
+                      )}
                     </span>
                   </li>
                 );

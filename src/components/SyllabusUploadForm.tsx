@@ -107,7 +107,7 @@ export function SyllabusUploadForm() {
       course_code: result.courseCode,
       syllabus_id: result.syllabusId,
     });
-    router.replace("/dashboard");
+    router.replace(`/syllabus/${result.syllabusId}`);
     router.refresh();
   }
 
