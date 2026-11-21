@@ -90,7 +90,7 @@ important, not less — it is the thing standing between a misread date and a mi
 - [x] Review screen: editable table, low-confidence fields highlighted, weight-sum flag,
       vague dates (`Week 7`, `TBA`) left null rather than guessed, "Confirm" sets
       `assessments.confirmed` and the course to `in_progress`
-- [ ] Upsert the cleaned list into `shared_syllabi`, with the `confirmed_by_count` rule
+- [x] Upsert the cleaned list into `shared_syllabi`, with the `confirmed_by_count` rule
 - [ ] **Feed corrections back as labels.** Every edit on the review screen is a labelled
       example of something the parser got wrong. Store the before/after and this becomes the
       training set that keeps improving without you collecting another PDF

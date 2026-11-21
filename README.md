@@ -32,7 +32,7 @@ Two things worth knowing about the design:
 
 Termly used to be three features: this one, a work-checker and a degree planner. Cutting the other two was the best decision in the project — one thing that works beats three that half-work. The scope cut and what's left is in [PROGRESS.md](PROGRESS.md).
 
-**Status:** Phase 1 is live. Phase 2 extraction is measured on 150 University of Guelph outlines: 99.8% of fields correct on 20 held-out syllabi. Onboarding through review/confirm are in. Shared upsert and correction labels finish Phase 3.
+**Status:** Phase 1 is live. Phase 2 extraction is measured on 150 University of Guelph outlines: 99.8% of fields correct on 20 held-out syllabi. Onboarding through confirm and shared upsert are in. Correction labels finish Phase 3.
 
 ## Stack
 
@@ -155,7 +155,7 @@ Parsing one file: `parser/.venv/Scripts/python -m parser.baseline path.pdf` afte
 | --- | --- | --- |
 | 1 | Schema, RLS, Google sign-in, landing page, waitlist | done |
 | 2 | Extraction: 150 Guelph outlines, rules baseline, eval harness | done — 99.8% of fields on 20 held out |
-| 3 | Upload, classmate-confirmed import, review screen, confirm | review done; shared upsert + labels next |
+| 3 | Upload, classmate-confirmed import, review screen, confirm | upsert done; correction labels next |
 | 4 | Google Calendar write path, `.ics` fallback, OAuth verification | |
 | 5 | Grade calculator, crunch-week warnings, dashboard, delete-my-data, mobile polish | |
 

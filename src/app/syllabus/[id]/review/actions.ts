@@ -1,6 +1,7 @@
 "use server";
 
 import { dueFields, reviewInputSchema } from "@/lib/review";
+import { upsertSharedOnConfirm } from "@/lib/shared-syllabi-write";
 import { createClient, getUser } from "@/lib/supabase/server";
 import {
   parsedSyllabusSchema,
@@ -32,6 +33,13 @@ export async function confirmSyllabusReview(
   }
 
   const supabase = await createClient();
+  const { data: profile } = await supabase
+    .from("profiles")
+    .select("school")
+    .eq("id", user.id)
+    .maybeSingle();
+  if (!profile?.school) return { error: "Pick your school and term first." };
+
   const { data: syllabus, error } = await supabase
     .from("syllabi")
     .select("id, parse_status, raw_ai_json, course_id, courses(course_code, term, title)")
@@ -115,6 +123,18 @@ export async function confirmSyllabusReview(
 
   if (syllabusUpdate.error) {
     return { error: "Assessments saved, but the syllabus status didn't update." };
+  }
+
+  try {
+    await upsertSharedOnConfirm({
+      school: profile.school,
+      courseCode: course.course_code,
+      term: course.term,
+      assessments: edited.data.assessments,
+    });
+  } catch (shareError) {
+    // Confirm already stuck for this student; sharing is best-effort for classmates.
+    console.error("shared_syllabi upsert failed", shareError);
   }
 
   return { ok: true };

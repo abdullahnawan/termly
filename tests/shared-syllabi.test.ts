@@ -1,6 +1,9 @@
 import { describe, expect, it } from "vitest";
 
-import { sharedAssessmentsSchema } from "@/lib/shared-syllabi";
+import {
+  sharedAssessmentsMatch,
+  sharedAssessmentsSchema,
+} from "@/lib/shared-syllabi";
 import { parsedSyllabusSchema } from "@/lib/validation/parser";
 
 const assessments = [
@@ -49,5 +52,23 @@ describe("shared import shape", () => {
       expect(built.data.model).toBe("shared");
       expect(built.data.assessments).toHaveLength(2);
     }
+  });
+});
+
+describe("sharedAssessmentsMatch", () => {
+  it("treats the same deadlines as a match even when quotes differ", () => {
+    const other = assessments.map((row) => ({
+      ...row,
+      source_quote: "different quote",
+      confidence: 0.5,
+    }));
+    expect(sharedAssessmentsMatch(assessments, other)).toBe(true);
+  });
+
+  it("detects a changed weight", () => {
+    const other = assessments.map((row, index) =>
+      index === 0 ? { ...row, weight_pct: 99 } : row,
+    );
+    expect(sharedAssessmentsMatch(assessments, other)).toBe(false);
   });
 });

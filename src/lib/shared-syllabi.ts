@@ -19,9 +19,28 @@ export type SharedMatch = {
 
 type Supabase = SupabaseClient<Database>;
 
+/** Compare the fields that matter for "same deadlines", not quotes or confidence. */
+export function sharedAssessmentsMatch(
+  a: SharedAssessments,
+  b: SharedAssessments,
+): boolean {
+  if (a.length !== b.length) return false;
+  const key = (row: SharedAssessments[number]) =>
+    [
+      row.name.trim().toLowerCase(),
+      row.type,
+      row.due_date ?? "",
+      row.due_time ?? "",
+      row.weight_pct ?? "",
+    ].join("|");
+  const left = [...a].map(key).sort();
+  const right = [...b].map(key).sort();
+  return left.every((value, index) => value === right[index]);
+}
+
 /**
  * Classmate-confirmed outline for this school + course + term, or null.
- * Readable by any signed-in user (RLS). Never writes here.
+ * Readable by any signed-in user (RLS).
  */
 export async function findSharedSyllabus(
   supabase: Supabase,
