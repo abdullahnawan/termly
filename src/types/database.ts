@@ -273,6 +273,44 @@ export type Database = {
         }
         Relationships: []
       }
+      parse_corrections: {
+        Row: {
+          after_json: Json | null
+          before_json: Json | null
+          created_at: string
+          id: string
+          model: string | null
+          syllabus_id: string
+          user_id: string
+        }
+        Insert: {
+          after_json?: Json | null
+          before_json?: Json | null
+          created_at?: string
+          id?: string
+          model?: string | null
+          syllabus_id: string
+          user_id: string
+        }
+        Update: {
+          after_json?: Json | null
+          before_json?: Json | null
+          created_at?: string
+          id?: string
+          model?: string | null
+          syllabus_id?: string
+          user_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "parse_corrections_syllabus_id_fkey"
+            columns: ["syllabus_id"]
+            isOneToOne: false
+            referencedRelation: "syllabi"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
       prereqs: {
         Row: {
           course_code: string

@@ -1,6 +1,6 @@
 # Termly — progress
 
-Last updated 2026-11-21 (shared lookup + parse-on-miss). This is the plan of record.
+Last updated 2026-11-21 (Phase 3 complete). This is the plan of record.
 `README.md`, `termly-instructions.md` and `syllabussync-instructions.md` were rewritten
 on 2026-11-19 to match the one-feature scope.
 
@@ -91,9 +91,10 @@ important, not less — it is the thing standing between a misread date and a mi
       vague dates (`Week 7`, `TBA`) left null rather than guessed, "Confirm" sets
       `assessments.confirmed` and the course to `in_progress`
 - [x] Upsert the cleaned list into `shared_syllabi`, with the `confirmed_by_count` rule
-- [ ] **Feed corrections back as labels.** Every edit on the review screen is a labelled
-      example of something the parser got wrong. Store the before/after and this becomes the
-      training set that keeps improving without you collecting another PDF
+- [x] **Feed corrections back as labels.** Every edit on the review screen is a labelled
+      example of something the parser got wrong. Store the before/after in
+      `parse_corrections` and this becomes the training set that keeps improving without
+      you collecting another PDF
 
 ### Phase 4 — Google Calendar
 

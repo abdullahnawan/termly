@@ -1,5 +1,6 @@
 "use server";
 
+import { diffAssessmentCorrections } from "@/lib/corrections";
 import { dueFields, reviewInputSchema } from "@/lib/review";
 import { upsertSharedOnConfirm } from "@/lib/shared-syllabi-write";
 import { createClient, getUser } from "@/lib/supabase/server";
@@ -71,6 +72,24 @@ export async function confirmSyllabusReview(
     assessments: edited.data.assessments,
     grading_notes: edited.data.grading_notes,
   };
+
+  const corrections = diffAssessmentCorrections(
+    original.data.assessments,
+    edited.data.assessments,
+  );
+  if (corrections.length > 0) {
+    const labelRows = corrections.map((correction) => ({
+      user_id: user.id,
+      syllabus_id: syllabusId,
+      model: original.data.model,
+      before_json: (correction.before ?? null) as unknown as Json,
+      after_json: (correction.after ?? null) as unknown as Json,
+    }));
+    const labelled = await supabase.from("parse_corrections").insert(labelRows);
+    if (labelled.error) {
+      console.error("parse_corrections insert failed", labelled.error.message);
+    }
+  }
 
   // Replace any previous rows for this course. Confirm is the source of truth.
   const deleted = await supabase
