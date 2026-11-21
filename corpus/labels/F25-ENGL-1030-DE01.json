@@ -1,0 +1,64 @@
+{
+  "course_code": "ENGL*1030",
+  "course_title": "Effective Writing",
+  "term": "F25",
+  "section": "DE01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/engl-1030-de01-engl_1030_de01/index.html",
+  "assessments": [
+    {
+      "name": "Quizzes",
+      "type": "quiz",
+      "due_date": null,
+      "due_time": "23:59",
+      "weight_pct": 2.0,
+      "confidence": 1,
+      "source_quote": "Quizzes \u00b7 5 x 2% = 10% \u00b7 Quiz 1: Due 11:59pm Sunday Sept. 21 Quiz 2: Due 11:59pm Sunday Oct 5 Quiz 3: Due 11:59pm Sunday Oct 26 Quiz 4: Due 11:59pm Sunday Nov 9 Quiz 5: Due 11:59pm Sunday Nov 23"
+    },
+    {
+      "name": "Participation: Discussion Boards and Activities",
+      "type": "participation",
+      "due_date": null,
+      "due_time": "23:59",
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Participation: Discussion Boards and Activities \u00b7 10% \u00b7 Due at the end of each week by 11:59pm on the Sunday before the next weekly unit begins."
+    },
+    {
+      "name": "Draft Thesis Topic",
+      "type": "other",
+      "due_date": "2025-10-05",
+      "due_time": "23:59",
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "Draft Thesis Topic \u00b7 5% \u00b7 Due 11:59pm Sunday Oct 5 via courselink dropbox"
+    },
+    {
+      "name": "Introductory Paragraph",
+      "type": "other",
+      "due_date": "2025-10-26",
+      "due_time": "23:59",
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Introductory Paragraph \u00b7 10% \u00b7 Due 11:59pm Sunday Oct 26 via courselink dropbox"
+    },
+    {
+      "name": "Short Essay Assignment",
+      "type": "assignment",
+      "due_date": "2025-11-28",
+      "due_time": "23:59",
+      "weight_pct": 35.0,
+      "confidence": 1,
+      "source_quote": "Short Essay Assignment \u00b7 35% \u00b7 Due 11:59pm Friday Nov 28 via courselink dropbox"
+    },
+    {
+      "name": "Final Take-Home Exam",
+      "type": "exam",
+      "due_date": null,
+      "due_time": "23:59",
+      "weight_pct": 30.0,
+      "confidence": 1,
+      "source_quote": "Final Take-Home Exam \u00b7 30% \u00b7 Exam released on Fri November 28, and due via courselink dropbox on Fri December 5th, 11:59pm."
+    }
+  ],
+  "grading_notes": null
+}

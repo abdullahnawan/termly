@@ -1,0 +1,37 @@
+{
+  "course_code": "HK*3600",
+  "course_title": "Applied Human Kinetics I",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/hk-3600-01-hk_3600_01/index.html",
+  "assessments": [
+    {
+      "name": "HumMovSci Reports x2",
+      "type": "assignment",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 46.0,
+      "confidence": 1,
+      "source_quote": "HumMovSci Reports x2 \u00b7 46% (13% each per lab report, 20% midterm exam) \u00b7 See above schedule"
+    },
+    {
+      "name": "Physiology x2",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 46.0,
+      "confidence": 1,
+      "source_quote": "Physiology x2 \u00b7 46% (13% per lab report, 20% final exam) \u00b7 See above schedule"
+    },
+    {
+      "name": "Learning reflection",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 8.0,
+      "confidence": 1,
+      "source_quote": "Learning reflection \u00b7 8% (Initial, mid, final reflection) \u00b7 See above schedule"
+    }
+  ],
+  "grading_notes": null
+}

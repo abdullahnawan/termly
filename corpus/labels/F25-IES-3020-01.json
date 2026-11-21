@@ -1,0 +1,73 @@
+{
+  "course_code": "IES*3020",
+  "course_title": "Right Relations: Reconciliation, Decolonialization, & the Environment",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/ies-3020-01-ies_3020_01/index.html",
+  "assessments": [
+    {
+      "name": "Assignment # 1 Refelction",
+      "type": "assignment",
+      "due_date": "2025-09-19",
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Assignment # 1 Refelction \u00b7 10% \u00b7 September 19"
+    },
+    {
+      "name": "Assignment # 2 Reflection",
+      "type": "assignment",
+      "due_date": "2025-10-03",
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Assignment # 2 Reflection \u00b7 10 % \u00b7 October 3"
+    },
+    {
+      "name": "Assignment # 3 Reflection",
+      "type": "assignment",
+      "due_date": "2025-10-18",
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Assignment # 3 Reflection \u00b7 10% \u00b7 October 18"
+    },
+    {
+      "name": "Assignment #4 Research Essay Prospectus",
+      "type": "assignment",
+      "due_date": "2025-11-07",
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Assignment #4 Research Essay Prospectus \u00b7 10% \u00b7 November 7"
+    },
+    {
+      "name": "Assignment # 5 Reflection",
+      "type": "assignment",
+      "due_date": "2025-11-21",
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Assignment # 5 Reflection \u00b7 10% \u00b7 November 21"
+    },
+    {
+      "name": "Assignment # 6 Research Essay Final",
+      "type": "assignment",
+      "due_date": "2025-12-05",
+      "due_time": null,
+      "weight_pct": 30.0,
+      "confidence": 1,
+      "source_quote": "Assignment # 6 Research Essay Final \u00b7 30% \u00b7 December 5"
+    },
+    {
+      "name": "Participation",
+      "type": "participation",
+      "due_date": "2025-12-05",
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Participation \u00b7 20% \u00b7 December 5"
+    }
+  ],
+  "grading_notes": "All assignments are double spaced. Refelctions are one page Research Essay Prospectus is 1 to 2 pages Research Essay is 8 to 10 pages. Grading rubric will be discussed in class."
+}

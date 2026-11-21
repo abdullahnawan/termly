@@ -1,0 +1,64 @@
+{
+  "course_code": "REAL*2850",
+  "course_title": "Service Learning in Housing",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/real-2850-01-real_2850_01/index.html",
+  "assessments": [
+    {
+      "name": "Case summaries",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Case summaries \u00b7 10% \u00b7 Weekly, due day before class on CourseLink, 10 cases, 1% each"
+    },
+    {
+      "name": "Case analyses (groups of 4 students)",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 40.0,
+      "confidence": 1,
+      "source_quote": "Case analyses (groups of 4 students) \u00b7 40% \u00b7 10/8 Rent control; 10/22 Corporate social responsibilities; 11/5 Building communities; 11/19 Commercial real estate 10% each; due day before class on CourseLink"
+    },
+    {
+      "name": "Participation/Contributions",
+      "type": "participation",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Participation/Contributions \u00b7 10% \u00b7 Ongoing"
+    },
+    {
+      "name": "Service learning: Charter",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Service learning: Charter \u00b7 10% \u00b7 10/1"
+    },
+    {
+      "name": "Service learning: Project report",
+      "type": "project",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Service learning: Project report \u00b7 20% \u00b7 11/28"
+    },
+    {
+      "name": "Service learning: Presentation",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Service learning: Presentation \u00b7 10% \u00b7 11/19; 11/26"
+    }
+  ],
+  "grading_notes": "The course has three graded components: Participation, Cases, Service Learning. 1. Participation/Contributions (10%). Active contributions are required for case discussions. Each class, students will be graded for their contributions, based on a rating scale from 0 to 3 by quality. A \"0\" indicates \"No Contributions\"; a \"1\" indicates contributions towards \"Case Facts\"; a \"2\" indicates contributions towards understanding/interpretation of case facts, and a \"3\" indicates contributions towards analy"
+}

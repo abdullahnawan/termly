@@ -1,0 +1,82 @@
+{
+  "course_code": "MICR*2430",
+  "course_title": "Methods in Microbial Culture and Physiology",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/micr-2430-01-micr_2430_01/index.html",
+  "assessments": [
+    {
+      "name": "Online Quizzes based on lecture material 3 quizzes - best 2 of 3. 4% each",
+      "type": "quiz",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "Online Quizzes based on lecture material 3 quizzes - best 2 of 3. 4% each \u00b7 5% \u00b7 Various See Courselink"
+    },
+    {
+      "name": "Mid-term Exam Held in class",
+      "type": "midterm",
+      "due_date": "2025-10-06",
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Mid-term Exam Held in class \u00b7 15% \u00b7 Oct 6 (In-Class)"
+    },
+    {
+      "name": "Final Exam Cumulative - includes lab content",
+      "type": "lab",
+      "due_date": "2025-12-09",
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Final Exam Cumulative - includes lab content \u00b7 20% \u00b7 Dec 9 (Consult WebAdvisor for Location)"
+    },
+    {
+      "name": "Flow charts To be completed before lab If you miss 3 flow charts a grade of 0 will apply",
+      "type": "lab",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 3.0,
+      "confidence": 1,
+      "source_quote": "Flow charts To be completed before lab If you miss 3 flow charts a grade of 0 will apply \u00b7 3% \u00b7 At the beginning of each lab period"
+    },
+    {
+      "name": "Weekly Lab Assignments",
+      "type": "lab",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 27.0,
+      "confidence": 1,
+      "source_quote": "Weekly Lab Assignments \u00b7 27% \u00b7 Various. Due 48h after completion of each lab period See Courselink for details"
+    },
+    {
+      "name": "Group Assignment (2 Parts)",
+      "type": "assignment",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 9.0,
+      "confidence": 1,
+      "source_quote": "Group Assignment (2 Parts) \u00b7 9% \u00b7 See Courselink for details"
+    },
+    {
+      "name": "Presentation (in lab)",
+      "type": "lab",
+      "due_date": "2025-11-17",
+      "due_time": null,
+      "weight_pct": 6.0,
+      "confidence": 1,
+      "source_quote": "Presentation (in lab) \u00b7 6% \u00b7 Scheduled lab time Nov 17-19"
+    },
+    {
+      "name": "Final Report",
+      "type": "assignment",
+      "due_date": "2025-11-26",
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Final Report \u00b7 15% \u00b7 Nov 26"
+    }
+  ],
+  "grading_notes": null
+}

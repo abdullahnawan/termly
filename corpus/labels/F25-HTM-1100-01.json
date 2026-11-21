@@ -1,0 +1,127 @@
+{
+  "course_code": "HTM*1100",
+  "course_title": "Introduction to Hospitality and Tourism Management",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/htm-1100-01-htm_1100_01/index.html",
+  "assessments": [
+    {
+      "name": "Assignment #1 (HQ Assignment)",
+      "type": "assignment",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "Assignment #1 (HQ Assignment) \u00b7 5% \u00b7 Week 2 TBD"
+    },
+    {
+      "name": "Assignment #2 (Quality Assurance)",
+      "type": "assignment",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Assignment #2 (Quality Assurance) \u00b7 10% \u00b7 Week 3 TBD"
+    },
+    {
+      "name": "Assignment #3 (Guest Lecture 1)",
+      "type": "assignment",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "Assignment #3 (Guest Lecture 1) \u00b7 5% \u00b7 Week 3 TBD"
+    },
+    {
+      "name": "Assignment #4 (Quiz 1)",
+      "type": "quiz",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Assignment #4 (Quiz 1) \u00b7 15% \u00b7 Week 4 TBD"
+    },
+    {
+      "name": "Assignment #5 (Guest Lecture 2)",
+      "type": "assignment",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "Assignment #5 (Guest Lecture 2) \u00b7 5% \u00b7 Week 5 TBD"
+    },
+    {
+      "name": "Assignment #6 (Guest Lecture 3)",
+      "type": "assignment",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "Assignment #6 (Guest Lecture 3) \u00b7 5% \u00b7 Week 7 TBD"
+    },
+    {
+      "name": "Assignment #7 (Mandarin Worksheet)",
+      "type": "assignment",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Assignment #7 (Mandarin Worksheet) \u00b7 10% \u00b7 Week 8 TBD"
+    },
+    {
+      "name": "Assignment #8 (Dan Barber Seminar)",
+      "type": "assignment",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "Assignment #8 (Dan Barber Seminar) \u00b7 5% \u00b7 Week 9 TBD"
+    },
+    {
+      "name": "Assignment #9 (Cost of Food)",
+      "type": "assignment",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "Assignment #9 (Cost of Food) \u00b7 5% \u00b7 Week 10 TBD"
+    },
+    {
+      "name": "Assignment #10 (Guest Speaker 4)",
+      "type": "assignment",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "Assignment #10 (Guest Speaker 4) \u00b7 5% \u00b7 Week 10 TBD"
+    },
+    {
+      "name": "Assignment #11 ( Quiz 2)",
+      "type": "quiz",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Assignment #11 ( Quiz 2) \u00b7 15% \u00b7 Week 11 TBD"
+    },
+    {
+      "name": "Assignment #12 (Know Thyself)",
+      "type": "assignment",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "Assignment #12 (Know Thyself) \u00b7 5% \u00b7 Week 12 TBD"
+    },
+    {
+      "name": "Assignment #13 (Its Your Shift)",
+      "type": "assignment",
+      "due_date": "2025-12-10",
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Assignment #13 (Its Your Shift) \u00b7 10% \u00b7 Dec 10"
+    }
+  ],
+  "grading_notes": null
+}

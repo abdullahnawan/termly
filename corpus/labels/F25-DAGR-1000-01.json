@@ -1,0 +1,73 @@
+{
+  "course_code": "DAGR*1000",
+  "course_title": "Livestock Systems",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/dagr-1000-01-dagr_1000_01/index.html",
+  "assessments": [
+    {
+      "name": "Quizzes",
+      "type": "quiz",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Quizzes \u00b7 20% (4% each - drop lowest) \u00b7 Bi-weekly"
+    },
+    {
+      "name": "Outline",
+      "type": "other",
+      "due_date": "2025-09-27",
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "Outline \u00b7 5% \u00b7 September 27"
+    },
+    {
+      "name": "Detailed Outline",
+      "type": "other",
+      "due_date": "2025-11-08",
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Detailed Outline \u00b7 20% \u00b7 November 8"
+    },
+    {
+      "name": "Behaviour Report",
+      "type": "assignment",
+      "due_date": "2025-10-18",
+      "due_time": null,
+      "weight_pct": 7.0,
+      "confidence": 1,
+      "source_quote": "Behaviour Report \u00b7 7% \u00b7 October 18"
+    },
+    {
+      "name": "Other Lab/Course Assignments",
+      "type": "lab",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 8.0,
+      "confidence": 1,
+      "source_quote": "Other Lab/Course Assignments \u00b7 8% (2% each assignment) \u00b7 Throughout semester"
+    },
+    {
+      "name": "Chores",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Chores \u00b7 10% \u00b7 Throughout semester"
+    },
+    {
+      "name": "Final Exam",
+      "type": "exam",
+      "due_date": "2025-12-01",
+      "due_time": "08:30",
+      "weight_pct": 30.0,
+      "confidence": 1,
+      "source_quote": "Final Exam \u00b7 30% \u00b7 TBD, check webadvisor \u00b7 Date: 2025-12-01"
+    }
+  ],
+  "grading_notes": null
+}

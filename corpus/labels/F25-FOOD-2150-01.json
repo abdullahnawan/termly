@@ -1,0 +1,37 @@
+{
+  "course_code": "FOOD*2150",
+  "course_title": "Introduction to Nutritional and Food Science",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/food-2150-01-food_2150_01/index.html",
+  "assessments": [
+    {
+      "name": "Quiz 1 Quiz 2",
+      "type": "quiz",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "Quiz 1 Quiz 2 \u00b7 5% 5% \u00b7 Sept. 25 Oct. 07"
+    },
+    {
+      "name": "Quiz 3 Midterm Quiz 4 Quiz 5",
+      "type": "midterm",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "Quiz 3 Midterm Quiz 4 Quiz 5 \u00b7 5% 30 % 5% 5% \u00b7 Oct. 16 Oct. 23 Oct. 30 Nov. 06"
+    },
+    {
+      "name": "Quiz 6 Final Exam",
+      "type": "quiz",
+      "due_date": "2025-11-20",
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "Quiz 6 Final Exam \u00b7 5% 40% \u00b7 Nov. 20 Exam Block"
+    }
+  ],
+  "grading_notes": "There are two grading schemes in this course in order to minimize the effect of poor performance on Term Tests or Data Analysis Assignments. The scheme that will give you the highest grade will be selected automatically. Quiz Total: 30% Quiz 1-6 each worth 5% and non-cumulative Midterm Total: 30% Final exam 40%"
+}

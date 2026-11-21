@@ -1,0 +1,37 @@
+{
+  "course_code": "CLIN*6190",
+  "course_title": "Neurology",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/clin-6190-01-clin_6190_01/index.html",
+  "assessments": [
+    {
+      "name": "Question submission",
+      "type": "other",
+      "due_date": "2025-11-16",
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Question submission \u00b7 20% \u00b7 November 16th"
+    },
+    {
+      "name": "Class presentation",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 30.0,
+      "confidence": 1,
+      "source_quote": "Class presentation \u00b7 30% \u00b7 Refer to class schedule"
+    },
+    {
+      "name": "Final examination",
+      "type": "exam",
+      "due_date": "2025-12-05",
+      "due_time": null,
+      "weight_pct": 50.0,
+      "confidence": 1,
+      "source_quote": "Final examination \u00b7 50% \u00b7 December 5th"
+    }
+  ],
+  "grading_notes": "Appendix 1: MCQ Assessment Rubric Criteria Excellent(4) Good(3) Fair(2) Needs Improvement(1) Alignment with Curriculum and Learning Objectives The question is highly relevant and directly aligned with the learning objectives and curriculum content. The question is relevant and generally aligned with the learning objectives and curriculum content. The question is somewhat relevant but only loosely aligned with the learning objectives and curriculum content. The question is irrelevant or misaligne"
+}

@@ -1,0 +1,46 @@
+{
+  "course_code": "RST*6000",
+  "course_title": "Sustainable Rural Systems I",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/rst-6000-01-rst_6000_01/index.html",
+  "assessments": [
+    {
+      "name": "1. Weekly Theme Leader",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 40.0,
+      "confidence": 1,
+      "source_quote": "1. Weekly Theme Leader \u00b7 40% \u00b7 Varies by week"
+    },
+    {
+      "name": "2. Part 1: Outline of systematic review paper",
+      "type": "assignment",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "2. Part 1: Outline of systematic review paper \u00b7 10% \u00b7 Week 4"
+    },
+    {
+      "name": "3. Presentation",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "3. Presentation \u00b7 20% \u00b7 Week 11"
+    },
+    {
+      "name": "4. Final paper",
+      "type": "assignment",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 30.0,
+      "confidence": 1,
+      "source_quote": "4. Final paper \u00b7 30% \u00b7 Week 12"
+    }
+  ],
+  "grading_notes": null
+}

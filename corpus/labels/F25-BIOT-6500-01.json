@@ -1,0 +1,46 @@
+{
+  "course_code": "BIOT*6500",
+  "course_title": "Molecular Biotechnology",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/biot-6500-01-biot_6500_01/index.html",
+  "assessments": [
+    {
+      "name": "Class Presentations",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 40.0,
+      "confidence": 1,
+      "source_quote": "Class Presentations \u00b7 40% \u00b7 Week 3, 5, 8, 10"
+    },
+    {
+      "name": "Class Participation",
+      "type": "participation",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Class Participation \u00b7 20% \u00b7 Weeks 1-10"
+    },
+    {
+      "name": "Answers to seminar questions",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Answers to seminar questions \u00b7 20% \u00b7 Week 4, 6, 9, 10"
+    },
+    {
+      "name": "Written Data Report",
+      "type": "assignment",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Written Data Report \u00b7 20% \u00b7 Week 10"
+    }
+  ],
+  "grading_notes": null
+}

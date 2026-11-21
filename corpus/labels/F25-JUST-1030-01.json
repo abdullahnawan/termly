@@ -1,0 +1,55 @@
+{
+  "course_code": "JUST*1030",
+  "course_title": "Work-Integrated Learning Preparation",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/just-1030-01-just_1030_01/index.html",
+  "assessments": [
+    {
+      "name": "TEST 1",
+      "type": "other",
+      "due_date": "2025-09-25",
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "TEST 1 \u00b7 15% \u00b7 September 25th"
+    },
+    {
+      "name": "TEST 2",
+      "type": "other",
+      "due_date": "2025-10-23",
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "TEST 2 \u00b7 20% \u00b7 October 23rd"
+    },
+    {
+      "name": "TEST 3",
+      "type": "other",
+      "due_date": "2025-11-13",
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "TEST 3 \u00b7 15% \u00b7 November 13th"
+    },
+    {
+      "name": "In-Class Work",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 30.0,
+      "confidence": 1,
+      "source_quote": "In-Class Work \u00b7 30%"
+    },
+    {
+      "name": "Final Exam",
+      "type": "exam",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Final Exam \u00b7 20% \u00b7 TBA"
+    }
+  ],
+  "grading_notes": null
+}

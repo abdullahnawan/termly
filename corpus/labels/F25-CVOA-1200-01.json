@@ -1,0 +1,100 @@
+{
+  "course_code": "CVOA*1200",
+  "course_title": "Clinical Exercises I",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/cvoa-1200-01-cvoa_1200_01/index.html",
+  "assessments": [
+    {
+      "name": "On-Line Lab Quiz - Feline",
+      "type": "quiz",
+      "due_date": "2025-09-14",
+      "due_time": null,
+      "weight_pct": 2.0,
+      "confidence": 1,
+      "source_quote": "On-Line Lab Quiz - Feline \u00b7 2% \u00b7 Friday, Sept. 14th"
+    },
+    {
+      "name": "On-Line Lab Quiz - Canine",
+      "type": "quiz",
+      "due_date": "2025-09-19",
+      "due_time": null,
+      "weight_pct": 2.0,
+      "confidence": 1,
+      "source_quote": "On-Line Lab Quiz - Canine \u00b7 2% \u00b7 Friday, Sep. 19th"
+    },
+    {
+      "name": "On-Line Lab Quiz - Equine",
+      "type": "quiz",
+      "due_date": "2025-10-17",
+      "due_time": null,
+      "weight_pct": 2.0,
+      "confidence": 1,
+      "source_quote": "On-Line Lab Quiz - Equine \u00b7 2% \u00b7 Friday, Oct. 17th"
+    },
+    {
+      "name": "On-Line Lab Quiz - Bovine",
+      "type": "quiz",
+      "due_date": "2025-10-24",
+      "due_time": null,
+      "weight_pct": 2.0,
+      "confidence": 1,
+      "source_quote": "On-Line Lab Quiz - Bovine \u00b7 2% \u00b7 Friday, Oct. 24th"
+    },
+    {
+      "name": "Fear Free Certification",
+      "type": "other",
+      "due_date": "2025-10-17",
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Fear Free Certification \u00b7 10% \u00b7 Friday, Oct. 17th"
+    },
+    {
+      "name": "Pre-Lab Test",
+      "type": "lab",
+      "due_date": "2025-11-05",
+      "due_time": "09:00",
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Pre-Lab Test \u00b7 15% \u00b7 Tuesday, Nov. 5th at 9am"
+    },
+    {
+      "name": "Behaviour Assignment",
+      "type": "assignment",
+      "due_date": "2025-11-28",
+      "due_time": "22:00",
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "Behaviour Assignment \u00b7 5% \u00b7 Friday, Nov. 28th by 10pm"
+    },
+    {
+      "name": "Clinical Skills Assessment",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 27.0,
+      "confidence": 1,
+      "source_quote": "Clinical Skills Assessment \u00b7 27% \u00b7 September - November"
+    },
+    {
+      "name": "Final Practical Exam",
+      "type": "lab",
+      "due_date": "2025-11-25",
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Final Practical Exam \u00b7 20% \u00b7 Tuesday, Nov 25th (during regular scheduled lab time)"
+    },
+    {
+      "name": "Kennel Duty Assignment",
+      "type": "assignment",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Kennel Duty Assignment \u00b7 15% \u00b7 September - December (to the last day of kennels)"
+    }
+  ],
+  "grading_notes": null
+}

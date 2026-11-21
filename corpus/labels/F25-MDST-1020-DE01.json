@@ -1,0 +1,55 @@
+{
+  "course_code": "MDST*1020",
+  "course_title": "Introduction to Communication Theory and Mass Media",
+  "term": "F25",
+  "section": "DE01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/mdst-1020-de01-mdst_1020_de01/index.html",
+  "assessments": [
+    {
+      "name": "Quizzes ( best 8 of 1 0 quizzes )",
+      "type": "quiz",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Quizzes ( best 8 of 1 0 quizzes ) \u00b7 20% \u00b7 Weeks 2, 3, 4, 5, 7, 8, 9, 10, 11, 12"
+    },
+    {
+      "name": "Discussion Participation (3 @ 5% each)",
+      "type": "participation",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Discussion Participation (3 @ 5% each) \u00b7 15% \u00b7 Weeks 4, 7, and 11"
+    },
+    {
+      "name": "Midterm Exam",
+      "type": "midterm",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Midterm Exam \u00b7 20% \u00b7 Week 6"
+    },
+    {
+      "name": "Short Paper",
+      "type": "assignment",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Short Paper \u00b7 20% \u00b7 Week 9"
+    },
+    {
+      "name": "Final Exam (online using Respondus Lockdown Browser and Monitor)",
+      "type": "exam",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 25.0,
+      "confidence": 1,
+      "source_quote": "Final Exam (online using Respondus Lockdown Browser and Monitor) \u00b7 25% \u00b7 Final Exam Period"
+    }
+  ],
+  "grading_notes": null
+}

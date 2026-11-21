@@ -1,0 +1,64 @@
+{
+  "course_code": "ZOO*2090",
+  "course_title": "Vertebrate Structure and Function",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/zoo-2090-01-zoo_2090_01/index.html",
+  "assessments": [
+    {
+      "name": "Lecture Midterm 1",
+      "type": "midterm",
+      "due_date": "2025-10-03",
+      "due_time": "12:30",
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Lecture Midterm 1 \u00b7 15% \u00b7 Friday, October 3 (ROZ101, 12:30 PM-1:20PM)"
+    },
+    {
+      "name": "Lecture Midterm 2",
+      "type": "midterm",
+      "due_date": "2025-11-07",
+      "due_time": "12:30",
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Lecture Midterm 2 \u00b7 15% \u00b7 Friday, November 7 (ROZ101, 12:30 PM-1:20PM)"
+    },
+    {
+      "name": "Lecture Final Exam",
+      "type": "exam",
+      "due_date": "2025-12-06",
+      "due_time": "14:30",
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Lecture Final Exam \u00b7 20% \u00b7 Scheduled by Registrar (Please see Webadvisor for more details) \u00b7 Date: 2025-12-06"
+    },
+    {
+      "name": "Lab Assignments",
+      "type": "lab",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Lab Assignments \u00b7 10% \u00b7 Please see details below"
+    },
+    {
+      "name": "Lab Midterm Project",
+      "type": "midterm",
+      "due_date": "2025-10-24",
+      "due_time": "17:00",
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Lab Midterm Project \u00b7 15% \u00b7 Friday, October 24 @ 5:00PM (ET) (Submitted through Courselink Dropbox)"
+    },
+    {
+      "name": "Lab Exam",
+      "type": "lab",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 25.0,
+      "confidence": 1,
+      "source_quote": "Lab Exam \u00b7 25% \u00b7 Week 12: Please see details below (Completed in-lab during scheduled lab)"
+    }
+  ],
+  "grading_notes": null
+}

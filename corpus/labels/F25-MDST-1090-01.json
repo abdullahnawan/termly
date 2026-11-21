@@ -1,0 +1,100 @@
+{
+  "course_code": "MDST*1090",
+  "course_title": "Organizational Behaviour and Teamwork",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/mdst-1090-01-mdst_1090_01/index.html",
+  "assessments": [
+    {
+      "name": "Team Case #1",
+      "type": "other",
+      "due_date": "2025-09-18",
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "Team Case #1 \u00b7 5% \u00b7 September 18"
+    },
+    {
+      "name": "Team Case #2",
+      "type": "other",
+      "due_date": "2025-09-25",
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "Team Case #2 \u00b7 5% \u00b7 September 25"
+    },
+    {
+      "name": "Team Case #3",
+      "type": "other",
+      "due_date": "2025-10-02",
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "Team Case #3 \u00b7 5% \u00b7 October 2"
+    },
+    {
+      "name": "Team Case #4",
+      "type": "other",
+      "due_date": "2025-10-09",
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "Team Case #4 \u00b7 5% \u00b7 October 9"
+    },
+    {
+      "name": "Midterm Exam",
+      "type": "midterm",
+      "due_date": "2025-10-23",
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Midterm Exam \u00b7 15% \u00b7 October 23"
+    },
+    {
+      "name": "Team Case #5",
+      "type": "other",
+      "due_date": "2025-10-23",
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "Team Case #5 \u00b7 5% \u00b7 October 23"
+    },
+    {
+      "name": "Major Team Project",
+      "type": "project",
+      "due_date": "2025-11-13",
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Major Team Project \u00b7 15% \u00b7 November 13"
+    },
+    {
+      "name": "Individual Leadership Objectives Plan",
+      "type": "other",
+      "due_date": "2025-11-27",
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Individual Leadership Objectives Plan \u00b7 10% \u00b7 November 27"
+    },
+    {
+      "name": "Class and Team Contribution",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Class and Team Contribution \u00b7 15% \u00b7 Ongoing"
+    },
+    {
+      "name": "Final Exam",
+      "type": "exam",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Final Exam \u00b7 20% \u00b7 TBA"
+    }
+  ],
+  "grading_notes": null
+}

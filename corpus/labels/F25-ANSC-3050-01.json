@@ -1,0 +1,82 @@
+{
+  "course_code": "ANSC*3050",
+  "course_title": "Aquaculture: Advanced Issues",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/ansc-3050-01-ansc_3050_01/index.html",
+  "assessments": [
+    {
+      "name": "Task #1 - Take Home",
+      "type": "other",
+      "due_date": "2025-09-19",
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "Task #1 - Take Home \u00b7 5% \u00b7 Sept 19"
+    },
+    {
+      "name": "Task #2 - Take Home",
+      "type": "other",
+      "due_date": "2025-09-26",
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Task #2 - Take Home \u00b7 10% \u00b7 Sep 26"
+    },
+    {
+      "name": "Task #3 - Take Home",
+      "type": "other",
+      "due_date": "2025-10-10",
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Task #3 - Take Home \u00b7 10% \u00b7 Oct 10"
+    },
+    {
+      "name": "Task #4 - Case Study A: Fish Lab Limits",
+      "type": "lab",
+      "due_date": "2025-10-17",
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Task #4 - Case Study A: Fish Lab Limits \u00b7 15% \u00b7 Oct 17"
+    },
+    {
+      "name": "Task #5 - Take Home",
+      "type": "other",
+      "due_date": "2025-10-31",
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Task #5 - Take Home \u00b7 10% \u00b7 Oct 31"
+    },
+    {
+      "name": "Task #6 - Take Home",
+      "type": "other",
+      "due_date": "2025-11-07",
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Task #6 - Take Home \u00b7 10% \u00b7 Nov 7"
+    },
+    {
+      "name": "Task #7 - Case Study B: Fish Farm Fumbles",
+      "type": "other",
+      "due_date": "2025-11-14",
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Task #7 - Case Study B: Fish Farm Fumbles \u00b7 15% \u00b7 Nov 14"
+    },
+    {
+      "name": "Task #8 - Final Team Assignment",
+      "type": "assignment",
+      "due_date": "2025-11-28",
+      "due_time": null,
+      "weight_pct": 25.0,
+      "confidence": 1,
+      "source_quote": "Task #8 - Final Team Assignment \u00b7 25% \u00b7 Nov 28"
+    }
+  ],
+  "grading_notes": null
+}

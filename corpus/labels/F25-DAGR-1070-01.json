@@ -1,0 +1,46 @@
+{
+  "course_code": "DAGR*1070",
+  "course_title": "Introduction to Business Management",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/dagr-1070-01-dagr_1070_01/index.html",
+  "assessments": [
+    {
+      "name": "Weekly Readings",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Weekly Readings \u00b7 20% \u00b7 Sept 11,18,25 Oct 9,23,30 Nov 6,13,20,27"
+    },
+    {
+      "name": "Quizzes",
+      "type": "quiz",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 25.0,
+      "confidence": 1,
+      "source_quote": "Quizzes \u00b7 25% \u00b7 Sept 23 Oct 7,28 Nov 25"
+    },
+    {
+      "name": "Midterm",
+      "type": "midterm",
+      "due_date": "2025-10-21",
+      "due_time": null,
+      "weight_pct": 25.0,
+      "confidence": 1,
+      "source_quote": "Midterm \u00b7 25% \u00b7 October 21"
+    },
+    {
+      "name": "Final Exam",
+      "type": "exam",
+      "due_date": "2025-12-04",
+      "due_time": "14:30",
+      "weight_pct": 30.0,
+      "confidence": 1,
+      "source_quote": "Final Exam \u00b7 30% \u00b7 Date TBD \u00b7 Date: 2025-12-04"
+    }
+  ],
+  "grading_notes": "Weekly Assignments Weekly readings through McGraw Hill Connect will be assigned. These readings will involve use of McGraw Hill's Smartbook readings, where students will answer periodic questions. Course Learning Outcomes Assessed: 1,2,3,4,5,6,7,8,9,10,11 Quizzes Quizzes will be conducted online throughout the semester, these will be assigned through Courselink. Due dates will be posted. Course Learning Outcomes Assessed: 1,2,3,4,5,6,7,8,9,10,11 Exams Midterm - to be held Oct 21 in class - multi"
+}

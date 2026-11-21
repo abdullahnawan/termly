@@ -1,0 +1,100 @@
+{
+  "course_code": "HK*3401",
+  "course_title": "Human Anatomy: Dissection",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/hk-3401-01-hk_3401_01/index.html",
+  "assessments": [
+    {
+      "name": "Written Test 1 (Learning Outcomes 1 - 7)",
+      "type": "other",
+      "due_date": "2025-10-24",
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Written Test 1 (Learning Outcomes 1 - 7) \u00b7 20% \u00b7 Friday October 24 19:30 - 21:30 ROZH 101 / 102"
+    },
+    {
+      "name": "Practical Test 1 (Learning Outcomes 1 - 7)",
+      "type": "lab",
+      "due_date": "2025-10-22",
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Practical Test 1 (Learning Outcomes 1 - 7) \u00b7 20% \u00b7 Wednesday October 22 BIOM 1610"
+    },
+    {
+      "name": "Written Test 2 (Learning Outcomes 1 - 7)",
+      "type": "other",
+      "due_date": "2025-12-04",
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Written Test 2 (Learning Outcomes 1 - 7) \u00b7 15% \u00b7 Thursday December 4 11:30 - 13:30 Location: TBA"
+    },
+    {
+      "name": "Practical Test 2 (Learning Outcomes 1 - 7)",
+      "type": "lab",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Practical Test 2 (Learning Outcomes 1 - 7) \u00b7 15% \u00b7 TBA BIOM 1610"
+    },
+    {
+      "name": "On-line Content Quizzes; Content Quizzes; 3 x 3.33 each. Content quizzes available on CourseLink between 10:00 and 24:00 on test days. Students will access quizzes using Respondus LockDown browser. (Learning Outcomes 1 - 7)",
+      "type": "quiz",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "On-line Content Quizzes; Content Quizzes; 3 x 3.33 each. Content quizzes available on CourseLink between 10:00 and 24:00 on test days. Students will access quizzes using Respondus LockDown browser. (Learning Outcomes 1 - 7) \u00b7 10% \u00b7 Monday S"
+    },
+    {
+      "name": "Group Assignment A - Individual Submission (Learning Outcomes 1-3, 6)",
+      "type": "assignment",
+      "due_date": "2025-10-03",
+      "due_time": null,
+      "weight_pct": null,
+      "confidence": 1,
+      "source_quote": "Group Assignment A - Individual Submission (Learning Outcomes 1-3, 6) \u00b7 Completion Mark \u00b7 Friday October 3 at noon"
+    },
+    {
+      "name": "In Class Mini-test (Learning Outcomes 1 - 7)",
+      "type": "other",
+      "due_date": "2025-10-10",
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "In Class Mini-test (Learning Outcomes 1 - 7) \u00b7 5% \u00b7 Friday October 10"
+    },
+    {
+      "name": "Group Assignment B - Group Submission + Group Meetings Log Submit Assignments A and B on CourseLink via Dropbox. (Learning Outcomes 8 - 9)",
+      "type": "assignment",
+      "due_date": "2025-10-17",
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "Group Assignment B - Group Submission + Group Meetings Log Submit Assignments A and B on CourseLink via Dropbox. (Learning Outcomes 8 - 9) \u00b7 5% \u00b7 Friday October 17 at noon"
+    },
+    {
+      "name": "In Lab Exercise - Lab Labels Best 2 of 3 (2 x 2.5% each) (Learning Outcomes 5 - 9)",
+      "type": "lab",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "In Lab Exercise - Lab Labels Best 2 of 3 (2 x 2.5% each) (Learning Outcomes 5 - 9) \u00b7 5% \u00b7 Week 4 (Sep. 30 - Oct 2) Week 5 (Oct. 7 - 9) Week 10 (Nov. 11 - 13)"
+    },
+    {
+      "name": "In Lab Exercise - Identify and Justify (2 x 2.5% each) (Learning Outcomes 5 - 8)",
+      "type": "lab",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "In Lab Exercise - Identify and Justify (2 x 2.5% each) (Learning Outcomes 5 - 8) \u00b7 5% \u00b7 Week 9 (Nov. 4 - 6) Week 11 (Nov. 18 - 20)"
+    }
+  ],
+  "grading_notes": null
+}

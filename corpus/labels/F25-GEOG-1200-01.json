@@ -1,0 +1,55 @@
+{
+  "course_code": "GEOG*1200",
+  "course_title": "Society and Space",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/geog-1200-01-geog_1200_01/index.html",
+  "assessments": [
+    {
+      "name": "Quizzes",
+      "type": "quiz",
+      "due_date": null,
+      "due_time": "14:30",
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Quizzes \u00b7 20% (best 4 out of 5; 5% each) \u00b7 #1) Sept. 19, 2:30pm - Sept. 20, 2:30pm #2) Oct. 3, 2:30pm - Oct. 4, 2:30pm #3) Oct. 17, 2:30pm - Oct. 18, 2:30pm #4) Oct. 31, 2:30pm - Nov. 1, 2:30pm #5) Nov. 21, 2:30pm - Nov. 22, 2:30pm"
+    },
+    {
+      "name": "Discussion posts",
+      "type": "other",
+      "due_date": null,
+      "due_time": "23:59",
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Discussion posts \u00b7 20% (best 5 out of 6; 4% each) \u00b7 #1) Sept. 12, 11:59pm #2) Oct. 3, 11:59pm #3) Oct. 10, 11:59pm #4) Oct. 24, 11:59pm #5) Nov. 7, 11:59pm #6) Nov. 28, 11:59pm"
+    },
+    {
+      "name": "Assignment #1",
+      "type": "assignment",
+      "due_date": "2025-09-26",
+      "due_time": "23:59",
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Assignment #1 \u00b7 15% \u00b7 Sept. 26, 11:59pm"
+    },
+    {
+      "name": "Assignment #2",
+      "type": "assignment",
+      "due_date": "2025-11-14",
+      "due_time": "23:59",
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Assignment #2 \u00b7 20% \u00b7 Nov. 14, 11:59pm"
+    },
+    {
+      "name": "Final Exam",
+      "type": "exam",
+      "due_date": "2025-12-05",
+      "due_time": "10:30",
+      "weight_pct": 25.0,
+      "confidence": 1,
+      "source_quote": "Final Exam \u00b7 25% \u00b7 Dec. 5, 8:30-10:30am"
+    }
+  ],
+  "grading_notes": null
+}

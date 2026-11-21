@@ -1,0 +1,64 @@
+{
+  "course_code": "HTM*2030",
+  "course_title": "Control Systems in the Hospitality Industry",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/htm-2030-01-htm_2030_01/index.html",
+  "assessments": [
+    {
+      "name": "Quizzes",
+      "type": "quiz",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Quizzes \u00b7 10% \u00b7 Weekly (See course schedule)"
+    },
+    {
+      "name": "Costing Assignment",
+      "type": "assignment",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Costing Assignment \u00b7 20% \u00b7 Weeks 3 and 8"
+    },
+    {
+      "name": "Worksheet Exercises",
+      "type": "assignment",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Worksheet Exercises \u00b7 10%"
+    },
+    {
+      "name": "Test 1",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 17.5,
+      "confidence": 1,
+      "source_quote": "Test 1 \u00b7 17.5% \u00b7 Week 5 (during seminar)"
+    },
+    {
+      "name": "Test 2",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 17.5,
+      "confidence": 1,
+      "source_quote": "Test 2 \u00b7 17.5% \u00b7 Week 9 (during seminar)"
+    },
+    {
+      "name": "Final Exam",
+      "type": "exam",
+      "due_date": "2025-12-12",
+      "due_time": "11:30",
+      "weight_pct": 25.0,
+      "confidence": 1,
+      "source_quote": "Final Exam \u00b7 25% \u00b7 During Final Exam Period \u00b7 Date: 2025-12-12"
+    }
+  ],
+  "grading_notes": null
+}

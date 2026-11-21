@@ -1,0 +1,73 @@
+{
+  "course_code": "LARC*2100",
+  "course_title": "Landscape and Site Analysis",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/larc-2100-01-larc_2100_01/index.html",
+  "assessments": [
+    {
+      "name": "Assignment 1 Sit Spot (x10)",
+      "type": "assignment",
+      "due_date": null,
+      "due_time": "21:00",
+      "weight_pct": 30.0,
+      "confidence": 1,
+      "source_quote": "Assignment 1 Sit Spot (x10) \u00b7 30% \u00b7 Each Sunday @ 9pm"
+    },
+    {
+      "name": "Assignment 2.01 Functional Diagramming",
+      "type": "assignment",
+      "due_date": "2025-09-10",
+      "due_time": "10:20",
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Assignment 2.01 Functional Diagramming \u00b7 10% \u00b7 September 10 @ 10:20am"
+    },
+    {
+      "name": "Assignment 2.02 Plein Air Drawing",
+      "type": "assignment",
+      "due_date": "2025-09-17",
+      "due_time": "10:20",
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Assignment 2.02 Plein Air Drawing \u00b7 10% \u00b7 September 17 @ 10:20am"
+    },
+    {
+      "name": "Assignment 2.03 Soil Profile",
+      "type": "assignment",
+      "due_date": "2025-10-01",
+      "due_time": "10:20",
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Assignment 2.03 Soil Profile \u00b7 10% \u00b7 October 1 @ 10:20am"
+    },
+    {
+      "name": "Assignment 2.04 ELC Mapping + Inventory",
+      "type": "assignment",
+      "due_date": "2025-10-08",
+      "due_time": "10:20",
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Assignment 2.04 ELC Mapping + Inventory \u00b7 10% \u00b7 October 8 @ 10:20am"
+    },
+    {
+      "name": "Assignment 2.05 GIS Exercise",
+      "type": "assignment",
+      "due_date": "2025-10-20",
+      "due_time": "10:20",
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Assignment 2.05 GIS Exercise \u00b7 10% \u00b7 October 20 @ 10:20am"
+    },
+    {
+      "name": "Assignment 3 Final Site Inventory",
+      "type": "assignment",
+      "due_date": "2025-11-23",
+      "due_time": "21:00",
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Assignment 3 Final Site Inventory \u00b7 20% \u00b7 November 23 @ 9pm"
+    }
+  ],
+  "grading_notes": null
+}

@@ -1,0 +1,55 @@
+{
+  "course_code": "RPD*6030",
+  "course_title": "International Rural Development Planning: Principles and Practices",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/rpd-6030-01-rpd_6030_01/index.html",
+  "assessments": [
+    {
+      "name": "Weekly reading notes (critical reflections)",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Weekly reading notes (critical reflections) \u00b7 20% \u00b7 Week 1 - Week 12 (September 03 \u2013 December 03)"
+    },
+    {
+      "name": "One thematic facilitation (Weeks 3\u20137 focus strongly encouraged)",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "One thematic facilitation (Weeks 3\u20137 focus strongly encouraged) \u00b7 15% \u00b7 Week 3 \u2013 Week 7 (September 24 \u2013 October 29)"
+    },
+    {
+      "name": "Oral presentation - Integrated Development Plan",
+      "type": "other",
+      "due_date": "2025-12-03",
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Oral presentation - Integrated Development Plan \u00b7 15% \u00b7 Week 12 - December 03"
+    },
+    {
+      "name": "Final Paper - integrated development plan (5,000\u20136,000 words) for a selected rural community in the Global South, addressing all five sustainability pillars",
+      "type": "assignment",
+      "due_date": "2025-12-03",
+      "due_time": null,
+      "weight_pct": 30.0,
+      "confidence": 1,
+      "source_quote": "Final Paper - integrated development plan (5,000\u20136,000 words) for a selected rural community in the Global South, addressing all five sustainability pillars \u00b7 30% \u00b7 Week 12 - December 03"
+    },
+    {
+      "name": "Participation and contribution in class",
+      "type": "participation",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Participation and contribution in class \u00b7 20% \u00b7 Week 1 - Week 12 (September 03 \u2013 December 03)"
+    }
+  ],
+  "grading_notes": null
+}

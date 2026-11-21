@@ -1,0 +1,46 @@
+{
+  "course_code": "HIST*1010",
+  "course_title": "Early Modern Europe",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/hist-1010-01-hist_1010_01/index.html",
+  "assessments": [
+    {
+      "name": "Participation and Attendance",
+      "type": "participation",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Participation and Attendance \u00b7 15% \u00b7 Ongoing; Classes marked with * (see Lecture Schedule)"
+    },
+    {
+      "name": "Midterm",
+      "type": "midterm",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Midterm \u00b7 20% \u00b7 22 October (In Class)"
+    },
+    {
+      "name": "Primary Source Paper",
+      "type": "assignment",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 35.0,
+      "confidence": 1,
+      "source_quote": "Primary Source Paper \u00b7 35% \u00b7 Friday, 3 October (Proposal) Friday, 31 October (Initial Submission) Friday, 21 November (Final Submission)"
+    },
+    {
+      "name": "Final Exam",
+      "type": "exam",
+      "due_date": "2025-12-11",
+      "due_time": "11:30",
+      "weight_pct": 30.0,
+      "confidence": 1,
+      "source_quote": "Final Exam \u00b7 30% \u00b7 Exam Period \u00b7 Date: 2025-12-11"
+    }
+  ],
+  "grading_notes": "A rubric will be uploaded to CourseLink regarding expectations for the Primary Source Paper, and students are encouraged to consult this rubric when writing their paper."
+}

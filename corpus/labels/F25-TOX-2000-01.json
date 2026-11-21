@@ -1,0 +1,55 @@
+{
+  "course_code": "TOX*2000",
+  "course_title": "Principles of Toxicology",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/tox-2000-01-tox_2000_01/index.html",
+  "assessments": [
+    {
+      "name": "Term Test # I",
+      "type": "midterm",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 25.0,
+      "confidence": 1,
+      "source_quote": "Term Test # I \u00b7 25%"
+    },
+    {
+      "name": "Term Test # II",
+      "type": "midterm",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 35.0,
+      "confidence": 1,
+      "source_quote": "Term Test # II \u00b7 35%"
+    },
+    {
+      "name": "Final Exam",
+      "type": "exam",
+      "due_date": "2025-12-01",
+      "due_time": "14:30",
+      "weight_pct": 25.0,
+      "confidence": 1,
+      "source_quote": "Final Exam \u00b7 25% \u00b7 Date: 2025-12-01"
+    },
+    {
+      "name": "TopHat (participation)",
+      "type": "participation",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "TopHat (participation) \u00b7 10%"
+    },
+    {
+      "name": "Weekly Quizzes",
+      "type": "quiz",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "Weekly Quizzes \u00b7 5%"
+    }
+  ],
+  "grading_notes": "There are two grading schemes in this course that depend on TopHat participation. At least 70% attendance of the TopHat sessions is required to receive full participation marks. If it is not possible to attend a TopHat session due to a direct academic conflict or compassionate grounds, the student needs to present evidence to Dr. Manderville via email (rmanderv@uoguelph.ca). For students who do not participate in TopHat, Assessment 2 will be used for grade determination. The Assessment that will"
+}

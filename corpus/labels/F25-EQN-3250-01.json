@@ -1,0 +1,64 @@
+{
+  "course_code": "EQN*3250",
+  "course_title": "Equine Exercise Physiology",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/eqn-3250-01-eqn_3250_01/index.html",
+  "assessments": [
+    {
+      "name": "Jeapardy questions / answers",
+      "type": "other",
+      "due_date": null,
+      "due_time": "23:59",
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Jeapardy questions / answers \u00b7 15% \u00b7 every Friday, 11:59pm via dropbox"
+    },
+    {
+      "name": "Group Jeapardy 1",
+      "type": "other",
+      "due_date": "2025-09-29",
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Group Jeapardy 1 \u00b7 15% \u00b7 week of Sep 29 in lab"
+    },
+    {
+      "name": "Group Jeapardy 2",
+      "type": "other",
+      "due_date": "2025-10-27",
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Group Jeapardy 2 \u00b7 15% \u00b7 week of Oct 27 in lab"
+    },
+    {
+      "name": "Group Jeapardy 3",
+      "type": "other",
+      "due_date": "2025-11-24",
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Group Jeapardy 3 \u00b7 15% \u00b7 week of Nov 24 in lab"
+    },
+    {
+      "name": "journal club presentation / discussion",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "journal club presentation / discussion \u00b7 20% \u00b7 TBD"
+    },
+    {
+      "name": "Industry Interview assignment",
+      "type": "assignment",
+      "due_date": "2025-11-28",
+      "due_time": "23:59",
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Industry Interview assignment \u00b7 20% \u00b7 Nov 28, 11:59pm via dropbox"
+    }
+  ],
+  "grading_notes": null
+}

@@ -1,0 +1,46 @@
+{
+  "course_code": "BIOC*3570",
+  "course_title": "Analytical Biochemistry",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/bioc-3570-01-bioc_3570_01/index.html",
+  "assessments": [
+    {
+      "name": "Laboratory",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 35.0,
+      "confidence": 1,
+      "source_quote": "Laboratory \u00b7 35%"
+    },
+    {
+      "name": "Midterm #1",
+      "type": "midterm",
+      "due_date": "2025-10-23",
+      "due_time": null,
+      "weight_pct": 12.5,
+      "confidence": 1,
+      "source_quote": "Midterm #1 \u00b7 12.5% \u00b7 Thu, Oct. 23"
+    },
+    {
+      "name": "Midterm #2",
+      "type": "midterm",
+      "due_date": "2025-11-13",
+      "due_time": null,
+      "weight_pct": 12.5,
+      "confidence": 1,
+      "source_quote": "Midterm #2 \u00b7 12.5% \u00b7 Thu, Nov. 13"
+    },
+    {
+      "name": "Final Exam",
+      "type": "exam",
+      "due_date": "2025-12-04",
+      "due_time": "11:30",
+      "weight_pct": 40.0,
+      "confidence": 1,
+      "source_quote": "Final Exam \u00b7 40% \u00b7 Thu, Dec. 4 11:30 am - 1:30 pm"
+    }
+  ],
+  "grading_notes": null
+}

@@ -1,0 +1,55 @@
+{
+  "course_code": "CROP*4240",
+  "course_title": "Weed Science",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/crop-4240-01-crop_4240_01/index.html",
+  "assessments": [
+    {
+      "name": "Midterm",
+      "type": "midterm",
+      "due_date": "2025-10-22",
+      "due_time": null,
+      "weight_pct": 30.0,
+      "confidence": 1,
+      "source_quote": "Midterm \u00b7 30% \u00b7 October 22, in class"
+    },
+    {
+      "name": "Weed ID quiz",
+      "type": "quiz",
+      "due_date": "2025-11-07",
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Weed ID quiz \u00b7 15% \u00b7 November 7, in lab"
+    },
+    {
+      "name": "Weed ID assignments",
+      "type": "assignment",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Weed ID assignments \u00b7 15% \u00b7 Week 1 to week 10 (Lab)"
+    },
+    {
+      "name": "Herbicide diagnostic assignments",
+      "type": "assignment",
+      "due_date": "2025-11-14",
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "Herbicide diagnostic assignments \u00b7 5% \u00b7 November 14 and 21 (Lab)"
+    },
+    {
+      "name": "Final Exam",
+      "type": "exam",
+      "due_date": "2025-12-12",
+      "due_time": null,
+      "weight_pct": 35.0,
+      "confidence": 1,
+      "source_quote": "Final Exam \u00b7 35% \u00b7 December 12, Room: TBA"
+    }
+  ],
+  "grading_notes": null
+}

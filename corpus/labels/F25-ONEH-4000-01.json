@@ -1,0 +1,46 @@
+{
+  "course_code": "ONEH*4000",
+  "course_title": "Applications of One Health",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/oneh-4000-01-oneh_4000_01/index.html",
+  "assessments": [
+    {
+      "name": "Bi-weekly written reflections",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 40.0,
+      "confidence": 1,
+      "source_quote": "Bi-weekly written reflections \u00b7 40% \u00b7 Weeks 2, 4, 6, 8, 10"
+    },
+    {
+      "name": "Group project (written report and other components)",
+      "type": "project",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 40.0,
+      "confidence": 1,
+      "source_quote": "Group project (written report and other components) \u00b7 40% \u00b7 Weeks 10-12"
+    },
+    {
+      "name": "Group project presentation",
+      "type": "project",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Group project presentation \u00b7 10% \u00b7 Week 12"
+    },
+    {
+      "name": "Intellectual contributions to class discussions",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Intellectual contributions to class discussions \u00b7 10% \u00b7 Weeks 1-12"
+    }
+  ],
+  "grading_notes": null
+}

@@ -1,0 +1,46 @@
+{
+  "course_code": "PSYC*1020",
+  "course_title": "Indigenous Mental Health: A Global Perspective",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/psyc-1020-01-psyc_1020_01/index.html",
+  "assessments": [
+    {
+      "name": "Class Reflection Assignments (5 x 4% each)",
+      "type": "assignment",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Class Reflection Assignments (5 x 4% each) \u00b7 20% \u00b7 Various"
+    },
+    {
+      "name": "Homelands Photo Essay",
+      "type": "assignment",
+      "due_date": "2025-09-25",
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Homelands Photo Essay \u00b7 15% \u00b7 September 25"
+    },
+    {
+      "name": "Critical Reflection on Identity, Well-Being, and the Principles of All My Relations",
+      "type": "other",
+      "due_date": "2025-10-09",
+      "due_time": null,
+      "weight_pct": 25.0,
+      "confidence": 1,
+      "source_quote": "Critical Reflection on Identity, Well-Being, and the Principles of All My Relations \u00b7 25% \u00b7 October 9"
+    },
+    {
+      "name": "Integration & Reflection Paper",
+      "type": "assignment",
+      "due_date": "2025-11-20",
+      "due_time": null,
+      "weight_pct": 40.0,
+      "confidence": 1,
+      "source_quote": "Integration & Reflection Paper \u00b7 40% \u00b7 November 20"
+    }
+  ],
+  "grading_notes": null
+}

@@ -1,0 +1,46 @@
+{
+  "course_code": "BADM*1050",
+  "course_title": "Introduction to Financial Accounting",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/badm-1050-01-badm_1050_01/index.html",
+  "assessments": [
+    {
+      "name": "Wiley Quizzes",
+      "type": "quiz",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Wiley Quizzes \u00b7 10% \u00b7 Weekly throughout the course. Refer to course Overview and Assignment Schedule"
+    },
+    {
+      "name": "In Class Quizzes",
+      "type": "quiz",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 30.0,
+      "confidence": 1,
+      "source_quote": "In Class Quizzes \u00b7 30% - 3 in total, weighted 10% each \u00b7 Refer to Course Overview and Assignment Schedule"
+    },
+    {
+      "name": "Midterm",
+      "type": "midterm",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 25.0,
+      "confidence": 1,
+      "source_quote": "Midterm \u00b7 25% \u00b7 Week 7 - Refer to Course Overview and Assignment Schedule"
+    },
+    {
+      "name": "Final Exam",
+      "type": "exam",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 35.0,
+      "confidence": 1,
+      "source_quote": "Final Exam \u00b7 35% \u00b7 TBA - will be scheduled by GH Registrar during GH final exam period"
+    }
+  ],
+  "grading_notes": null
+}

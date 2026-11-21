@@ -1,0 +1,46 @@
+{
+  "course_code": "DVT*1100",
+  "course_title": "Large Animal Production and Management I",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/dvt-1100-01-dvt_1100_01/index.html",
+  "assessments": [
+    {
+      "name": "Quizzes",
+      "type": "quiz",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 45.0,
+      "confidence": 1,
+      "source_quote": "Quizzes \u00b7 45% (9% each, the lowest quiz mark is dropped) \u00b7 Bi-weekly (see quiz reference sheet on Courselink)"
+    },
+    {
+      "name": "Poster",
+      "type": "other",
+      "due_date": "2025-10-13",
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Poster \u00b7 15% \u00b7 October 13th"
+    },
+    {
+      "name": "Video/Presentation",
+      "type": "other",
+      "due_date": "2025-11-17",
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Video/Presentation \u00b7 15% \u00b7 November 17th"
+    },
+    {
+      "name": "Final Exam",
+      "type": "exam",
+      "due_date": "2025-12-04",
+      "due_time": "08:30",
+      "weight_pct": 25.0,
+      "confidence": 1,
+      "source_quote": "Final Exam \u00b7 25% \u00b7 TBD, check webadvisor \u00b7 Date: 2025-12-04"
+    }
+  ],
+  "grading_notes": null
+}

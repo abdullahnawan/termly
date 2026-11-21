@@ -1,0 +1,46 @@
+{
+  "course_code": "BOT*3050",
+  "course_title": "Plant Functional Ecology",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/bot-3050-01-bot_3050_01/index.html",
+  "assessments": [
+    {
+      "name": "Taxonomy quizzes",
+      "type": "quiz",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 2.0,
+      "confidence": 1,
+      "source_quote": "Taxonomy quizzes \u00b7 2%"
+    },
+    {
+      "name": "Lab reports",
+      "type": "lab",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 38.0,
+      "confidence": 1,
+      "source_quote": "Lab reports \u00b7 38%"
+    },
+    {
+      "name": "Midterm tests",
+      "type": "midterm",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Midterm tests \u00b7 20%"
+    },
+    {
+      "name": "Final Exam",
+      "type": "exam",
+      "due_date": "2025-12-03",
+      "due_time": "14:30",
+      "weight_pct": 40.0,
+      "confidence": 1,
+      "source_quote": "Final Exam \u00b7 40% \u00b7 Date: 2025-12-03"
+    }
+  ],
+  "grading_notes": null
+}

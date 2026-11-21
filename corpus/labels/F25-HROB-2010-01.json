@@ -1,0 +1,73 @@
+{
+  "course_code": "HROB*2010",
+  "course_title": "Foundations of Leadership",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/hrob-2010-01-hrob_2010_01/index.html",
+  "assessments": [
+    {
+      "name": "Unit Quizzes",
+      "type": "quiz",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 12.0,
+      "confidence": 1,
+      "source_quote": "Unit Quizzes \u00b7 12% (2% each) \u00b7 End of each unit"
+    },
+    {
+      "name": "Personal Assessments of Leadership (PALs) x 2",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 16.0,
+      "confidence": 1,
+      "source_quote": "Personal Assessments of Leadership (PALs) x 2 \u00b7 16% (8% each) \u00b7 Unit 1 and 5"
+    },
+    {
+      "name": "Case Analysis",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 12.0,
+      "confidence": 1,
+      "source_quote": "Case Analysis \u00b7 12% \u00b7 Unit 2"
+    },
+    {
+      "name": "In-class Activities",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "In-class Activities \u00b7 20% (2% each) \u00b7 Weeks 1-11"
+    },
+    {
+      "name": "Scenario Quizzes",
+      "type": "quiz",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Scenario Quizzes \u00b7 10% (5% each) \u00b7 Unit 4 and 6"
+    },
+    {
+      "name": "Leadership Simulation",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Leadership Simulation \u00b7 10% \u00b7 Unit 3"
+    },
+    {
+      "name": "Final Exam",
+      "type": "exam",
+      "due_date": "2025-12-05",
+      "due_time": "11:30",
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Final Exam \u00b7 20% \u00b7 As listed on WebAdvisor \u00b7 Date: 2025-12-05"
+    }
+  ],
+  "grading_notes": null
+}

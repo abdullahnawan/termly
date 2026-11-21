@@ -1,0 +1,64 @@
+{
+  "course_code": "ACCT*2290",
+  "course_title": "Accounting Information Systems and Data Analytics",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/acct-2290-01-acct_2290_01/index.html",
+  "assessments": [
+    {
+      "name": "In-class individual and group activities",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 7.0,
+      "confidence": 1,
+      "source_quote": "In-class individual and group activities \u00b7 7% \u00b7 throughout the course"
+    },
+    {
+      "name": "MyLab",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 18.0,
+      "confidence": 1,
+      "source_quote": "MyLab \u00b7 18% \u00b7 SUNDAYs (see the Schedule)"
+    },
+    {
+      "name": "Group Debate",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "Group Debate \u00b7 5% \u00b7 in-class (see Courselink)"
+    },
+    {
+      "name": "Group Projects (X3)",
+      "type": "project",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Group Projects (X3) \u00b7 15% \u00b7 MONDAYs: Oct 6, Nov 3, Nov 24 (Dropbox)"
+    },
+    {
+      "name": "Term Tests (X3)",
+      "type": "midterm",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 30.0,
+      "confidence": 1,
+      "source_quote": "Term Tests (X3) \u00b7 30% \u00b7 MONDAYs: Sep 29, Oct 20, Nov 9 (in-class)"
+    },
+    {
+      "name": "Final Exam",
+      "type": "exam",
+      "due_date": "2025-12-06",
+      "due_time": null,
+      "weight_pct": 25.0,
+      "confidence": 1,
+      "source_quote": "Final Exam \u00b7 25% \u00b7 Dec 6 - See WebAdvisor for location and any changes. NOTE: Must pass the final exam in order to pass the course."
+    }
+  ],
+  "grading_notes": null
+}

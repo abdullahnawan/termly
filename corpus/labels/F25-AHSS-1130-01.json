@@ -1,0 +1,55 @@
+{
+  "course_code": "AHSS*1130",
+  "course_title": "Principles of Sociology",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/ahss-1130-01-ahss_1130_01/index.html",
+  "assessments": [
+    {
+      "name": "Discussions (5 x 5%)",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 25.0,
+      "confidence": 1,
+      "source_quote": "Discussions (5 x 5%) \u00b7 25% \u00b7 Ongoing"
+    },
+    {
+      "name": "Quizzes (5 x 4%)",
+      "type": "quiz",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Quizzes (5 x 4%) \u00b7 20% \u00b7 Ongoing"
+    },
+    {
+      "name": "Learning Vistas (2 x 10%)",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Learning Vistas (2 x 10%) \u00b7 20% \u00b7 Weeks 5 and 11"
+    },
+    {
+      "name": "Learning Reflection",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "Learning Reflection \u00b7 5% \u00b7 Week 12"
+    },
+    {
+      "name": "Online Final Exam",
+      "type": "exam",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 30.0,
+      "confidence": 1,
+      "source_quote": "Online Final Exam \u00b7 30% \u00b7 Exam Period"
+    }
+  ],
+  "grading_notes": null
+}

@@ -1,0 +1,37 @@
+{
+  "course_code": "BIOL*1020",
+  "course_title": "Introduction to Biology",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/biol-1020-01-biol_1020_01/index.html",
+  "assessments": [
+    {
+      "name": "Laboratories",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 18.0,
+      "confidence": 1,
+      "source_quote": "Laboratories \u00b7 18% \u00b7 During weeks with scheduled labs"
+    },
+    {
+      "name": "Mid Term",
+      "type": "other",
+      "due_date": "2025-10-20",
+      "due_time": null,
+      "weight_pct": 41.0,
+      "confidence": 1,
+      "source_quote": "Mid Term \u00b7 41% \u00b7 Monday, October 20 in class"
+    },
+    {
+      "name": "Final Exam",
+      "type": "exam",
+      "due_date": "2025-12-02",
+      "due_time": "16:30",
+      "weight_pct": 41.0,
+      "confidence": 1,
+      "source_quote": "Final Exam \u00b7 41% \u00b7 Tuesday, December 2, 2:30-4:30 pm location TBD"
+    }
+  ],
+  "grading_notes": null
+}

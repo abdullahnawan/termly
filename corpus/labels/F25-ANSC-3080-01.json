@@ -1,0 +1,55 @@
+{
+  "course_code": "ANSC*3080",
+  "course_title": "Agricultural Animal Physiology",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/ansc-3080-01-ansc_3080_01/index.html",
+  "assessments": [
+    {
+      "name": "Midterm #1",
+      "type": "midterm",
+      "due_date": "2025-10-08",
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Midterm #1 \u00b7 20% \u00b7 Wednesday October 8, In Class"
+    },
+    {
+      "name": "Midterm # 2",
+      "type": "midterm",
+      "due_date": "2025-11-05",
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Midterm # 2 \u00b7 20% \u00b7 Wednesday November 5, In Class"
+    },
+    {
+      "name": "Lab Exam",
+      "type": "lab",
+      "due_date": "2025-11-19",
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Lab Exam \u00b7 20% \u00b7 Wednesday November 19, In Class"
+    },
+    {
+      "name": "Lab quizzes",
+      "type": "quiz",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Lab quizzes \u00b7 10% \u00b7 5 quizzes worth 2% each (Lab 2, 4, 5, 7, 8)"
+    },
+    {
+      "name": "Final Examination",
+      "type": "exam",
+      "due_date": "2025-12-05",
+      "due_time": null,
+      "weight_pct": 30.0,
+      "confidence": 1,
+      "source_quote": "Final Examination \u00b7 30% \u00b7 Friday December 5, 8:30-10:30, Location TBD"
+    }
+  ],
+  "grading_notes": "Midterm Examinations Total: 40% Midterm 1 (20%) Midterm 2 (20%) Laboratory component Total: 30% Lab quizzes (10%) Lab exam (20%) In person Final Exam (30%)"
+}

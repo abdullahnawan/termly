@@ -1,0 +1,64 @@
+{
+  "course_code": "CROP*3340",
+  "course_title": "Managed Grasslands",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/crop-3340-01-crop_3340_01/index.html",
+  "assessments": [
+    {
+      "name": "Outline and Annotated bibliography",
+      "type": "other",
+      "due_date": "2025-09-29",
+      "due_time": null,
+      "weight_pct": 7.0,
+      "confidence": 1,
+      "source_quote": "Outline and Annotated bibliography \u00b7 7% \u00b7 Mon. Sept. 29th"
+    },
+    {
+      "name": "Labs",
+      "type": "lab",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 18.0,
+      "confidence": 1,
+      "source_quote": "Labs \u00b7 18% \u00b7 ongoing"
+    },
+    {
+      "name": "Midterm",
+      "type": "midterm",
+      "due_date": "2025-10-16",
+      "due_time": null,
+      "weight_pct": 18.0,
+      "confidence": 1,
+      "source_quote": "Midterm \u00b7 18% \u00b7 Thurs. Oct. 16th"
+    },
+    {
+      "name": "Lab Quiz",
+      "type": "quiz",
+      "due_date": "2025-10-07",
+      "due_time": null,
+      "weight_pct": 12.0,
+      "confidence": 1,
+      "source_quote": "Lab Quiz \u00b7 12% \u00b7 Tues. Oct. 7th"
+    },
+    {
+      "name": "Major paper OR presentation",
+      "type": "assignment",
+      "due_date": "2025-11-18",
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Major paper OR presentation \u00b7 20% \u00b7 Tues. Nov. 18th"
+    },
+    {
+      "name": "Final Exam",
+      "type": "exam",
+      "due_date": "2025-12-05",
+      "due_time": null,
+      "weight_pct": 25.0,
+      "confidence": 1,
+      "source_quote": "Final Exam \u00b7 25% \u00b7 Fri. Dec. 5th"
+    }
+  ],
+  "grading_notes": null
+}

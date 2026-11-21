@@ -1,0 +1,73 @@
+{
+  "course_code": "PLNT*6230",
+  "course_title": "Colloquium in Plant Physiology and Biochemistry",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/plnt-6230-01-plnt_6230_01/index.html",
+  "assessments": [
+    {
+      "name": "Paper discussion #1",
+      "type": "assignment",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Paper discussion #1 \u00b7 10% \u00b7 9/23"
+    },
+    {
+      "name": "Paper discussion #2",
+      "type": "assignment",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Paper discussion #2 \u00b7 10% \u00b7 10/7"
+    },
+    {
+      "name": "Paper discussion #3",
+      "type": "assignment",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Paper discussion #3 \u00b7 10% \u00b7 10/14"
+    },
+    {
+      "name": "Paper discussion #4",
+      "type": "assignment",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Paper discussion #4 \u00b7 10% \u00b7 10/21"
+    },
+    {
+      "name": "Paper discussion #5",
+      "type": "assignment",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Paper discussion #5 \u00b7 10% \u00b7 11/4"
+    },
+    {
+      "name": "Final report",
+      "type": "assignment",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 25.0,
+      "confidence": 1,
+      "source_quote": "Final report \u00b7 25% \u00b7 12/9"
+    },
+    {
+      "name": "Final presentation",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 25.0,
+      "confidence": 1,
+      "source_quote": "Final presentation \u00b7 25% \u00b7 12/2 - 12/9"
+    }
+  ],
+  "grading_notes": null
+}

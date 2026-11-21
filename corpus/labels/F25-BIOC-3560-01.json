@@ -1,0 +1,82 @@
+{
+  "course_code": "BIOC*3560",
+  "course_title": "Structure and Function in Biochemistry",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/bioc-3560-01-bioc_3560_01/index.html",
+  "assessments": [
+    {
+      "name": "Midterm",
+      "type": "midterm",
+      "due_date": "2025-10-17",
+      "due_time": null,
+      "weight_pct": 30.0,
+      "confidence": 1,
+      "source_quote": "Midterm \u00b7 30% \u00b7 Oct 17 10:30-11:20"
+    },
+    {
+      "name": "Final Exam",
+      "type": "exam",
+      "due_date": "2025-12-06",
+      "due_time": "19:00",
+      "weight_pct": 40.0,
+      "confidence": 1,
+      "source_quote": "Final Exam \u00b7 40% \u00b7 Dec 6 7:00 PM - 9:00 PM"
+    },
+    {
+      "name": "Quiz #1",
+      "type": "quiz",
+      "due_date": null,
+      "due_time": "14:00",
+      "weight_pct": 6.0,
+      "confidence": 1,
+      "source_quote": "Quiz #1 \u00b7 6% \u00b7 Sept 22 2:00 PM - Sept 24 1:59 PM"
+    },
+    {
+      "name": "Quiz #2",
+      "type": "quiz",
+      "due_date": null,
+      "due_time": "14:00",
+      "weight_pct": 6.0,
+      "confidence": 1,
+      "source_quote": "Quiz #2 \u00b7 6% \u00b7 Oct 6 2:00 PM - Oct 8 1:59 PM"
+    },
+    {
+      "name": "Quiz #3",
+      "type": "quiz",
+      "due_date": null,
+      "due_time": "14:00",
+      "weight_pct": 6.0,
+      "confidence": 1,
+      "source_quote": "Quiz #3 \u00b7 6% \u00b7 Oct 27 2:00 PM - Oct 29 1:59 PM"
+    },
+    {
+      "name": "Quiz #4",
+      "type": "quiz",
+      "due_date": null,
+      "due_time": "14:00",
+      "weight_pct": 6.0,
+      "confidence": 1,
+      "source_quote": "Quiz #4 \u00b7 6% \u00b7 Nov 10 2:00 PM - Nov 12 1:59 PM"
+    },
+    {
+      "name": "Quiz #5",
+      "type": "quiz",
+      "due_date": null,
+      "due_time": "14:00",
+      "weight_pct": 6.0,
+      "confidence": 1,
+      "source_quote": "Quiz #5 \u00b7 6% \u00b7 Nov 19 2:00 PM - Nov 21 1:59 PM"
+    },
+    {
+      "name": "Quiz #6",
+      "type": "quiz",
+      "due_date": null,
+      "due_time": "14:00",
+      "weight_pct": 0.0,
+      "confidence": 1,
+      "source_quote": "Quiz #6 \u00b7 0% \u00b7 Nov 26 2:00 PM - Nov 28 1:59 PM"
+    }
+  ],
+  "grading_notes": "The best 5 of 6 quiz marks will be counted towards the total quiz component of 30%."
+}

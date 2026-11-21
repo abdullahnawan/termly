@@ -1,0 +1,46 @@
+{
+  "course_code": "ECS*1000",
+  "course_title": "Foundational Theories & Practice",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/ecs-1000-01-ecs_1000_01/index.html",
+  "assessments": [
+    {
+      "name": "Curriculum Models Presentation",
+      "type": "other",
+      "due_date": "2025-10-02",
+      "due_time": null,
+      "weight_pct": 30.0,
+      "confidence": 1,
+      "source_quote": "Curriculum Models Presentation \u00b7 30% \u00b7 Oct 2/9"
+    },
+    {
+      "name": "Philosophy Outline",
+      "type": "other",
+      "due_date": "2025-10-30",
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Philosophy Outline \u00b7 15% \u00b7 Oct 30"
+    },
+    {
+      "name": "Research Assignment",
+      "type": "assignment",
+      "due_date": "2025-11-20",
+      "due_time": null,
+      "weight_pct": 30.0,
+      "confidence": 1,
+      "source_quote": "Research Assignment \u00b7 30% \u00b7 Nov 20"
+    },
+    {
+      "name": "Case Study Assignment",
+      "type": "assignment",
+      "due_date": "2025-12-04",
+      "due_time": null,
+      "weight_pct": 25.0,
+      "confidence": 1,
+      "source_quote": "Case Study Assignment \u00b7 25% \u00b7 Dec 4"
+    }
+  ],
+  "grading_notes": null
+}

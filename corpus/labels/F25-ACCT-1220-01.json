@@ -1,0 +1,55 @@
+{
+  "course_code": "ACCT*1220",
+  "course_title": "Introductory Financial Accounting",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/acct-1220-01-acct_1220_01/index.html",
+  "assessments": [
+    {
+      "name": "Weekly Quizzes - online (best 8 of 10) (Pearson MyLab via CourseLink)",
+      "type": "quiz",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Weekly Quizzes - online (best 8 of 10) (Pearson MyLab via CourseLink) \u00b7 10% \u00b7 Weekly (see dates in MyLab)"
+    },
+    {
+      "name": "Weekly Seminar Participation (CourseLink and in-person seminar)",
+      "type": "participation",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Weekly Seminar Participation (CourseLink and in-person seminar) \u00b7 10% \u00b7 Weekly"
+    },
+    {
+      "name": "Midterm 1 (in-person during lecture time using Lockdown Browser)",
+      "type": "midterm",
+      "due_date": "2025-10-03",
+      "due_time": "08:30",
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Midterm 1 (in-person during lecture time using Lockdown Browser) \u00b7 20% \u00b7 Oct 3, 8:30 AM - 10:20 AM"
+    },
+    {
+      "name": "Midterm 2 (in-person during lecture time using Lockdown Browser)",
+      "type": "midterm",
+      "due_date": "2025-10-31",
+      "due_time": "08:30",
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Midterm 2 (in-person during lecture time using Lockdown Browser) \u00b7 20% \u00b7 Oct 31, 8:30 AM - 10:20 AM"
+    },
+    {
+      "name": "Final Exam (in-person using Lockdown Browser)",
+      "type": "exam",
+      "due_date": "2025-12-12",
+      "due_time": "14:30",
+      "weight_pct": 40.0,
+      "confidence": 1,
+      "source_quote": "Final Exam (in-person using Lockdown Browser) \u00b7 40% \u00b7 Dec 12, 2:30PM - 4:30 PM"
+    }
+  ],
+  "grading_notes": null
+}

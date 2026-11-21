@@ -1,0 +1,64 @@
+{
+  "course_code": "PHIL*1050",
+  "course_title": "Ethics, Knowledge, and Reality",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/phil-1050-01-phil_1050_01/index.html",
+  "assessments": [
+    {
+      "name": "Weekly Reflections",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 12.0,
+      "confidence": 1,
+      "source_quote": "Weekly Reflections \u00b7 12% \u00b7 Weekly"
+    },
+    {
+      "name": "Tutorial Activities",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 28.0,
+      "confidence": 1,
+      "source_quote": "Tutorial Activities \u00b7 28% \u00b7 Weekly"
+    },
+    {
+      "name": "Quiz 1",
+      "type": "quiz",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "Quiz 1 \u00b7 5% \u00b7 Week 3 (9/24)"
+    },
+    {
+      "name": "Quiz 2",
+      "type": "quiz",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "Quiz 2 \u00b7 5% \u00b7 Week 7 (10/27)"
+    },
+    {
+      "name": "Midterm",
+      "type": "midterm",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Midterm \u00b7 15% \u00b7 Week 10 (11/17)"
+    },
+    {
+      "name": "Final Exam",
+      "type": "exam",
+      "due_date": "2025-12-03",
+      "due_time": "19:00",
+      "weight_pct": 35.0,
+      "confidence": 1,
+      "source_quote": "Final Exam \u00b7 35% \u00b7 Week 13 (12/3) \u00b7 Date: 2025-12-03"
+    }
+  ],
+  "grading_notes": null
+}

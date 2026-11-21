@@ -1,0 +1,73 @@
+{
+  "course_code": "FSQA*6000",
+  "course_title": "Food Safety and Quality Assurance Seminar",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/fsqa-6000-01-fsqa_6000_01/index.html",
+  "assessments": [
+    {
+      "name": "Analytical Reflection of Learning (5@4%) Best 5 out of 6",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Analytical Reflection of Learning (5@4%) Best 5 out of 6 \u00b7 20 \u00b7 Sep 10, Oct 1, Oct 15, Oct 29, Nov 12, Nov 26"
+    },
+    {
+      "name": "Memorandum",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Memorandum \u00b7 10 \u00b7 v1 Sep 24, Peer Rev (PR) Oct 8, Final Oct 22"
+    },
+    {
+      "name": "Critical review of journal article",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Critical review of journal article \u00b7 15 \u00b7 v1 Oct 15, PR Oct 29, Final Nov 26"
+    },
+    {
+      "name": "Presentation of Critical Review of Journal Article",
+      "type": "other",
+      "due_date": "2025-11-06",
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Presentation of Critical Review of Journal Article \u00b7 15 \u00b7 Nov 6, 13 or 20"
+    },
+    {
+      "name": "Project proposal",
+      "type": "project",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Project proposal \u00b7 20 \u00b7 v1 Oct 29, PR Nov 19, Nov 26"
+    },
+    {
+      "name": "Peer feedback on v1 assignments",
+      "type": "assignment",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Peer feedback on v1 assignments \u00b7 10 \u00b7 PR dates above"
+    },
+    {
+      "name": "Group participation",
+      "type": "participation",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Group participation \u00b7 10 \u00b7 Throughout semester"
+    }
+  ],
+  "grading_notes": null
+}

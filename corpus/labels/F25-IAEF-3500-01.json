@@ -1,0 +1,55 @@
+{
+  "course_code": "IAEF*3500",
+  "course_title": "Experiential Education",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/iaef-3500-01-iaef_3500_01/index.html",
+  "assessments": [
+    {
+      "name": "Participation Info Sheet",
+      "type": "participation",
+      "due_date": "2025-05-07",
+      "due_time": "16:00",
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "Participation Info Sheet \u00b7 5% \u00b7 Wed, May 7th, 2025 4:00pm"
+    },
+    {
+      "name": "Goal Setting Assignment",
+      "type": "assignment",
+      "due_date": "2025-05-28",
+      "due_time": "16:00",
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Goal Setting Assignment \u00b7 10% \u00b7 Wed, May 28th, 2025 4:00pm"
+    },
+    {
+      "name": "Employer Research Assignment",
+      "type": "assignment",
+      "due_date": "2025-09-03",
+      "due_time": "16:00",
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Employer Research Assignment \u00b7 20% \u00b7 Wed, Sep 3rd, 2025 4:00pm"
+    },
+    {
+      "name": "Poster Presentation",
+      "type": "other",
+      "due_date": "2025-09-17",
+      "due_time": "16:00",
+      "weight_pct": 25.0,
+      "confidence": 1,
+      "source_quote": "Poster Presentation \u00b7 25% \u00b7 Starting Week 4, Abstract Wed, Sep 17th, 2025 4:00pm"
+    },
+    {
+      "name": "Reflection Assignment",
+      "type": "assignment",
+      "due_date": "2025-11-12",
+      "due_time": "16:00",
+      "weight_pct": 40.0,
+      "confidence": 1,
+      "source_quote": "Reflection Assignment \u00b7 40% \u00b7 Wed, Nov 12th, 2025 4:00pm"
+    }
+  ],
+  "grading_notes": null
+}

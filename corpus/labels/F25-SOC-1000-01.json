@@ -1,0 +1,73 @@
+{
+  "course_code": "SOC*1000",
+  "course_title": "Current Topics in Criminology & Criminal Justice",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/soc-1000-01-soc_1000_01/index.html",
+  "assessments": [
+    {
+      "name": "Syllabus Quiz",
+      "type": "quiz",
+      "due_date": "2025-09-17",
+      "due_time": "23:59",
+      "weight_pct": 1.0,
+      "confidence": 1,
+      "source_quote": "Syllabus Quiz \u00b7 1% \u00b7 September 17 2025 11:59 PM"
+    },
+    {
+      "name": "Academic Integrity Quiz",
+      "type": "quiz",
+      "due_date": "2025-09-17",
+      "due_time": "23:59",
+      "weight_pct": 1.0,
+      "confidence": 1,
+      "source_quote": "Academic Integrity Quiz \u00b7 1% \u00b7 September 17 2025 11:59 PM"
+    },
+    {
+      "name": "Top Hat In-Class Participation",
+      "type": "participation",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Top Hat In-Class Participation \u00b7 10% \u00b7 Ongoing"
+    },
+    {
+      "name": "6 FeedbackFruits Readings",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "6 FeedbackFruits Readings \u00b7 10% (2% each; lowest dropped) \u00b7 Individual due dates; see schedule below"
+    },
+    {
+      "name": "Midterm Exam #1",
+      "type": "midterm",
+      "due_date": "2025-10-02",
+      "due_time": null,
+      "weight_pct": 24.0,
+      "confidence": 1,
+      "source_quote": "Midterm Exam #1 \u00b7 24% \u00b7 October 2 2025 during class time"
+    },
+    {
+      "name": "Midterm Exam #2",
+      "type": "midterm",
+      "due_date": "2025-11-06",
+      "due_time": null,
+      "weight_pct": 24.0,
+      "confidence": 1,
+      "source_quote": "Midterm Exam #2 \u00b7 24% \u00b7 November 6 2025 during class time"
+    },
+    {
+      "name": "Cumulative Final Exam",
+      "type": "exam",
+      "due_date": "2025-12-08",
+      "due_time": null,
+      "weight_pct": 30.0,
+      "confidence": 1,
+      "source_quote": "Cumulative Final Exam \u00b7 30% \u00b7 December 8 2025 11:30-1:30"
+    }
+  ],
+  "grading_notes": null
+}

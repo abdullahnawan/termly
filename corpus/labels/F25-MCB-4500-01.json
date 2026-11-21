@@ -1,0 +1,55 @@
+{
+  "course_code": "MCB*4500",
+  "course_title": "Research Project in Molecular and Cellular Biology I",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/mcb-4500-01-mcb_4500_01/index.html",
+  "assessments": [
+    {
+      "name": "Progress Report**",
+      "type": "assignment",
+      "due_date": "2025-10-17",
+      "due_time": null,
+      "weight_pct": 0.0,
+      "confidence": 1,
+      "source_quote": "Progress Report** \u00b7 0% \u00b7 Oct. 17, 2025"
+    },
+    {
+      "name": "Student Reflection Survey",
+      "type": "other",
+      "due_date": "2025-10-17",
+      "due_time": null,
+      "weight_pct": 0.0,
+      "confidence": 1,
+      "source_quote": "Student Reflection Survey \u00b7 0% \u00b7 Oct. 17, 2025"
+    },
+    {
+      "name": "Seminar Presentation",
+      "type": "other",
+      "due_date": "2025-11-24",
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Seminar Presentation \u00b7 20% \u00b7 Nov. 24-28th 2025"
+    },
+    {
+      "name": "Literature Review and Research Proposal",
+      "type": "other",
+      "due_date": "2025-12-12",
+      "due_time": null,
+      "weight_pct": 40.0,
+      "confidence": 1,
+      "source_quote": "Literature Review and Research Proposal \u00b7 40% \u00b7 Dec. 12th 2025"
+    },
+    {
+      "name": "Research Performance",
+      "type": "other",
+      "due_date": "2025-11-28",
+      "due_time": null,
+      "weight_pct": 40.0,
+      "confidence": 1,
+      "source_quote": "Research Performance \u00b7 40% \u00b7 Nov. 28th 2025"
+    }
+  ],
+  "grading_notes": null
+}

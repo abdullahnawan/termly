@@ -1,0 +1,91 @@
+{
+  "course_code": "LARC*1100",
+  "course_title": "Introduction to Design and Communication Studio",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/larc-1100-01-larc_1100_01/index.html",
+  "assessments": [
+    {
+      "name": "Project 1a",
+      "type": "project",
+      "due_date": "2025-09-15",
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "Project 1a \u00b7 5% \u00b7 Week 2 (Sept 15)"
+    },
+    {
+      "name": "Project 1b",
+      "type": "project",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Project 1b \u00b7 20% \u00b7 Week 5 (Oct 8, 8%) and Week 12 (Nov 24, 12%)"
+    },
+    {
+      "name": "Reading Reflection 1",
+      "type": "other",
+      "due_date": "2025-09-24",
+      "due_time": null,
+      "weight_pct": 3.0,
+      "confidence": 1,
+      "source_quote": "Reading Reflection 1 \u00b7 3% \u00b7 Week 3 (Sept 24)"
+    },
+    {
+      "name": "Project 2",
+      "type": "project",
+      "due_date": "2025-09-29",
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Project 2 \u00b7 15% \u00b7 Week 4 (Sept 29)"
+    },
+    {
+      "name": "Project 3",
+      "type": "project",
+      "due_date": "2025-10-15",
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Project 3 \u00b7 15% \u00b7 Week 6 (Oct 15)"
+    },
+    {
+      "name": "Reading Reflection 2",
+      "type": "other",
+      "due_date": "2025-10-22",
+      "due_time": null,
+      "weight_pct": 3.0,
+      "confidence": 1,
+      "source_quote": "Reading Reflection 2 \u00b7 3% \u00b7 Week 7 (Oct 22)"
+    },
+    {
+      "name": "Project 4",
+      "type": "project",
+      "due_date": "2025-10-29",
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Project 4 \u00b7 15% \u00b7 Week 8 (Oct 29)"
+    },
+    {
+      "name": "Reading Reflection 3",
+      "type": "other",
+      "due_date": "2025-11-10",
+      "due_time": null,
+      "weight_pct": 4.0,
+      "confidence": 1,
+      "source_quote": "Reading Reflection 3 \u00b7 4% \u00b7 Week 10 (Nov 10)"
+    },
+    {
+      "name": "Project 5",
+      "type": "project",
+      "due_date": "2025-11-26",
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Project 5 \u00b7 20% \u00b7 Week 12 (Nov 26)"
+    }
+  ],
+  "grading_notes": null
+}

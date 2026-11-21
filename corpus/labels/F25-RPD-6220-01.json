@@ -1,0 +1,64 @@
+{
+  "course_code": "RPD*6220",
+  "course_title": "Planning and Development Policy Analysis",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/rpd-6220-01-rpd_6220_01/index.html",
+  "assessments": [
+    {
+      "name": "Assignment #1 Interview with a Policy Professional",
+      "type": "assignment",
+      "due_date": "2025-11-05",
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Assignment #1 Interview with a Policy Professional \u00b7 15% \u00b7 November 5, 2025"
+    },
+    {
+      "name": "Assignment #2 Housing Affordability Task Force Report Review",
+      "type": "assignment",
+      "due_date": "2025-10-22",
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Assignment #2 Housing Affordability Task Force Report Review \u00b7 15% \u00b7 October 22, 2025"
+    },
+    {
+      "name": "Assignment #3 Housing Affordability Task Force Report Presentation",
+      "type": "assignment",
+      "due_date": "2025-10-15",
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Assignment #3 Housing Affordability Task Force Report Presentation \u00b7 10% \u00b7 October 15, 2025"
+    },
+    {
+      "name": "Assignment #4 Term Paper Proposal",
+      "type": "assignment",
+      "due_date": "2025-09-24",
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Assignment #4 Term Paper Proposal \u00b7 10% \u00b7 September 24, 2025"
+    },
+    {
+      "name": "Assignment #5 Term Paper Presentation",
+      "type": "assignment",
+      "due_date": "2025-11-19",
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Assignment #5 Term Paper Presentation \u00b7 20% \u00b7 November 19 and 26, 2025"
+    },
+    {
+      "name": "Assignment #6 Term Paper",
+      "type": "assignment",
+      "due_date": "2025-12-05",
+      "due_time": null,
+      "weight_pct": 30.0,
+      "confidence": 1,
+      "source_quote": "Assignment #6 Term Paper \u00b7 30% \u00b7 December 5, 2025"
+    }
+  ],
+  "grading_notes": null
+}

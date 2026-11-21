@@ -1,0 +1,55 @@
+{
+  "course_code": "SOAN*2120",
+  "course_title": "Introduction to Data Collection and Analysis",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/soan-2120-01-soan_2120_01/index.html",
+  "assessments": [
+    {
+      "name": "Class Tests (see details below)",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 25.0,
+      "confidence": 1,
+      "source_quote": "Class Tests (see details below) \u00b7 25% \u00b7 October 1, October 27, November 12"
+    },
+    {
+      "name": "MIndTap Quizzes (see details below)",
+      "type": "quiz",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "MIndTap Quizzes (see details below) \u00b7 10% \u00b7 September 30, November 11, November 18"
+    },
+    {
+      "name": "NVivo Assignment",
+      "type": "assignment",
+      "due_date": "2025-10-17",
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "NVivo Assignment \u00b7 10% \u00b7 October 17"
+    },
+    {
+      "name": "Capstone Test",
+      "type": "other",
+      "due_date": "2025-11-19",
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Capstone Test \u00b7 20% \u00b7 November 19"
+    },
+    {
+      "name": "Research Project",
+      "type": "project",
+      "due_date": "2025-11-28",
+      "due_time": null,
+      "weight_pct": 35.0,
+      "confidence": 1,
+      "source_quote": "Research Project \u00b7 35% \u00b7 November 28"
+    }
+  ],
+  "grading_notes": "Assessment Details and Grading Class Tests: 25% (There will be three tests written during class time and you will be graded on two). If you miss a test due to extenuating circumstances you do not need to provide documentation or email your instructor. Instead, your test grade will automatically be evaluated based on the two tests you wrote. If you write all three tests your grade will be evaluated based on your best two (i.e., each test is worth 12.5 percent). The tests will be multiple choice a"
+}

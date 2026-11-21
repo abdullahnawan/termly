@@ -1,0 +1,55 @@
+{
+  "course_code": "PABI*6090",
+  "course_title": "Diagnostic Pathology II",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/pabi-6090-01-pabi_6090_01/index.html",
+  "assessments": [
+    {
+      "name": "Performance on Pathology Duty and Presentations in Rounds",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 30.0,
+      "confidence": 1,
+      "source_quote": "Performance on Pathology Duty and Presentations in Rounds \u00b7 30% \u00b7 N/A"
+    },
+    {
+      "name": "Examinations: Pathologic Description and Interpretation",
+      "type": "exam",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 30.0,
+      "confidence": 1,
+      "source_quote": "Examinations: Pathologic Description and Interpretation \u00b7 30% \u00b7 See CourseLink"
+    },
+    {
+      "name": "Examinations: Systemic Pathology",
+      "type": "exam",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 25.0,
+      "confidence": 1,
+      "source_quote": "Examinations: Systemic Pathology \u00b7 25% \u00b7 See CourseLink"
+    },
+    {
+      "name": "Case Report",
+      "type": "assignment",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Case Report \u00b7 10% \u00b7 See CourseLink"
+    },
+    {
+      "name": "Late Cases",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "Late Cases \u00b7 5% \u00b7 N/A"
+    }
+  ],
+  "grading_notes": null
+}

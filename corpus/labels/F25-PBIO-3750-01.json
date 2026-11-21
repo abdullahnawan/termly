@@ -1,0 +1,64 @@
+{
+  "course_code": "PBIO*3750",
+  "course_title": "Plant Tissue Culture",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/pbio-3750-01-pbio_3750_01/index.html",
+  "assessments": [
+    {
+      "name": "Test 1 (Quiz)",
+      "type": "quiz",
+      "due_date": "2025-09-25",
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Test 1 (Quiz) \u00b7 15% \u00b7 Sep 25"
+    },
+    {
+      "name": "Test 2 (Quiz)",
+      "type": "quiz",
+      "due_date": "2025-10-28",
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Test 2 (Quiz) \u00b7 15% \u00b7 Oct 28"
+    },
+    {
+      "name": "Lab reports",
+      "type": "lab",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 25.0,
+      "confidence": 1,
+      "source_quote": "Lab reports \u00b7 25 \u00b7 Oct 23- Nov 13"
+    },
+    {
+      "name": "Presentation",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Presentation \u00b7 10 \u00b7 Oct 31-Nov 29"
+    },
+    {
+      "name": "Class attendance and participation",
+      "type": "participation",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Class attendance and participation \u00b7 10 \u00b7 Sep 9- Dec 9"
+    },
+    {
+      "name": "Final Exam",
+      "type": "exam",
+      "due_date": "2025-12-10",
+      "due_time": "19:00",
+      "weight_pct": 25.0,
+      "confidence": 1,
+      "source_quote": "Final Exam \u00b7 25 \u00b7 TBD \u00b7 Date: 2025-12-10"
+    }
+  ],
+  "grading_notes": "Grading Schemes: Test 1 (15%) Tue, Sep 25, In Regular lecture hall during class hours Rapid fire type quiz/short answers which will be done during class time, IN CLASS. Students are expected to use their computers for the quizzes Test 2 (15%) Tue, Oct 28, Regular Lecture Hall done during class time, IN CLASS. Similar to test 1 on the subject areas covered after Test 1 Lab reports (25%) As detailed in the lab rubric that will be provided in the first lab. Presentation (10%) 2% for the timely subm"
+}

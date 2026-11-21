@@ -1,0 +1,64 @@
+{
+  "course_code": "MGMT*1000",
+  "course_title": "Introduction to Business",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/mgmt-1000-01-mgmt_1000_01/index.html",
+  "assessments": [
+    {
+      "name": "Contribution to classroom community (In Class Polling)",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Contribution to classroom community (In Class Polling) \u00b7 10 \u00b7 In Lecture Weeks 2-12"
+    },
+    {
+      "name": "Course Link Quizzes",
+      "type": "quiz",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Course Link Quizzes \u00b7 20 \u00b7 Weekly (See Schedule)"
+    },
+    {
+      "name": "Individual preparation for seminar",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Individual preparation for seminar \u00b7 20 \u00b7 Weekly (See Schedule)"
+    },
+    {
+      "name": "Term Tests x2",
+      "type": "midterm",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 60.0,
+      "confidence": 1,
+      "source_quote": "Term Tests x2 \u00b7 60 \u00b7 In Seminar Week of Oct 20 Week of Nov 17"
+    },
+    {
+      "name": "Capstone Project Component 1 Component 2 Component 3 Component 4 Component 5 Final Written Report Peer Evaluation",
+      "type": "project",
+      "due_date": null,
+      "due_time": "23:59",
+      "weight_pct": 60.0,
+      "confidence": 1,
+      "source_quote": "Capstone Project Component 1 Component 2 Component 3 Component 4 Component 5 Final Written Report Peer Evaluation \u00b7 60 \u00b7 - Week of Sept 22 Oct 16, 11:59pm Week of Oct 27 Week of Nov 10 Week of Nov 24 Dec 5 24 hours after component submissio"
+    },
+    {
+      "name": "Great Ethical Dilemma Case Submission",
+      "type": "other",
+      "due_date": "2025-11-28",
+      "due_time": null,
+      "weight_pct": 30.0,
+      "confidence": 1,
+      "source_quote": "Great Ethical Dilemma Case Submission \u00b7 30 \u00b7 November 28"
+    }
+  ],
+  "grading_notes": "Assessment Details In-Class Polling (10 pts.) We will use FeedbackFruits polling during lectures to make class interactive, gauge understanding, and provide immediate feedback. To earn marks, you must attend with a device that can access CourseLink. Each lecture counts as one session worth 5 points: 1 point for participating in at least 75% of questions, and 4 points for correct answers. The four lowest sessions will be dropped to allow for absences. Please DO NOT email me for missed lectures. I"
+}

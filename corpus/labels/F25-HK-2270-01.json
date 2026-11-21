@@ -1,0 +1,64 @@
+{
+  "course_code": "HK*2270",
+  "course_title": "Principles of Human Biomechanics",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/hk-2270-01-hk_2270_01/index.html",
+  "assessments": [
+    {
+      "name": "Tutorial Quiz #1",
+      "type": "quiz",
+      "due_date": "2025-09-24",
+      "due_time": null,
+      "weight_pct": 8.0,
+      "confidence": 1,
+      "source_quote": "Tutorial Quiz #1 \u00b7 8% \u00b7 In tutorial (Sept 24 or 25)"
+    },
+    {
+      "name": "Tutorial Assignment #1",
+      "type": "assignment",
+      "due_date": "2025-10-08",
+      "due_time": null,
+      "weight_pct": 8.0,
+      "confidence": 1,
+      "source_quote": "Tutorial Assignment #1 \u00b7 8% \u00b7 In tutorial (Oct 8 or 9)"
+    },
+    {
+      "name": "Midterm",
+      "type": "midterm",
+      "due_date": "2025-10-21",
+      "due_time": "11:20",
+      "weight_pct": 25.0,
+      "confidence": 1,
+      "source_quote": "Midterm \u00b7 25% \u00b7 In lecture (Tues Oct 21@ 10-11:20 am)"
+    },
+    {
+      "name": "Tutorial Quiz #2",
+      "type": "quiz",
+      "due_date": "2025-11-12",
+      "due_time": null,
+      "weight_pct": 12.0,
+      "confidence": 1,
+      "source_quote": "Tutorial Quiz #2 \u00b7 12% \u00b7 In tutorial (Nov 12 or 13)"
+    },
+    {
+      "name": "Tutorial Assignment #2",
+      "type": "assignment",
+      "due_date": "2025-11-26",
+      "due_time": null,
+      "weight_pct": 12.0,
+      "confidence": 1,
+      "source_quote": "Tutorial Assignment #2 \u00b7 12% \u00b7 In tutorial (Nov 26 or 27)"
+    },
+    {
+      "name": "Final Exam",
+      "type": "exam",
+      "due_date": "2025-12-12",
+      "due_time": "10:30",
+      "weight_pct": 35.0,
+      "confidence": 1,
+      "source_quote": "Final Exam \u00b7 35% \u00b7 Fri Dec 12 @ 8:30-10:30 am"
+    }
+  ],
+  "grading_notes": null
+}

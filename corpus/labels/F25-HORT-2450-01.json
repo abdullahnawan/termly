@@ -1,0 +1,55 @@
+{
+  "course_code": "HORT*2450",
+  "course_title": "Introduction to Turfgrass Science",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/hort-2450-01-hort_2450_01/index.html",
+  "assessments": [
+    {
+      "name": "Article Reviews",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Article Reviews \u00b7 10% \u00b7 Throughout"
+    },
+    {
+      "name": "Renovation Proposal with Ongoing Maintenance",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Renovation Proposal with Ongoing Maintenance \u00b7 15% \u00b7 10/06"
+    },
+    {
+      "name": "Lab Reports and Activities",
+      "type": "lab",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 25.0,
+      "confidence": 1,
+      "source_quote": "Lab Reports and Activities \u00b7 25% \u00b7 TBD"
+    },
+    {
+      "name": "Midterm",
+      "type": "midterm",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Midterm \u00b7 20% \u00b7 10/17"
+    },
+    {
+      "name": "Final",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 30.0,
+      "confidence": 1,
+      "source_quote": "Final \u00b7 30% \u00b7 12/12"
+    }
+  ],
+  "grading_notes": null
+}

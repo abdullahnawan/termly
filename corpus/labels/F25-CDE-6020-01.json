@@ -1,0 +1,37 @@
+{
+  "course_code": "CDE*6020",
+  "course_title": "Digital Development, Inclusive Innovation and Information Disorder",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/cde-6020-01-cde_6020_01/index.html",
+  "assessments": [
+    {
+      "name": "Assignment #1 Participation: Students actively participate in weekly seminars and complete various exercises related to digital development and information disorder. A full description of Assignment #1 is available on Courselink. Learning Outcomes Assessed: LO1-6",
+      "type": "participation",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 30.0,
+      "confidence": 1,
+      "source_quote": "Assignment #1 Participation: Students actively participate in weekly seminars and complete various exercises related to digital development and information disorder. A full description of Assignment #1 is available on Courselink. Learning O"
+    },
+    {
+      "name": "Assignment #2 Essay: Students will write an essay based on a thesis statement about digital development, inclusive innovation and information disorder. A full description of Assignment #2 is available on Courselink. Learning Outcome Assessed: LO2-4",
+      "type": "assignment",
+      "due_date": "2025-10-05",
+      "due_time": null,
+      "weight_pct": 30.0,
+      "confidence": 1,
+      "source_quote": "Assignment #2 Essay: Students will write an essay based on a thesis statement about digital development, inclusive innovation and information disorder. A full description of Assignment #2 is available on Courselink. Learning Outcome Assesse"
+    },
+    {
+      "name": "Assignment #3: Capstone Project: Students in small groups (2-3) will complete a capstone project on the analysis of a case and design a training program (2-3 days) to combat information disorder and support inclusive digital innovation within a selected community of practice. A full description of Assignment #3 is available on Courselink. Learning Outcome Assessed: LO3, LO5-7",
+      "type": "project",
+      "due_date": "2025-11-30",
+      "due_time": null,
+      "weight_pct": 40.0,
+      "confidence": 1,
+      "source_quote": "Assignment #3: Capstone Project: Students in small groups (2-3) will complete a capstone project on the analysis of a case and design a training program (2-3 days) to combat information disorder and support inclusive digital innovation with"
+    }
+  ],
+  "grading_notes": null
+}

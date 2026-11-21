@@ -1,0 +1,55 @@
+{
+  "course_code": "DTM*1010",
+  "course_title": "Landscape Plants for Turfgrass Managers",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/dtm-1010-01-dtm_1010_01/index.html",
+  "assessments": [
+    {
+      "name": "Weekly Plant ID Quiz",
+      "type": "quiz",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 4.0,
+      "confidence": 1,
+      "source_quote": "Weekly Plant ID Quiz \u00b7 10x4% \u00b7 Weekly Lab period"
+    },
+    {
+      "name": "Content Quiz #1",
+      "type": "quiz",
+      "due_date": "2025-10-06",
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Content Quiz #1 \u00b7 15% \u00b7 Oct 6"
+    },
+    {
+      "name": "Content Quiz #2",
+      "type": "quiz",
+      "due_date": "2025-11-03",
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Content Quiz #2 \u00b7 15% \u00b7 Nov 3"
+    },
+    {
+      "name": "Content Quiz #3",
+      "type": "quiz",
+      "due_date": "2025-11-24",
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Content Quiz #3 \u00b7 15% \u00b7 Nov 24"
+    },
+    {
+      "name": "Critical Analysis Report",
+      "type": "assignment",
+      "due_date": "2025-10-24",
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Critical Analysis Report \u00b7 15% \u00b7 Oct 24"
+    }
+  ],
+  "grading_notes": null
+}

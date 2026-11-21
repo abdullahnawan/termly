@@ -1,0 +1,55 @@
+{
+  "course_code": "DATA*6200",
+  "course_title": "Data Manipulation and Visualization",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/data-6200-01-data_6200_01/index.html",
+  "assessments": [
+    {
+      "name": "Assignment 1",
+      "type": "assignment",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 25.0,
+      "confidence": 1,
+      "source_quote": "Assignment 1 \u00b7 25%"
+    },
+    {
+      "name": "Assignment 2",
+      "type": "assignment",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 25.0,
+      "confidence": 1,
+      "source_quote": "Assignment 2 \u00b7 25%"
+    },
+    {
+      "name": "Project presentation",
+      "type": "project",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Project presentation \u00b7 10%"
+    },
+    {
+      "name": "Project Report + Deliverable",
+      "type": "project",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 30.0,
+      "confidence": 1,
+      "source_quote": "Project Report + Deliverable \u00b7 30%"
+    },
+    {
+      "name": "Participation",
+      "type": "participation",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Participation \u00b7 10%"
+    }
+  ],
+  "grading_notes": null
+}

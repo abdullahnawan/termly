@@ -1,0 +1,46 @@
+{
+  "course_code": "KIN*1210",
+  "course_title": "Athletic Coaching Techniques",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/kin-1210-01-kin_1210_01/index.html",
+  "assessments": [
+    {
+      "name": "Completion of daily in-class activities",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "Completion of daily in-class activities \u00b7 12x 5% = 60% \u00b7 Weekly - ongoing"
+    },
+    {
+      "name": "Completion of all coach.ca modules",
+      "type": "other",
+      "due_date": "2025-12-01",
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Completion of all coach.ca modules \u00b7 10% \u00b7 Week 12 - Dec 1st"
+    },
+    {
+      "name": "Mid-term Assignment",
+      "type": "midterm",
+      "due_date": "2025-10-10",
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Mid-term Assignment \u00b7 15% \u00b7 Week 6 - Oct 10th"
+    },
+    {
+      "name": "Final Group Presentation",
+      "type": "other",
+      "due_date": "2025-11-28",
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Final Group Presentation \u00b7 15% \u00b7 Week 12 - Nov 28th"
+    }
+  ],
+  "grading_notes": null
+}

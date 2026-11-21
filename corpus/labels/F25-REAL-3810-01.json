@@ -1,0 +1,46 @@
+{
+  "course_code": "REAL*3810",
+  "course_title": "Real Estate Market Analysis",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/real-3810-01-real_3810_01/index.html",
+  "assessments": [
+    {
+      "name": "Peer crits (+ instructor inputs)",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 60.0,
+      "confidence": 1,
+      "source_quote": "Peer crits (+ instructor inputs) \u00b7 60% \u00b7 (a) October 20, 22: Microdata analysis (15% + 5%) (b) November 10, 12: Spatial market analysis (15% + 5%) (c) Last week of class: Final presentation (15% + 5%)"
+    },
+    {
+      "name": "Instructor's assessment of project",
+      "type": "project",
+      "due_date": "2025-12-01",
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Instructor's assessment of project \u00b7 20% \u00b7 December 1"
+    },
+    {
+      "name": "Participation/contributions",
+      "type": "participation",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Participation/contributions \u00b7 10% \u00b7 Throughout the term"
+    },
+    {
+      "name": "Professionalism",
+      "type": "participation",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Professionalism \u00b7 10% \u00b7 Throughout the term"
+    }
+  ],
+  "grading_notes": "Peer crits and instructor's assessment of project: Peer crits and my assessment of the project are based on the term project. The term project is due on December 1 at 11:59pm. Please upload one submission per group to Dropbox in CourseLink. Make sure you have all your group members' name and ID number included in the report. Participation: A student's participation grade will be based on the student's active involvement and contributions in class. Attendance is not the same as participation but "
+}

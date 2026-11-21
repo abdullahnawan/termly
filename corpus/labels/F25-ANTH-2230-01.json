@@ -1,0 +1,55 @@
+{
+  "course_code": "ANTH*2230",
+  "course_title": "Regional Ethnography",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/anth-2230-01-anth_2230_01/index.html",
+  "assessments": [
+    {
+      "name": "In-class Mid-Term Exam 1",
+      "type": "midterm",
+      "due_date": "2025-09-30",
+      "due_time": null,
+      "weight_pct": 25.0,
+      "confidence": 1,
+      "source_quote": "In-class Mid-Term Exam 1 \u00b7 25% \u00b7 Sept. 30"
+    },
+    {
+      "name": "In-class Mid-Term Exam 2",
+      "type": "midterm",
+      "due_date": "2025-10-28",
+      "due_time": null,
+      "weight_pct": 25.0,
+      "confidence": 1,
+      "source_quote": "In-class Mid-Term Exam 2 \u00b7 25% \u00b7 Oct. 28"
+    },
+    {
+      "name": "In-class Mid-Term Exam 3",
+      "type": "midterm",
+      "due_date": "2025-11-20",
+      "due_time": null,
+      "weight_pct": 25.0,
+      "confidence": 1,
+      "source_quote": "In-class Mid-Term Exam 3 \u00b7 25% \u00b7 Nov. 20"
+    },
+    {
+      "name": "Final Take-Home Exam",
+      "type": "exam",
+      "due_date": "2025-12-03",
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Final Take-Home Exam \u00b7 20% \u00b7 Dec. 3"
+    },
+    {
+      "name": "Discussion Leader",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "Discussion Leader \u00b7 5% \u00b7 Various (See the Class Schedule): 9/9 (Last Names A-BO), 9/16 (Last Names BP-DI), 9/25 (Last Names DJ-GR), 10/7 (Last Names GS-J), 10/16 (Last Names K-MB), 10/23 (Last Names MC-P), 11/4 (Last Names Q-SM), 11/11(Last"
+    }
+  ],
+  "grading_notes": "Assessments A. Three Mid-Term Exams Mid-term Exam (1): Sept 30 You will be responsible for all the lectures, readings, and course materials covered between the first class day and September 25. Mid-term Exam (2): Oct 28 You will be responsible for all the lectures, readings, and course materials covered between October 2 and 23. Mid-term Exam (3): Nov 20 You will be responsible for all the lectures, readings, and course materials covered between October 30 and November 18. Format: Typically, a m"
+}

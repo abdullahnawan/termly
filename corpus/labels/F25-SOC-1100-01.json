@@ -1,0 +1,73 @@
+{
+  "course_code": "SOC*1100",
+  "course_title": "Introduction to Sociology",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/soc-1100-01-soc_1100_01/index.html",
+  "assessments": [
+    {
+      "name": "Midterm Exam",
+      "type": "midterm",
+      "due_date": "2025-10-15",
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Midterm Exam \u00b7 20% \u00b7 Wednesday October 15"
+    },
+    {
+      "name": "TopHat Questions in lecture",
+      "type": "other",
+      "due_date": "2025-11-21",
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "TopHat Questions in lecture \u00b7 10% \u00b7 November 21"
+    },
+    {
+      "name": "Canadian Case Studies: Questions (TopHat)",
+      "type": "other",
+      "due_date": "2025-11-21",
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Canadian Case Studies: Questions (TopHat) \u00b7 20% \u00b7 November 21"
+    },
+    {
+      "name": "Revel Quizzes (in Pearson etext)",
+      "type": "quiz",
+      "due_date": "2025-11-21",
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "Revel Quizzes (in Pearson etext) \u00b7 5% \u00b7 November 21"
+    },
+    {
+      "name": "Essay Proposal",
+      "type": "assignment",
+      "due_date": "2025-10-08",
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "Essay Proposal \u00b7 5% \u00b7 October 8"
+    },
+    {
+      "name": "Essay",
+      "type": "assignment",
+      "due_date": "2025-11-05",
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Essay \u00b7 15% \u00b7 November 5"
+    },
+    {
+      "name": "Final Exam",
+      "type": "exam",
+      "due_date": "2025-12-06",
+      "due_time": null,
+      "weight_pct": 25.0,
+      "confidence": 1,
+      "source_quote": "Final Exam \u00b7 25% \u00b7 December 6"
+    }
+  ],
+  "grading_notes": null
+}

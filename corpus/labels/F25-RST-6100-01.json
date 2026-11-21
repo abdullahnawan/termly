@@ -1,0 +1,46 @@
+{
+  "course_code": "RST*6100",
+  "course_title": "Integrative Research Methods I",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/rst-6100-01-rst_6100_01/index.html",
+  "assessments": [
+    {
+      "name": "Weekly Reflective Journal (template will be provided)",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Weekly Reflective Journal (template will be provided) \u00b7 15% \u00b7 Weekly starting Week 2"
+    },
+    {
+      "name": "Annotated Bibliography",
+      "type": "other",
+      "due_date": "2025-11-03",
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Annotated Bibliography \u00b7 20% \u00b7 November 3"
+    },
+    {
+      "name": "In-class Learning Facilitation",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "In-class Learning Facilitation \u00b7 20% \u00b7 Starting Week 6"
+    },
+    {
+      "name": "Research Proposal Draft",
+      "type": "other",
+      "due_date": "2025-12-08",
+      "due_time": null,
+      "weight_pct": 40.0,
+      "confidence": 1,
+      "source_quote": "Research Proposal Draft \u00b7 40% \u00b7 December 8"
+    }
+  ],
+  "grading_notes": null
+}

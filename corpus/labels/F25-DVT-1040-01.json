@@ -1,0 +1,82 @@
+{
+  "course_code": "DVT*1040",
+  "course_title": "Medical Exercises I",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/dvt-1040-01-dvt_1040_01/index.html",
+  "assessments": [
+    {
+      "name": "Sanitation Quiz",
+      "type": "quiz",
+      "due_date": "2025-09-12",
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "Sanitation Quiz \u00b7 5% \u00b7 September 12th"
+    },
+    {
+      "name": "Test #1",
+      "type": "other",
+      "due_date": "2025-09-29",
+      "due_time": null,
+      "weight_pct": 18.33,
+      "confidence": 1,
+      "source_quote": "Test #1 \u00b7 18.33% \u00b7 September 29th"
+    },
+    {
+      "name": "Test #2",
+      "type": "other",
+      "due_date": "2025-10-27",
+      "due_time": null,
+      "weight_pct": 18.33,
+      "confidence": 1,
+      "source_quote": "Test #2 \u00b7 18.33% \u00b7 October 27th"
+    },
+    {
+      "name": "Test #3",
+      "type": "other",
+      "due_date": "2025-11-10",
+      "due_time": null,
+      "weight_pct": 18.34,
+      "confidence": 1,
+      "source_quote": "Test #3 \u00b7 18.34% \u00b7 November 10th"
+    },
+    {
+      "name": "Fear Free Shelter Program-Certificate",
+      "type": "other",
+      "due_date": "2025-10-17",
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "Fear Free Shelter Program-Certificate \u00b7 5% \u00b7 October 17th"
+    },
+    {
+      "name": "Kennel Duty Assignment and SOP Quiz",
+      "type": "quiz",
+      "due_date": "2025-09-14",
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Kennel Duty Assignment and SOP Quiz \u00b7 10% \u00b7 SOP-September 14th Kennels-last shift of kennels"
+    },
+    {
+      "name": "Skills Assessments",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Skills Assessments \u00b7 10% \u00b7 September-November"
+    },
+    {
+      "name": "Practical Exam",
+      "type": "lab",
+      "due_date": "2025-11-24",
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Practical Exam \u00b7 15% \u00b7 November 24th, 26th, and 27th"
+    }
+  ],
+  "grading_notes": null
+}

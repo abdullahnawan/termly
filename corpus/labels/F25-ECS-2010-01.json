@@ -1,0 +1,55 @@
+{
+  "course_code": "ECS*2010",
+  "course_title": "Observational Pedagogies: Reflection and Documentation",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/ecs-2010-01-ecs_2010_01/index.html",
+  "assessments": [
+    {
+      "name": "Weekly In-Class Assignments",
+      "type": "assignment",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Weekly In-Class Assignments \u00b7 20% \u00b7 Weekly"
+    },
+    {
+      "name": "Research Project Part A: presentation and written submission due",
+      "type": "project",
+      "due_date": "2025-10-05",
+      "due_time": null,
+      "weight_pct": 25.0,
+      "confidence": 1,
+      "source_quote": "Research Project Part A: presentation and written submission due \u00b7 25% \u00b7 Oct. 5 midnight"
+    },
+    {
+      "name": "Documenting Children's Learning In Class Assignment",
+      "type": "assignment",
+      "due_date": "2025-11-03",
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Documenting Children's Learning In Class Assignment \u00b7 15% \u00b7 Nov. 3 In Class"
+    },
+    {
+      "name": "Research Project Part B Due",
+      "type": "project",
+      "due_date": "2025-11-23",
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Research Project Part B Due \u00b7 20% \u00b7 Nov. 23 midnight"
+    },
+    {
+      "name": "Final Test",
+      "type": "other",
+      "due_date": "2025-12-01",
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Final Test \u00b7 20% \u00b7 Dec. 1 midnight"
+    }
+  ],
+  "grading_notes": null
+}

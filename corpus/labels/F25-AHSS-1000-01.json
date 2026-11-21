@@ -1,0 +1,46 @@
+{
+  "course_code": "AHSS*1000",
+  "course_title": "Microeconomics",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/ahss-1000-01-ahss_1000_01/index.html",
+  "assessments": [
+    {
+      "name": "10 online Assignments",
+      "type": "assignment",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "10 online Assignments \u00b7 20% \u00b7 will be posted on Pearson MyLab"
+    },
+    {
+      "name": "Midterm Test # 1",
+      "type": "midterm",
+      "due_date": "2025-09-30",
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Midterm Test # 1 \u00b7 20% \u00b7 September 30 (in person, in class)"
+    },
+    {
+      "name": "Midterm Test # 2",
+      "type": "midterm",
+      "due_date": "2025-11-04",
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Midterm Test # 2 \u00b7 20% \u00b7 November 4 (in person, in class)"
+    },
+    {
+      "name": "Final Exam",
+      "type": "exam",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 40.0,
+      "confidence": 1,
+      "source_quote": "Final Exam \u00b7 40% \u00b7 See the Guelph-Humber Exam Schedule ( https://www.guelphhumber.ca/registrar/schedules )"
+    }
+  ],
+  "grading_notes": null
+}

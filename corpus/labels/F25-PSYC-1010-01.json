@@ -1,0 +1,37 @@
+{
+  "course_code": "PSYC*1010",
+  "course_title": "Making Sense of Data in Psychological Research",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/psyc-1010-01-psyc_1010_01/index.html",
+  "assessments": [
+    {
+      "name": "Progress Check Quizzes @ 5% Each",
+      "type": "quiz",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 50.0,
+      "confidence": 1,
+      "source_quote": "Progress Check Quizzes @ 5% Each \u00b7 50 \u00b7 End of Class on Last Day of Classes"
+    },
+    {
+      "name": "Mid-Term Exam",
+      "type": "midterm",
+      "due_date": "2025-10-17",
+      "due_time": null,
+      "weight_pct": 25.0,
+      "confidence": 1,
+      "source_quote": "Mid-Term Exam \u00b7 25 \u00b7 October 17th"
+    },
+    {
+      "name": "Final Exam",
+      "type": "exam",
+      "due_date": "2025-12-01",
+      "due_time": "14:30",
+      "weight_pct": 25.0,
+      "confidence": 1,
+      "source_quote": "Final Exam \u00b7 25 \u00b7 TBD \u00b7 Date: 2025-12-01"
+    }
+  ],
+  "grading_notes": "How Grading Will Work Progress Check Quizzes To help you stay up to date, a weekly progress check quiz will be made available to you on-line immediately after most Friday classes. The quizzes are mastery quizzes. You can take them as many times as you like. You will receive 5% toward your final grade for each quiz that you take (i.e., the quizzes comprise 50% of your final mark). There are ten quizzes in total. PLEASE NOTE: The quizzes will no longer be available after class on the last day of c"
+}

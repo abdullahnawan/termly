@@ -1,0 +1,46 @@
+{
+  "course_code": "CSS*1030",
+  "course_title": "Issues in Advocacy and Social Justice",
+  "term": "F25",
+  "section": "DE01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/css-1030-de01-css_1030_de01/index.html",
+  "assessments": [
+    {
+      "name": "Weekly Quizzes (6)",
+      "type": "quiz",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 25.0,
+      "confidence": 1,
+      "source_quote": "Weekly Quizzes (6) \u00b7 25% \u00b7 Weekly"
+    },
+    {
+      "name": "Discussion Participation",
+      "type": "participation",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 25.0,
+      "confidence": 1,
+      "source_quote": "Discussion Participation \u00b7 25% \u00b7 Weeks 2, 4, and 6"
+    },
+    {
+      "name": "Literature Review",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 30.0,
+      "confidence": 1,
+      "source_quote": "Literature Review \u00b7 30% \u00b7 Week 6"
+    },
+    {
+      "name": "Final Exam",
+      "type": "exam",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Final Exam \u00b7 20% \u00b7 Week 6"
+    }
+  ],
+  "grading_notes": null
+}

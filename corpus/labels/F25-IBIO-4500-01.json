@@ -1,0 +1,82 @@
+{
+  "course_code": "IBIO*4500",
+  "course_title": "Research in Integrative Biology I",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/ibio-4500-01-ibio_4500_01/index.html",
+  "assessments": [
+    {
+      "name": "Reflective Essay 1",
+      "type": "assignment",
+      "due_date": "2025-09-14",
+      "due_time": null,
+      "weight_pct": 2.5,
+      "confidence": 1,
+      "source_quote": "Reflective Essay 1 \u00b7 2.5% \u00b7 Week 3 (Sept 14)"
+    },
+    {
+      "name": "Oral Presentation 1",
+      "type": "other",
+      "due_date": "2025-09-19",
+      "due_time": null,
+      "weight_pct": 2.5,
+      "confidence": 1,
+      "source_quote": "Oral Presentation 1 \u00b7 2.5% \u00b7 Week 3 (Sept 19)"
+    },
+    {
+      "name": "Written Proposal",
+      "type": "other",
+      "due_date": "2025-10-05",
+      "due_time": null,
+      "weight_pct": 12.5,
+      "confidence": 1,
+      "source_quote": "Written Proposal \u00b7 12.5% \u00b7 Week 6 (Oct 5)"
+    },
+    {
+      "name": "Oral Presentation 2",
+      "type": "other",
+      "due_date": "2025-10-24",
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "Oral Presentation 2 \u00b7 5% \u00b7 Week 8 (Oct 24)"
+    },
+    {
+      "name": "Oral Presentation 3",
+      "type": "other",
+      "due_date": "2025-11-28",
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Oral Presentation 3 \u00b7 20% \u00b7 Week 13 (Nov 28)"
+    },
+    {
+      "name": "Written Final Research Report",
+      "type": "assignment",
+      "due_date": "2025-12-03",
+      "due_time": null,
+      "weight_pct": 40.0,
+      "confidence": 1,
+      "source_quote": "Written Final Research Report \u00b7 40% \u00b7 Week 14 (Dec 3)"
+    },
+    {
+      "name": "Reflective Essay 2",
+      "type": "assignment",
+      "due_date": "2025-12-14",
+      "due_time": null,
+      "weight_pct": 2.5,
+      "confidence": 1,
+      "source_quote": "Reflective Essay 2 \u00b7 2.5% \u00b7 Week 16 (Dec 14)"
+    },
+    {
+      "name": "Research Effort grade from Advisor",
+      "type": "other",
+      "due_date": "2025-12-17",
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Research Effort grade from Advisor \u00b7 15% \u00b7 Week 16 (Dec 17)"
+    }
+  ],
+  "grading_notes": null
+}

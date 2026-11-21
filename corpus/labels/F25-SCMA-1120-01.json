@@ -1,0 +1,46 @@
+{
+  "course_code": "SCMA*1120",
+  "course_title": "Cell Biology",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/scma-1120-01-scma_1120_01/index.html",
+  "assessments": [
+    {
+      "name": "Theory Quizzes",
+      "type": "quiz",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Theory Quizzes \u00b7 15% \u00b7 Throughout the semester"
+    },
+    {
+      "name": "Lab Assignments",
+      "type": "lab",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 30.0,
+      "confidence": 1,
+      "source_quote": "Lab Assignments \u00b7 30% \u00b7 Throughout the semester"
+    },
+    {
+      "name": "Midterm Exam",
+      "type": "midterm",
+      "due_date": "2025-10-08",
+      "due_time": null,
+      "weight_pct": 25.0,
+      "confidence": 1,
+      "source_quote": "Midterm Exam \u00b7 25% \u00b7 Wednesday, October 8, 2025"
+    },
+    {
+      "name": "Final Exam",
+      "type": "exam",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 30.0,
+      "confidence": 1,
+      "source_quote": "Final Exam \u00b7 30% \u00b7 Final Exam Period"
+    }
+  ],
+  "grading_notes": null
+}

@@ -1,0 +1,37 @@
+{
+  "course_code": "AHSS*1030",
+  "course_title": "Introduction to Organizational Behaviour",
+  "term": "F25",
+  "section": "DE01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/ahss-1030-de01-ahss_1030_de01/index.html",
+  "assessments": [
+    {
+      "name": "Weekly Quizzes",
+      "type": "quiz",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 30.0,
+      "confidence": 1,
+      "source_quote": "Weekly Quizzes \u00b7 30% \u00b7 Sunday of each week"
+    },
+    {
+      "name": "Leadership Essay",
+      "type": "assignment",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 40.0,
+      "confidence": 1,
+      "source_quote": "Leadership Essay \u00b7 40% \u00b7 Week 6"
+    },
+    {
+      "name": "Discussion Participation",
+      "type": "participation",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 30.0,
+      "confidence": 1,
+      "source_quote": "Discussion Participation \u00b7 30% \u00b7 Each week due Sundays"
+    }
+  ],
+  "grading_notes": null
+}

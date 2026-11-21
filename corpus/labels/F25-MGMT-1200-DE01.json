@@ -1,0 +1,55 @@
+{
+  "course_code": "MGMT*1200",
+  "course_title": "Principles of Management",
+  "term": "F25",
+  "section": "DE01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/mgmt-1200-de01-mgmt_1200_de01/index.html",
+  "assessments": [
+    {
+      "name": "Unit Quizzes (10 of 12) (individual)",
+      "type": "quiz",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Unit Quizzes (10 of 12) (individual) \u00b7 15% \u00b7 Weekly"
+    },
+    {
+      "name": "Final Exam (individual)",
+      "type": "exam",
+      "due_date": "2025-12-12",
+      "due_time": "19:00",
+      "weight_pct": 30.0,
+      "confidence": 1,
+      "source_quote": "Final Exam (individual) \u00b7 30% \u00b7 See WebAdvisor \u00b7 Date: 2025-12-12"
+    },
+    {
+      "name": "Management Brief (group)",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Management Brief (group) \u00b7 20% \u00b7 See Outline"
+    },
+    {
+      "name": "Interviewing a Manager (group)",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Interviewing a Manager (group) \u00b7 15% \u00b7 See Outline"
+    },
+    {
+      "name": "Midterm Exam (individual)",
+      "type": "midterm",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Midterm Exam (individual) \u00b7 20% \u00b7 See Outline"
+    }
+  ],
+  "grading_notes": null
+}

@@ -1,0 +1,64 @@
+{
+  "course_code": "FARE*2410",
+  "course_title": "Agri-food Markets and Policy",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/fare-2410-01-fare_2410_01/index.html",
+  "assessments": [
+    {
+      "name": "Assignments (3)",
+      "type": "assignment",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Assignments (3) \u00b7 15% \u00b7 #1: Week 5, Sep. 30 (Tue) #2: Week 9, Oct. 28 (Tue) #3: Week 12: Nov. 18 (Tue)"
+    },
+    {
+      "name": "Mid-term exam",
+      "type": "midterm",
+      "due_date": "2025-10-09",
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Mid-term exam \u00b7 20% \u00b7 Week 6: Oct. 9 (Thu) in class"
+    },
+    {
+      "name": "Agri-food policy debate progress memo",
+      "type": "other",
+      "due_date": "2025-10-21",
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "Agri-food policy debate progress memo \u00b7 5% \u00b7 Week 8: Oct. 21(Tue)"
+    },
+    {
+      "name": "Agri-food policy debate presentation",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Agri-food policy debate presentation \u00b7 20% \u00b7 Week 13: Nov 25 (Tue), Nov 27 (Thu)"
+    },
+    {
+      "name": "Agri-food policy debate individual reflection",
+      "type": "other",
+      "due_date": "2025-11-28",
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "Agri-food policy debate individual reflection \u00b7 5% \u00b7 Week 13: Nov 28 (Fri)"
+    },
+    {
+      "name": "Final exam",
+      "type": "exam",
+      "due_date": "2025-12-09",
+      "due_time": null,
+      "weight_pct": 35.0,
+      "confidence": 1,
+      "source_quote": "Final exam \u00b7 35% \u00b7 Dec. 9 (Tue)"
+    }
+  ],
+  "grading_notes": null
+}

@@ -1,0 +1,64 @@
+{
+  "course_code": "BIOM*3010",
+  "course_title": "Biomedical Comparative Anatomy",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/biom-3010-01-biom_3010_01/index.html",
+  "assessments": [
+    {
+      "name": "Midterm exam 1",
+      "type": "midterm",
+      "due_date": "2025-09-29",
+      "due_time": null,
+      "weight_pct": 32.0,
+      "confidence": 1,
+      "source_quote": "Midterm exam 1 \u00b7 32% \u00b7 Sept. 29"
+    },
+    {
+      "name": "Mini-bellringer test 1",
+      "type": "other",
+      "due_date": "2025-10-21",
+      "due_time": null,
+      "weight_pct": 2.0,
+      "confidence": 1,
+      "source_quote": "Mini-bellringer test 1 \u00b7 2% \u00b7 Oct. 21 or 23"
+    },
+    {
+      "name": "Midterm exam 2",
+      "type": "midterm",
+      "due_date": "2025-10-27",
+      "due_time": null,
+      "weight_pct": 32.0,
+      "confidence": 1,
+      "source_quote": "Midterm exam 2 \u00b7 32% \u00b7 Oct 27"
+    },
+    {
+      "name": "Mini-bellringer test 2",
+      "type": "other",
+      "due_date": "2025-11-11",
+      "due_time": null,
+      "weight_pct": 2.0,
+      "confidence": 1,
+      "source_quote": "Mini-bellringer test 2 \u00b7 2% \u00b7 Nov 11 or 13"
+    },
+    {
+      "name": "Midterm exam 3",
+      "type": "midterm",
+      "due_date": "2025-11-24",
+      "due_time": null,
+      "weight_pct": 32.0,
+      "confidence": 1,
+      "source_quote": "Midterm exam 3 \u00b7 32% \u00b7 Nov 24"
+    },
+    {
+      "name": "Final exam",
+      "type": "exam",
+      "due_date": "2025-12-11",
+      "due_time": "14:30",
+      "weight_pct": 32.0,
+      "confidence": 1,
+      "source_quote": "Final exam \u00b7 32% \u00b7 Dec TBD \u00b7 Date: 2025-12-11"
+    }
+  ],
+  "grading_notes": null
+}

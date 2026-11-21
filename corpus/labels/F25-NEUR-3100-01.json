@@ -1,0 +1,46 @@
+{
+  "course_code": "NEUR*3100",
+  "course_title": "Molecular Mechanisms of Neurological Disorders",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/neur-3100-01-neur_3100_01/index.html",
+  "assessments": [
+    {
+      "name": "Assignment Part 1 Cover letter",
+      "type": "assignment",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Assignment Part 1 Cover letter \u00b7 10% 5% \u00b7 Week 4 (September 24) Week 5 (October 1)"
+    },
+    {
+      "name": "Mid-Term Exam",
+      "type": "midterm",
+      "due_date": "2025-10-20",
+      "due_time": null,
+      "weight_pct": 25.0,
+      "confidence": 1,
+      "source_quote": "Mid-Term Exam \u00b7 25% \u00b7 Week 8 (October 20)"
+    },
+    {
+      "name": "Assignment Part 2",
+      "type": "assignment",
+      "due_date": "2025-11-19",
+      "due_time": null,
+      "weight_pct": 25.0,
+      "confidence": 1,
+      "source_quote": "Assignment Part 2 \u00b7 25% \u00b7 Week 12 (November 19)"
+    },
+    {
+      "name": "Final Exam",
+      "type": "exam",
+      "due_date": "2025-12-09",
+      "due_time": null,
+      "weight_pct": 35.0,
+      "confidence": 1,
+      "source_quote": "Final Exam \u00b7 35% \u00b7 Week 15 (December 9)"
+    }
+  ],
+  "grading_notes": null
+}

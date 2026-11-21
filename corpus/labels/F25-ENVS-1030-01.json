@@ -1,0 +1,91 @@
+{
+  "course_code": "ENVS*1030",
+  "course_title": "Introduction to Environmental Sciences",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/envs-1030-01-envs_1030_01/index.html",
+  "assessments": [
+    {
+      "name": "Group Contract 1",
+      "type": "other",
+      "due_date": "2025-09-15",
+      "due_time": null,
+      "weight_pct": 2.5,
+      "confidence": 1,
+      "source_quote": "Group Contract 1 \u00b7 2.5 \u00b7 Week of September 15th (Day of Lab)"
+    },
+    {
+      "name": "Scientific Study Design Presentation",
+      "type": "other",
+      "due_date": "2025-09-22",
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "Scientific Study Design Presentation \u00b7 5 \u00b7 Week of September 22nd (Day of Lab)"
+    },
+    {
+      "name": "The Job Search",
+      "type": "other",
+      "due_date": "2025-10-03",
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "The Job Search \u00b7 10 \u00b7 October 3rd"
+    },
+    {
+      "name": "Midterm Exam",
+      "type": "midterm",
+      "due_date": "2025-10-17",
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Midterm Exam \u00b7 20 \u00b7 October 17th"
+    },
+    {
+      "name": "Group Contract 2",
+      "type": "other",
+      "due_date": "2025-10-27",
+      "due_time": null,
+      "weight_pct": 2.5,
+      "confidence": 1,
+      "source_quote": "Group Contract 2 \u00b7 2.5 \u00b7 Week of October 27th (Day of Lab)"
+    },
+    {
+      "name": "Media Article Analysis",
+      "type": "other",
+      "due_date": "2025-10-30",
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Media Article Analysis \u00b7 15 \u00b7 October 30th"
+    },
+    {
+      "name": "Debate",
+      "type": "other",
+      "due_date": "2025-11-10",
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Debate \u00b7 10 \u00b7 Week of November 10th (Day of Lab)"
+    },
+    {
+      "name": "Poster Presentations",
+      "type": "other",
+      "due_date": "2025-11-17",
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Poster Presentations \u00b7 15 \u00b7 Week of November 17th (Day of Lab)"
+    },
+    {
+      "name": "Final Exam",
+      "type": "exam",
+      "due_date": "2025-12-08",
+      "due_time": "19:00",
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Final Exam \u00b7 20 \u00b7 TBD \u00b7 Date: 2025-12-08"
+    }
+  ],
+  "grading_notes": null
+}

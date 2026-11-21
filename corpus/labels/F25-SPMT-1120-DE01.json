@@ -1,0 +1,37 @@
+{
+  "course_code": "SPMT*1120",
+  "course_title": "Dynamics of Sport Fans",
+  "term": "F25",
+  "section": "DE01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/spmt-1120-de01-spmt_1120_de01/index.html",
+  "assessments": [
+    {
+      "name": "Unit Quizzes (10 at 4% each)",
+      "type": "quiz",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 40.0,
+      "confidence": 1,
+      "source_quote": "Unit Quizzes (10 at 4% each) \u00b7 40% \u00b7 End of each unit"
+    },
+    {
+      "name": "Learning Exercises (5 at 8% each)",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 40.0,
+      "confidence": 1,
+      "source_quote": "Learning Exercises (5 at 8% each) \u00b7 40% \u00b7 End of each unit"
+    },
+    {
+      "name": "Mini-Unit Assessment*",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Mini-Unit Assessment* \u00b7 20% \u00b7 End of Unit 12 and Exam Period"
+    }
+  ],
+  "grading_notes": null
+}

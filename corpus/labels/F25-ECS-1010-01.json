@@ -1,0 +1,46 @@
+{
+  "course_code": "ECS*1010",
+  "course_title": "Infant and Toddler Development",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/ecs-1010-01-ecs_1010_01/index.html",
+  "assessments": [
+    {
+      "name": "Final Exam",
+      "type": "exam",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 30.0,
+      "confidence": 1,
+      "source_quote": "Final Exam \u00b7 30% \u00b7 During Final Exam period"
+    },
+    {
+      "name": "Weekly Quizzes",
+      "type": "quiz",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 45.0,
+      "confidence": 1,
+      "source_quote": "Weekly Quizzes \u00b7 45% (10 X 5%) Top 9 marks kept \u00b7 Weekly"
+    },
+    {
+      "name": "Written Assignment",
+      "type": "assignment",
+      "due_date": "2025-12-03",
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Written Assignment \u00b7 20% \u00b7 Dec 3"
+    },
+    {
+      "name": "Academic Integrity Module + Algorithms and You Module Completion",
+      "type": "other",
+      "due_date": "2025-09-24",
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "Academic Integrity Module + Algorithms and You Module Completion \u00b7 5% \u00b7 Sept 24"
+    }
+  ],
+  "grading_notes": null
+}

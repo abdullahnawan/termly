@@ -1,0 +1,37 @@
+{
+  "course_code": "PHIL*1010",
+  "course_title": "Social and Political Issues",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/phil-1010-01-phil_1010_01/index.html",
+  "assessments": [
+    {
+      "name": "8 Quizzes (8 x 2.5) (learning outcomes 1-4)",
+      "type": "quiz",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "8 Quizzes (8 x 2.5) (learning outcomes 1-4) \u00b7 20% \u00b7 see schedule of topics"
+    },
+    {
+      "name": "Midterm (learning outcomes 1-4)",
+      "type": "midterm",
+      "due_date": "2025-10-17",
+      "due_time": null,
+      "weight_pct": 35.0,
+      "confidence": 1,
+      "source_quote": "Midterm (learning outcomes 1-4) \u00b7 35% \u00b7 October 17"
+    },
+    {
+      "name": "Final Exam (learning outcomes 1-4)",
+      "type": "exam",
+      "due_date": "2025-12-09",
+      "due_time": "11:30",
+      "weight_pct": 45.0,
+      "confidence": 1,
+      "source_quote": "Final Exam (learning outcomes 1-4) \u00b7 45% \u00b7 December 9 11:30am-1:30pm"
+    }
+  ],
+  "grading_notes": null
+}

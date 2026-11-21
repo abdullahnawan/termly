@@ -1,0 +1,172 @@
+{
+  "course_code": "DTM*1100",
+  "course_title": "Plant Biology",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/dtm-1100-01-dtm_1100_01/index.html",
+  "assessments": [
+    {
+      "name": "Lecture Test 1",
+      "type": "other",
+      "due_date": "2025-09-23",
+      "due_time": null,
+      "weight_pct": 6.0,
+      "confidence": 1,
+      "source_quote": "Lecture Test 1 \u00b7 6% \u00b7 Week 4 (Tues September 23, 2025)"
+    },
+    {
+      "name": "Lecture Test 2",
+      "type": "other",
+      "due_date": "2025-10-09",
+      "due_time": null,
+      "weight_pct": 6.0,
+      "confidence": 1,
+      "source_quote": "Lecture Test 2 \u00b7 6% \u00b7 Week 6 (Thurs October 9, 2025)"
+    },
+    {
+      "name": "Lecture Test 3",
+      "type": "other",
+      "due_date": "2025-10-28",
+      "due_time": null,
+      "weight_pct": 6.0,
+      "confidence": 1,
+      "source_quote": "Lecture Test 3 \u00b7 6% \u00b7 Week 9 (Tues October 28, 2025)"
+    },
+    {
+      "name": "Lecture Test 4",
+      "type": "other",
+      "due_date": "2025-11-11",
+      "due_time": null,
+      "weight_pct": 6.0,
+      "confidence": 1,
+      "source_quote": "Lecture Test 4 \u00b7 6% \u00b7 Week 11 (Tues November 11, 2025)"
+    },
+    {
+      "name": "Lecture Test 5",
+      "type": "other",
+      "due_date": "2025-11-27",
+      "due_time": null,
+      "weight_pct": 6.0,
+      "confidence": 1,
+      "source_quote": "Lecture Test 5 \u00b7 6% \u00b7 Week 13 (Thurs November 27, 2025)"
+    },
+    {
+      "name": "Lab 1 Report",
+      "type": "lab",
+      "due_date": "2025-09-24",
+      "due_time": null,
+      "weight_pct": 0.0,
+      "confidence": 1,
+      "source_quote": "Lab 1 Report \u00b7 0% \u00b7 Week 4 (Wed September 24, 2025)"
+    },
+    {
+      "name": "Lab 2 Report",
+      "type": "lab",
+      "due_date": "2025-10-01",
+      "due_time": null,
+      "weight_pct": 2.0,
+      "confidence": 1,
+      "source_quote": "Lab 2 Report \u00b7 2% \u00b7 Week 5 (Wed October 1, 2025)"
+    },
+    {
+      "name": "Lab 3 Report",
+      "type": "lab",
+      "due_date": "2025-10-08",
+      "due_time": null,
+      "weight_pct": 2.0,
+      "confidence": 1,
+      "source_quote": "Lab 3 Report \u00b7 2% \u00b7 Week 6 (Wed October 8, 2025)"
+    },
+    {
+      "name": "Lab 4 Report",
+      "type": "lab",
+      "due_date": "2025-10-15",
+      "due_time": null,
+      "weight_pct": 2.0,
+      "confidence": 1,
+      "source_quote": "Lab 4 Report \u00b7 2% \u00b7 Week 7 (Wed October 15, 2025)"
+    },
+    {
+      "name": "Lab Quiz 1",
+      "type": "quiz",
+      "due_date": "2025-10-15",
+      "due_time": null,
+      "weight_pct": 2.0,
+      "confidence": 1,
+      "source_quote": "Lab Quiz 1 \u00b7 2% \u00b7 Week 7 (Wed October 15, 2025)"
+    },
+    {
+      "name": "Lab 5 Report",
+      "type": "lab",
+      "due_date": "2025-10-22",
+      "due_time": null,
+      "weight_pct": 2.0,
+      "confidence": 1,
+      "source_quote": "Lab 5 Report \u00b7 2% \u00b7 Week 8 (Wed October 22, 2025)"
+    },
+    {
+      "name": "Lab Report 6",
+      "type": "lab",
+      "due_date": "2025-10-29",
+      "due_time": null,
+      "weight_pct": 2.0,
+      "confidence": 1,
+      "source_quote": "Lab Report 6 \u00b7 2% \u00b7 Week 9 (Wed October 29, 2025)"
+    },
+    {
+      "name": "Lab Report 7",
+      "type": "lab",
+      "due_date": "2025-11-05",
+      "due_time": null,
+      "weight_pct": 2.0,
+      "confidence": 1,
+      "source_quote": "Lab Report 7 \u00b7 2% \u00b7 Week 10 (Wed November 5, 2025)"
+    },
+    {
+      "name": "Lab Quiz 2",
+      "type": "quiz",
+      "due_date": "2025-11-05",
+      "due_time": null,
+      "weight_pct": 2.0,
+      "confidence": 1,
+      "source_quote": "Lab Quiz 2 \u00b7 2% \u00b7 Week 10 (Wed November 5, 2025)"
+    },
+    {
+      "name": "Lab Report 8",
+      "type": "lab",
+      "due_date": "2025-11-12",
+      "due_time": null,
+      "weight_pct": 2.0,
+      "confidence": 1,
+      "source_quote": "Lab Report 8 \u00b7 2% \u00b7 Week 11 (Wed November 12, 2025)"
+    },
+    {
+      "name": "Independent Assignment",
+      "type": "assignment",
+      "due_date": "2025-11-12",
+      "due_time": null,
+      "weight_pct": 2.0,
+      "confidence": 1,
+      "source_quote": "Independent Assignment \u00b7 2% \u00b7 Week 11 (Wed November 12, 2025)"
+    },
+    {
+      "name": "Lab midterm exam",
+      "type": "midterm",
+      "due_date": "2025-11-19",
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Lab midterm exam \u00b7 20% \u00b7 Week 12 (Wed November 19, 2025)"
+    },
+    {
+      "name": "Final exam",
+      "type": "exam",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 30.0,
+      "confidence": 1,
+      "source_quote": "Final exam \u00b7 30% \u00b7 TBA"
+    }
+  ],
+  "grading_notes": "Additional Notes on Assessments Lecture tests and the final exam will be based on lecture material only. Lab reports, quizzes and the lab midterm exam will be based on material given in labs only. The lab exam will occur during the lab session; students will be advised of the organizational details in advance of the lab midterm exam."
+}

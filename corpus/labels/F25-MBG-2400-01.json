@@ -1,0 +1,37 @@
+{
+  "course_code": "MBG*2400",
+  "course_title": "Fundamentals of Plant and Animal Genetics",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/mbg-2400-01-mbg_2400_01/index.html",
+  "assessments": [
+    {
+      "name": "Virtual Labs",
+      "type": "lab",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 30.0,
+      "confidence": 1,
+      "source_quote": "Virtual Labs \u00b7 30% \u00b7 Throughout"
+    },
+    {
+      "name": "Midterm Exam",
+      "type": "midterm",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 35.0,
+      "confidence": 1,
+      "source_quote": "Midterm Exam \u00b7 35% \u00b7 TBA"
+    },
+    {
+      "name": "Final Exam",
+      "type": "exam",
+      "due_date": "2025-12-06",
+      "due_time": "16:30",
+      "weight_pct": 35.0,
+      "confidence": 1,
+      "source_quote": "Final Exam \u00b7 35% \u00b7 Dec 6, 2025 2:30-4:30pm"
+    }
+  ],
+  "grading_notes": "Course Technology and System Requirements System and Software Requirements This course will use a variety of technologies including; CourseLink Zoom MS Teams To help ensure you have the best learning experience possible, please review the list of system and software requirements. CourseLink System Requirements You are responsible for ensuring that your computer system meets the necessary system requirements. Use the browser check tool to ensure your browser settings are compatible and up to date"
+}

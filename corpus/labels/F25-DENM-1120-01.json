@@ -1,0 +1,136 @@
+{
+  "course_code": "DENM*1120",
+  "course_title": "Mathematics for Environmental Operators",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/denm-1120-01-denm_1120_01/index.html",
+  "assessments": [
+    {
+      "name": "Mid-term",
+      "type": "midterm",
+      "due_date": "2025-10-17",
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Mid-term \u00b7 20% \u00b7 Week 7 - Friday, October 17"
+    },
+    {
+      "name": "Final Exam",
+      "type": "exam",
+      "due_date": "2025-12-05",
+      "due_time": null,
+      "weight_pct": 30.0,
+      "confidence": 1,
+      "source_quote": "Final Exam \u00b7 30% \u00b7 Week 14 - Friday, December 05"
+    },
+    {
+      "name": "Lab 1",
+      "type": "lab",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 4.0,
+      "confidence": 1,
+      "source_quote": "Lab 1 \u00b7 4% \u00b7 Week 2 (T)"
+    },
+    {
+      "name": "Lab 2",
+      "type": "lab",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 4.0,
+      "confidence": 1,
+      "source_quote": "Lab 2 \u00b7 4% \u00b7 Week 3 (T)"
+    },
+    {
+      "name": "Lab 3",
+      "type": "lab",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 4.0,
+      "confidence": 1,
+      "source_quote": "Lab 3 \u00b7 4% \u00b7 Week 4 (T)"
+    },
+    {
+      "name": "Lab 4",
+      "type": "lab",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 4.0,
+      "confidence": 1,
+      "source_quote": "Lab 4 \u00b7 4% \u00b7 Week 5 (T)"
+    },
+    {
+      "name": "Lab 5",
+      "type": "lab",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 4.0,
+      "confidence": 1,
+      "source_quote": "Lab 5 \u00b7 4% \u00b7 Week 6 (T)"
+    },
+    {
+      "name": "Lab 6",
+      "type": "lab",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 4.0,
+      "confidence": 1,
+      "source_quote": "Lab 6 \u00b7 4% \u00b7 Week 8 (T)"
+    },
+    {
+      "name": "Lab 7",
+      "type": "lab",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 4.0,
+      "confidence": 1,
+      "source_quote": "Lab 7 \u00b7 4% \u00b7 Week 9 (T)"
+    },
+    {
+      "name": "Lab 8",
+      "type": "lab",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 4.0,
+      "confidence": 1,
+      "source_quote": "Lab 8 \u00b7 4% \u00b7 Week 10 (T)"
+    },
+    {
+      "name": "Lab 9",
+      "type": "lab",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 4.0,
+      "confidence": 1,
+      "source_quote": "Lab 9 \u00b7 4% \u00b7 Week 11 (T)"
+    },
+    {
+      "name": "Lab 10",
+      "type": "lab",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 4.0,
+      "confidence": 1,
+      "source_quote": "Lab 10 \u00b7 4% \u00b7 Week 12 (T)"
+    },
+    {
+      "name": "Quiz 1",
+      "type": "quiz",
+      "due_date": "2025-10-06",
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "Quiz 1 \u00b7 5% \u00b7 Week 6 - Monday, October 6"
+    },
+    {
+      "name": "Quiz 2",
+      "type": "quiz",
+      "due_date": "2025-11-07",
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "Quiz 2 \u00b7 5% \u00b7 Week 10 - Friday, November 7"
+    }
+  ],
+  "grading_notes": null
+}

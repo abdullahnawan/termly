@@ -1,0 +1,37 @@
+{
+  "course_code": "BOT*2100",
+  "course_title": "Life Strategies of Plants",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/bot-2100-01-bot_2100_01/index.html",
+  "assessments": [
+    {
+      "name": "Midterm Exam",
+      "type": "midterm",
+      "due_date": "2025-10-16",
+      "due_time": null,
+      "weight_pct": 30.0,
+      "confidence": 1,
+      "source_quote": "Midterm Exam \u00b7 30% \u00b7 October 16th"
+    },
+    {
+      "name": "Final Exam",
+      "type": "exam",
+      "due_date": "2025-12-09",
+      "due_time": null,
+      "weight_pct": 35.0,
+      "confidence": 1,
+      "source_quote": "Final Exam \u00b7 35% \u00b7 December 9th"
+    },
+    {
+      "name": "Lab Reports",
+      "type": "lab",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 35.0,
+      "confidence": 1,
+      "source_quote": "Lab Reports \u00b7 35% \u00b7 See lab manual & CourseLink"
+    }
+  ],
+  "grading_notes": null
+}

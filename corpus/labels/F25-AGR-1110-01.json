@@ -1,0 +1,64 @@
+{
+  "course_code": "AGR*1110",
+  "course_title": "Introduction to the Agri-Food Systems",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/agr-1110-01-agr_1110_01/index.html",
+  "assessments": [
+    {
+      "name": "Food Journal Entry Statistical Analysis Graphing",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 22.0,
+      "confidence": 1,
+      "source_quote": "Food Journal Entry Statistical Analysis Graphing \u00b7 22% total 6% 10% 6% \u00b7 -- Week of Sept 15 Week of Sept 29 Oct 8 (All Sections)"
+    },
+    {
+      "name": "Describe a Food Group Presentation",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Describe a Food Group Presentation \u00b7 10% \u00b7 Weeks of Nov3, Nov10"
+    },
+    {
+      "name": "Independent Study - List of 3 export ideas - Interim 2 page report - Draft Essay - Visual Presentation - Peer Assessment - Revised Essay",
+      "type": "assignment",
+      "due_date": "2025-11-28",
+      "due_time": null,
+      "weight_pct": 78.0,
+      "confidence": 1,
+      "source_quote": "Independent Study - List of 3 export ideas - Interim 2 page report - Draft Essay - Visual Presentation - Peer Assessment - Revised Essay \u00b7 78% total 3% 10% 40% 8% 2% 15% \u00b7 -- Sept15(All Sections) Sept26(All Sections) Nov10(All Sections) Wee"
+    },
+    {
+      "name": "Midterm 1 - Pudasaini",
+      "type": "midterm",
+      "due_date": "2025-10-03",
+      "due_time": null,
+      "weight_pct": 30.0,
+      "confidence": 1,
+      "source_quote": "Midterm 1 - Pudasaini \u00b7 30% \u00b7 Oct 3 (In Class)"
+    },
+    {
+      "name": "Midterm 2 - Robinson",
+      "type": "midterm",
+      "due_date": "2025-11-03",
+      "due_time": null,
+      "weight_pct": 30.0,
+      "confidence": 1,
+      "source_quote": "Midterm 2 - Robinson \u00b7 30% \u00b7 Nov 3 (In Class)"
+    },
+    {
+      "name": "Final Exam - Raizada",
+      "type": "exam",
+      "due_date": "2025-12-02",
+      "due_time": "19:00",
+      "weight_pct": 30.0,
+      "confidence": 1,
+      "source_quote": "Final Exam - Raizada \u00b7 30% \u00b7 Exam Period \u00b7 Date: 2025-12-02"
+    }
+  ],
+  "grading_notes": null
+}

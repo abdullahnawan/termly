@@ -1,0 +1,46 @@
+{
+  "course_code": "HHNS*4360",
+  "course_title": "Research in Human Health and Nutritional Sciences",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/hhns-4360-01-hhns_4360_01/index.html",
+  "assessments": [
+    {
+      "name": "Research Proposal",
+      "type": "other",
+      "due_date": "2025-10-02",
+      "due_time": "23:59",
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Research Proposal \u00b7 20% \u00b7 Oct 2, 2025 (11:59pm)"
+    },
+    {
+      "name": "Presentation",
+      "type": "other",
+      "due_date": "2025-11-23",
+      "due_time": "23:59",
+      "weight_pct": 30.0,
+      "confidence": 1,
+      "source_quote": "Presentation \u00b7 30% \u00b7 Nov 23, 2025 (11:59pm)"
+    },
+    {
+      "name": "Final Paper",
+      "type": "assignment",
+      "due_date": "2025-11-28",
+      "due_time": "23:59",
+      "weight_pct": 40.0,
+      "confidence": 1,
+      "source_quote": "Final Paper \u00b7 40% \u00b7 Nov 28, 2025 (11:59pm)"
+    },
+    {
+      "name": "Self-Reflection",
+      "type": "other",
+      "due_date": "2025-11-28",
+      "due_time": "23:59",
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Self-Reflection \u00b7 10% \u00b7 Nov 28, 2025 (11:59pm)"
+    }
+  ],
+  "grading_notes": "Assessment Overview The assessments in this course are designed to evaluate students' research skills, presentation abilities, writing proficiency, and reflective thinking, with each component contributing to the overall grade and aligned with specific learning outcomes. Research Proposal (20%) The research proposal requires students to prepare a document outlining their intended study. Students must email a copy directly to their advisor for grading and upload another copy to Dropbox by the spe"
+}

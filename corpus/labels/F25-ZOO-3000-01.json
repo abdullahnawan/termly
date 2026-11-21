@@ -1,0 +1,46 @@
+{
+  "course_code": "ZOO*3000",
+  "course_title": "Comparative Histology",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/zoo-3000-01-zoo_3000_01/index.html",
+  "assessments": [
+    {
+      "name": "Midterm exam",
+      "type": "midterm",
+      "due_date": "2025-10-16",
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Midterm exam \u00b7 20% \u00b7 Oct 16"
+    },
+    {
+      "name": "Lab Assignment #1 Lab Assignment #2 Lab Quizzes (best 4 of 5) Lab Manual",
+      "type": "quiz",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Lab Assignment #1 Lab Assignment #2 Lab Quizzes (best 4 of 5) Lab Manual \u00b7 10% 10% 8% 2% \u00b7 Oct 31 Nov 14 in labs Nov 28"
+    },
+    {
+      "name": "Lab exam",
+      "type": "lab",
+      "due_date": "2025-11-24",
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Lab exam \u00b7 20% \u00b7 Nov 24-25-26"
+    },
+    {
+      "name": "Final exam",
+      "type": "exam",
+      "due_date": "2025-12-12",
+      "due_time": null,
+      "weight_pct": 30.0,
+      "confidence": 1,
+      "source_quote": "Final exam \u00b7 30% \u00b7 Dec 12"
+    }
+  ],
+  "grading_notes": "Evaluation will be in the form of two assignments presented during laboratories, quizzes given in laboratories (five available, best four grades applied), the completion of the laboratory manual, a midterm exam, and final lab and lecture exams. Two assignments will count toward 20% of the course grade, the quizzes towards 8%, and the lab manual towards 2%. When required, you will be expected to write using complete sentences and proper grammar. Work should be presented neatly in a well-organized"
+}

@@ -1,0 +1,82 @@
+{
+  "course_code": "IES*1010",
+  "course_title": "Introduction to Indigenous Environmental Science and Practice",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/ies-1010-01-ies_1010_01/index.html",
+  "assessments": [
+    {
+      "name": "Assignment # 1 Event Summary",
+      "type": "assignment",
+      "due_date": "2025-09-19",
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Assignment # 1 Event Summary \u00b7 10% \u00b7 September 19"
+    },
+    {
+      "name": "Assignment # 2 Event Summary",
+      "type": "assignment",
+      "due_date": "2025-10-03",
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Assignment # 2 Event Summary \u00b7 10% \u00b7 October 3"
+    },
+    {
+      "name": "Assignment # 3 Event Summary",
+      "type": "assignment",
+      "due_date": "2025-10-17",
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Assignment # 3 Event Summary \u00b7 10% \u00b7 October 17"
+    },
+    {
+      "name": "Assignment #4 Indigenous Knowledge",
+      "type": "assignment",
+      "due_date": "2025-10-30",
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Assignment #4 Indigenous Knowledge \u00b7 10% \u00b7 October 30"
+    },
+    {
+      "name": "Assignment #5 Event Summary",
+      "type": "assignment",
+      "due_date": "2025-11-10",
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Assignment #5 Event Summary \u00b7 10% \u00b7 November 10"
+    },
+    {
+      "name": "Assignment #6 Project Presentation",
+      "type": "project",
+      "due_date": "2025-11-17",
+      "due_time": null,
+      "weight_pct": 25.0,
+      "confidence": 1,
+      "source_quote": "Assignment #6 Project Presentation \u00b7 25% \u00b7 November 17"
+    },
+    {
+      "name": "Assignment #7 Book Reflection",
+      "type": "assignment",
+      "due_date": "2025-11-28",
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Assignment #7 Book Reflection \u00b7 10% \u00b7 November 28"
+    },
+    {
+      "name": "Assignment #8 Learning to Listen",
+      "type": "assignment",
+      "due_date": "2025-12-05",
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Assignment #8 Learning to Listen \u00b7 15% \u00b7 December 5"
+    }
+  ],
+  "grading_notes": "Grading Rubric will be discussed in class."
+}

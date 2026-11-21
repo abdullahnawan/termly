@@ -1,0 +1,46 @@
+{
+  "course_code": "NUTR*2050",
+  "course_title": "Nutrition Through the Life Cycle",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/nutr-2050-01-nutr_2050_01/index.html",
+  "assessments": [
+    {
+      "name": "Midterm [Learning Outcomes #1-5]",
+      "type": "midterm",
+      "due_date": "2025-10-23",
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Midterm [Learning Outcomes #1-5] \u00b7 20% \u00b7 Oct. 23rd (In Class)"
+    },
+    {
+      "name": "Diet Record Assignment [Learning Outcomes # 1, 2, 5 & 6]",
+      "type": "assignment",
+      "due_date": "2025-11-14",
+      "due_time": "23:59",
+      "weight_pct": 30.0,
+      "confidence": 1,
+      "source_quote": "Diet Record Assignment [Learning Outcomes # 1, 2, 5 & 6] \u00b7 30% \u00b7 Nov. 14th @ 11:59 pm"
+    },
+    {
+      "name": "'Quick Write' Participation Activities [Learning Outcomes #1-5]",
+      "type": "participation",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "'Quick Write' Participation Activities [Learning Outcomes #1-5] \u00b7 15% \u00b7 In class throughout the semester; see course schedule above for dates"
+    },
+    {
+      "name": "Final Exam [Learning Outcomes #1-6]",
+      "type": "exam",
+      "due_date": "2025-12-08",
+      "due_time": "11:30",
+      "weight_pct": 35.0,
+      "confidence": 1,
+      "source_quote": "Final Exam [Learning Outcomes #1-6] \u00b7 35% \u00b7 Dec. 8th, 11:30 am-1:30 pm; location TBD"
+    }
+  ],
+  "grading_notes": "Assessment Details Due Dates & Assessment Submissions 'Quick Write' Participation Activities will occur during most classes during the semester and must be submitted to CourseLink Dropbox during class time. The course schedule lists the dates for these 'Quick Write' activities. The Midterm will be written in person during our usual class time on Thursday October 23rd, 2025. Diet Record Assignment is due to CourseLink Dropbox on November 14th, 2025, at 11:59 pm. The Final Exam will be written in "
+}

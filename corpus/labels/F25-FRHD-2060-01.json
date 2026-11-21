@@ -1,0 +1,55 @@
+{
+  "course_code": "FRHD*2060",
+  "course_title": "Adult Development and Aging",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/frhd-2060-01-frhd_2060_01/index.html",
+  "assessments": [
+    {
+      "name": "Midterm 1 - 50 ?s",
+      "type": "midterm",
+      "due_date": "2025-10-09",
+      "due_time": null,
+      "weight_pct": 25.0,
+      "confidence": 1,
+      "source_quote": "Midterm 1 - 50 ?s \u00b7 25% \u00b7 Oct 9th"
+    },
+    {
+      "name": "Aging Simulation",
+      "type": "other",
+      "due_date": "2025-10-03",
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Aging Simulation \u00b7 10% \u00b7 Oct 3rd"
+    },
+    {
+      "name": "Midterm 2 - 60 ?s",
+      "type": "midterm",
+      "due_date": "2025-11-04",
+      "due_time": null,
+      "weight_pct": 25.0,
+      "confidence": 1,
+      "source_quote": "Midterm 2 - 60 ?s \u00b7 25% \u00b7 Nov 4th"
+    },
+    {
+      "name": "Reaction Paper",
+      "type": "assignment",
+      "due_date": "2025-11-10",
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Reaction Paper \u00b7 10% \u00b7 Nov 10th"
+    },
+    {
+      "name": "Final Exam - 60 ?s",
+      "type": "exam",
+      "due_date": "2025-12-12",
+      "due_time": null,
+      "weight_pct": 30.0,
+      "confidence": 1,
+      "source_quote": "Final Exam - 60 ?s \u00b7 30% \u00b7 Dec 12th"
+    }
+  ],
+  "grading_notes": null
+}

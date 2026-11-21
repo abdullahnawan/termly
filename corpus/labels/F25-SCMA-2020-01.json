@@ -1,0 +1,64 @@
+{
+  "course_code": "SCMA*2020",
+  "course_title": "Basic Concepts of Anatomy and Physiology",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/scma-2020-01-scma_2020_01/index.html",
+  "assessments": [
+    {
+      "name": "Online weekly quizzes",
+      "type": "quiz",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Online weekly quizzes \u00b7 20% \u00b7 (TBA in class)"
+    },
+    {
+      "name": "Lab Bell Ringer 1",
+      "type": "lab",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Lab Bell Ringer 1 \u00b7 10% \u00b7 Week 6 in Lab"
+    },
+    {
+      "name": "Lab Bell Ringer 2",
+      "type": "lab",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Lab Bell Ringer 2 \u00b7 10% \u00b7 Week 11 in Lab"
+    },
+    {
+      "name": "PSA Assignment*",
+      "type": "assignment",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "PSA Assignment* \u00b7 20% \u00b7 Week 10"
+    },
+    {
+      "name": "Midterm test",
+      "type": "midterm",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Midterm test \u00b7 20% \u00b7 Week 6 in class"
+    },
+    {
+      "name": "Final exam",
+      "type": "exam",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Final exam \u00b7 20% \u00b7 TBD - Within Final Exam period"
+    }
+  ],
+  "grading_notes": null
+}

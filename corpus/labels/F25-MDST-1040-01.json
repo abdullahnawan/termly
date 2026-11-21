@@ -1,0 +1,46 @@
+{
+  "course_code": "MDST*1040",
+  "course_title": "Writing and Research for Media And Communication Studies I",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/mdst-1040-01-mdst_1040_01/index.html",
+  "assessments": [
+    {
+      "name": "Journal Assignment",
+      "type": "assignment",
+      "due_date": "2025-10-07",
+      "due_time": null,
+      "weight_pct": 25.0,
+      "confidence": 1,
+      "source_quote": "Journal Assignment \u00b7 25% \u00b7 Week 6 - Tuesday, October 7th at start of class"
+    },
+    {
+      "name": "Major Essay",
+      "type": "assignment",
+      "due_date": "2025-11-18",
+      "due_time": null,
+      "weight_pct": 25.0,
+      "confidence": 1,
+      "source_quote": "Major Essay \u00b7 25% \u00b7 Week 11 - Tuesday, November 18th"
+    },
+    {
+      "name": "In-Class Exercises",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 30.0,
+      "confidence": 1,
+      "source_quote": "In-Class Exercises \u00b7 30% \u00b7 Weeks 2-11 - (September 16th-November 25th)"
+    },
+    {
+      "name": "Final Exam",
+      "type": "exam",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Final Exam \u00b7 20% \u00b7 As scheduled by the Registrar's office"
+    }
+  ],
+  "grading_notes": null
+}

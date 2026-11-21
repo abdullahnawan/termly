@@ -1,0 +1,64 @@
+{
+  "course_code": "MCB*2000",
+  "course_title": "Microbes, Medicines, and Society",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/mcb-2000-01-mcb_2000_01/index.html",
+  "assessments": [
+    {
+      "name": "Quiz 1",
+      "type": "quiz",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 25.0,
+      "confidence": 1,
+      "source_quote": "Quiz 1 \u00b7 25% \u00b7 Oct 8 and Oct 10, 2025"
+    },
+    {
+      "name": "Quiz 2",
+      "type": "quiz",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 25.0,
+      "confidence": 1,
+      "source_quote": "Quiz 2 \u00b7 25% \u00b7 Nov 5 and Nov 7, 2025"
+    },
+    {
+      "name": "Quiz 3",
+      "type": "quiz",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 25.0,
+      "confidence": 1,
+      "source_quote": "Quiz 3 \u00b7 25% \u00b7 Nov. 26 Nov 28, 2025"
+    },
+    {
+      "name": "In class activities/attendance",
+      "type": "participation",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "In class activities/attendance \u00b7 5% \u00b7 Ongoing"
+    },
+    {
+      "name": "Science in the News",
+      "type": "other",
+      "due_date": "2025-10-17",
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Science in the News \u00b7 10% \u00b7 October 17, 2025"
+    },
+    {
+      "name": "Written Debate",
+      "type": "other",
+      "due_date": "2025-11-28",
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Written Debate \u00b7 10% \u00b7 Nov 28, 2025"
+    }
+  ],
+  "grading_notes": null
+}

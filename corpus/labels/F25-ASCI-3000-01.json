@@ -1,0 +1,64 @@
+{
+  "course_code": "ASCI*3000",
+  "course_title": "Arts and Sciences Community Project",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/asci-3000-01-asci_3000_01/index.html",
+  "assessments": [
+    {
+      "name": "Strengths Essay",
+      "type": "assignment",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Strengths Essay \u00b7 10% \u00b7 Week 5"
+    },
+    {
+      "name": "Project Planning",
+      "type": "project",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Project Planning \u00b7 15% \u00b7 Week 6"
+    },
+    {
+      "name": "Presentation",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Presentation \u00b7 20% \u00b7 Week 13"
+    },
+    {
+      "name": "Final Deliverable",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Final Deliverable \u00b7 20% \u00b7 Week 14"
+    },
+    {
+      "name": "Critical Reflection",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Critical Reflection \u00b7 20% \u00b7 Week 14"
+    },
+    {
+      "name": "Engagement & Participation",
+      "type": "participation",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Engagement & Participation \u00b7 15% \u00b7 Week 14"
+    }
+  ],
+  "grading_notes": null
+}

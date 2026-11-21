@@ -1,0 +1,136 @@
+{
+  "course_code": "ENVS*1040",
+  "course_title": "Natural History of the Great Lakes Region",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/envs-1040-01-envs_1040_01/index.html",
+  "assessments": [
+    {
+      "name": "One Metre Square Location",
+      "type": "other",
+      "due_date": "2025-09-12",
+      "due_time": null,
+      "weight_pct": 0.0,
+      "confidence": 1,
+      "source_quote": "One Metre Square Location \u00b7 0% \u00b7 Friday, Sept 12"
+    },
+    {
+      "name": "One Metre Square Progress Report 1",
+      "type": "assignment",
+      "due_date": "2025-09-22",
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "One Metre Square Progress Report 1 \u00b7 5% \u00b7 Monday, Sept 22"
+    },
+    {
+      "name": "One Metre Square Progress Report 2",
+      "type": "assignment",
+      "due_date": "2025-10-13",
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "One Metre Square Progress Report 2 \u00b7 5% \u00b7 Monday, Oct 13"
+    },
+    {
+      "name": "One Metre Square Progress Report 3",
+      "type": "assignment",
+      "due_date": "2025-11-13",
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "One Metre Square Progress Report 3 \u00b7 5% \u00b7 Thurs, Nov 13"
+    },
+    {
+      "name": "One Metre Square Final Report",
+      "type": "assignment",
+      "due_date": "2025-11-28",
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "One Metre Square Final Report \u00b7 15% \u00b7 Fri, Nov 28"
+    },
+    {
+      "name": "One Metre Square Presentation",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "One Metre Square Presentation \u00b7 10% \u00b7 TBD"
+    },
+    {
+      "name": "Virtual Road Trip Proposal",
+      "type": "other",
+      "due_date": "2025-09-17",
+      "due_time": null,
+      "weight_pct": 0.0,
+      "confidence": 1,
+      "source_quote": "Virtual Road Trip Proposal \u00b7 0% \u00b7 Wed, Sept 17"
+    },
+    {
+      "name": "Virtual Road Trip Progress Report 1",
+      "type": "assignment",
+      "due_date": "2025-10-01",
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "Virtual Road Trip Progress Report 1 \u00b7 5% \u00b7 Wed, Oct 1"
+    },
+    {
+      "name": "Virtual Road Trip Progress Report 2",
+      "type": "assignment",
+      "due_date": "2025-10-20",
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "Virtual Road Trip Progress Report 2 \u00b7 5% \u00b7 Mon, Oct 20"
+    },
+    {
+      "name": "Virtual Road Trip Progress Report 3",
+      "type": "assignment",
+      "due_date": "2025-11-17",
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "Virtual Road Trip Progress Report 3 \u00b7 5% \u00b7 Mon, Nov 17"
+    },
+    {
+      "name": "Virtual Road Trip Final Report",
+      "type": "assignment",
+      "due_date": "2025-12-12",
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Virtual Road Trip Final Report \u00b7 15% \u00b7 Fri, Dec 12"
+    },
+    {
+      "name": "Meadow Non-Native Species Assignment",
+      "type": "assignment",
+      "due_date": "2025-10-17",
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Meadow Non-Native Species Assignment \u00b7 10% \u00b7 Fri, Oct 17"
+    },
+    {
+      "name": "Forest Mensuration Assignment",
+      "type": "assignment",
+      "due_date": "2025-11-28",
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Forest Mensuration Assignment \u00b7 10% \u00b7 Fri, Nov 28"
+    },
+    {
+      "name": "Lab participation",
+      "type": "participation",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Lab participation \u00b7 10% \u00b7 -"
+    }
+  ],
+  "grading_notes": null
+}

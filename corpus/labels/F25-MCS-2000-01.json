@@ -1,0 +1,64 @@
+{
+  "course_code": "MCS*2000",
+  "course_title": "Business Communication",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/mcs-2000-01-mcs_2000_01/index.html",
+  "assessments": [
+    {
+      "name": "Content Quizzes",
+      "type": "quiz",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 30.0,
+      "confidence": 1,
+      "source_quote": "Content Quizzes \u00b7 30% \u00b7 Weekly quizzes (10 x 3%) in class weeks 3-12"
+    },
+    {
+      "name": "Microsoft Learning Path 1: AI Fluency",
+      "type": "other",
+      "due_date": "2025-10-05",
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Microsoft Learning Path 1: AI Fluency \u00b7 10% \u00b7 Oct 5"
+    },
+    {
+      "name": "Microsoft Learning Path 2: Get Started with Microsoft 365 Copilot",
+      "type": "other",
+      "due_date": "2025-10-10",
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Microsoft Learning Path 2: Get Started with Microsoft 365 Copilot \u00b7 10% \u00b7 Oct 10"
+    },
+    {
+      "name": "Assignment 1: Co-Creating Meeting Minutes with AI",
+      "type": "assignment",
+      "due_date": "2025-10-26",
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Assignment 1: Co-Creating Meeting Minutes with AI \u00b7 15% \u00b7 Oct 26"
+    },
+    {
+      "name": "Assignment 2: AI-Assisted Professional Email Communication",
+      "type": "assignment",
+      "due_date": "2025-11-09",
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Assignment 2: AI-Assisted Professional Email Communication \u00b7 15% \u00b7 Nov 9"
+    },
+    {
+      "name": "Assignment 3: Market Research and Leadership Team Presentation",
+      "type": "assignment",
+      "due_date": "2025-11-30",
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Assignment 3: Market Research and Leadership Team Presentation \u00b7 20% \u00b7 Nov 30"
+    }
+  ],
+  "grading_notes": null
+}

@@ -1,0 +1,55 @@
+{
+  "course_code": "CDE*6070",
+  "course_title": "Theories of Extension, Learning and Communication",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/cde-6070-01-cde_6070_01/index.html",
+  "assessments": [
+    {
+      "name": "Assignment #1(mini lesson plan)",
+      "type": "assignment",
+      "due_date": "2025-09-29",
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Assignment #1(mini lesson plan) \u00b7 15% \u00b7 Sept. 29"
+    },
+    {
+      "name": "Assignment #2 (book review)",
+      "type": "assignment",
+      "due_date": "2025-10-22",
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Assignment #2 (book review) \u00b7 20% \u00b7 October 22"
+    },
+    {
+      "name": "Assignment #3 - COIL with University of the Philippines Los Ba\u00f1os (Personal introduction video & Photo/video essay group presentation)",
+      "type": "assignment",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 25.0,
+      "confidence": 1,
+      "source_quote": "Assignment #3 - COIL with University of the Philippines Los Ba\u00f1os (Personal introduction video & Photo/video essay group presentation) \u00b7 25% \u00b7 Nov. 5 & Nov. 26 respectively"
+    },
+    {
+      "name": "Assignment #4 (final paper)",
+      "type": "assignment",
+      "due_date": "2025-12-10",
+      "due_time": null,
+      "weight_pct": 35.0,
+      "confidence": 1,
+      "source_quote": "Assignment #4 (final paper) \u00b7 35% \u00b7 December 10"
+    },
+    {
+      "name": "Active Participation in Learning",
+      "type": "participation",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "Active Participation in Learning \u00b7 5% \u00b7 Throughout"
+    }
+  ],
+  "grading_notes": null
+}

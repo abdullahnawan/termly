@@ -1,0 +1,46 @@
+{
+  "course_code": "ENVS*1060",
+  "course_title": "Discovering Planet Earth",
+  "term": "F25",
+  "section": "DE01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/envs-1060-de01-envs_1060_de01/index.html",
+  "assessments": [
+    {
+      "name": "Biweekly Quizzes (4 total)",
+      "type": "quiz",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 30.0,
+      "confidence": 1,
+      "source_quote": "Biweekly Quizzes (4 total) \u00b7 30% \u00b7 September 28 October 10 October 26 November 16"
+    },
+    {
+      "name": "Discussion Posts (4 total)",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 30.0,
+      "confidence": 1,
+      "source_quote": "Discussion Posts (4 total) \u00b7 30% \u00b7 September 21 October 19 November 2 November 23"
+    },
+    {
+      "name": "Movie Assignment",
+      "type": "assignment",
+      "due_date": "2025-10-05",
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "Movie Assignment \u00b7 5% \u00b7 October 5"
+    },
+    {
+      "name": "Final Exam",
+      "type": "exam",
+      "due_date": "2025-12-11",
+      "due_time": "08:30",
+      "weight_pct": 35.0,
+      "confidence": 1,
+      "source_quote": "Final Exam \u00b7 35% \u00b7 Date: 2025-12-11"
+    }
+  ],
+  "grading_notes": null
+}

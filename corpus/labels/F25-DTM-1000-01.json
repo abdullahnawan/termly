@@ -1,0 +1,46 @@
+{
+  "course_code": "DTM*1000",
+  "course_title": "The Turf Industry",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/dtm-1000-01-dtm_1000_01/index.html",
+  "assessments": [
+    {
+      "name": "Field Trip Quizzes",
+      "type": "quiz",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 50.0,
+      "confidence": 1,
+      "source_quote": "Field Trip Quizzes \u00b7 50% \u00b7 Available on Courselink every Tuesday and due each Friday (See CourseLink)"
+    },
+    {
+      "name": "Career Plan",
+      "type": "other",
+      "due_date": "2025-10-17",
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Career Plan \u00b7 15% \u00b7 Friday October 17th"
+    },
+    {
+      "name": "Career Plan 1 on 1 Meeting",
+      "type": "other",
+      "due_date": "2025-11-25",
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Career Plan 1 on 1 Meeting \u00b7 10% \u00b7 November 25th"
+    },
+    {
+      "name": "Field Trip Reflection Report",
+      "type": "assignment",
+      "due_date": "2025-11-28",
+      "due_time": null,
+      "weight_pct": 25.0,
+      "confidence": 1,
+      "source_quote": "Field Trip Reflection Report \u00b7 25% \u00b7 November 28th"
+    }
+  ],
+  "grading_notes": null
+}

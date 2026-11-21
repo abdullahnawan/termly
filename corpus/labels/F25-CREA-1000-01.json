@@ -1,0 +1,64 @@
+{
+  "course_code": "CREA*1000",
+  "course_title": "Introduction to Creative Arts, Health and Wellness",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/crea-1000-01-crea_1000_01/index.html",
+  "assessments": [
+    {
+      "name": "Critical/Creative Response",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Critical/Creative Response \u00b7 10% (2 X 5%) \u00b7 Weeks 3 and 6"
+    },
+    {
+      "name": "Creative Arts & Flourishing Log & Care Plan",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Creative Arts & Flourishing Log & Care Plan \u00b7 20% (2X10%) \u00b7 Week 5 and 12"
+    },
+    {
+      "name": "Creative Arts in Community Case Study",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Creative Arts in Community Case Study \u00b7 20% \u00b7 Week 10"
+    },
+    {
+      "name": "Group Leading of Creative Activity",
+      "type": "other",
+      "due_date": "2012-10-11",
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Group Leading of Creative Activity \u00b7 20% \u00b7 Week 10/11/12"
+    },
+    {
+      "name": "Final Exam",
+      "type": "exam",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Final Exam \u00b7 20% \u00b7 Exam Period"
+    },
+    {
+      "name": "Engagement and Reflection Activity",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Engagement and Reflection Activity \u00b7 10% \u00b7 Week 2"
+    }
+  ],
+  "grading_notes": null
+}

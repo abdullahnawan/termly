@@ -1,0 +1,73 @@
+{
+  "course_code": "SOAN*2400",
+  "course_title": "Gender and Society",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/soan-2400-01-soan_2400_01/index.html",
+  "assessments": [
+    {
+      "name": "Unit One Exam (MC, SA)",
+      "type": "exam",
+      "due_date": "2025-10-08",
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Unit One Exam (MC, SA) \u00b7 20% \u00b7 OCT 8"
+    },
+    {
+      "name": "Unit One Participation Log",
+      "type": "participation",
+      "due_date": "2025-10-08",
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Unit One Participation Log \u00b7 10% \u00b7 OCT 8"
+    },
+    {
+      "name": "Unit Two Exam(MC, SA)",
+      "type": "exam",
+      "due_date": "2025-11-12",
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Unit Two Exam(MC, SA) \u00b7 20% \u00b7 NOV 12"
+    },
+    {
+      "name": "Unit Two + Three Participation Log",
+      "type": "participation",
+      "due_date": "2025-11-26",
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Unit Two + Three Participation Log \u00b7 15% \u00b7 NOV 26"
+    },
+    {
+      "name": "Digital Storytelling Asynchronous Work",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Digital Storytelling Asynchronous Work \u00b7 10% \u00b7 VAR."
+    },
+    {
+      "name": "Guest Lecture Question/Responses",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "Guest Lecture Question/Responses \u00b7 5% \u00b7 VAR."
+    },
+    {
+      "name": "Digital Storytelling Project",
+      "type": "project",
+      "due_date": "2025-12-06",
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Digital Storytelling Project \u00b7 20% \u00b7 DEC 6"
+    }
+  ],
+  "grading_notes": null
+}

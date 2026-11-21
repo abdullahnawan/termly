@@ -1,0 +1,46 @@
+{
+  "course_code": "SOC*2070",
+  "course_title": "Social Deviance",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/soc-2070-01-soc_2070_01/index.html",
+  "assessments": [
+    {
+      "name": "In Person Test",
+      "type": "other",
+      "due_date": "2025-10-21",
+      "due_time": null,
+      "weight_pct": 25.0,
+      "confidence": 1,
+      "source_quote": "In Person Test \u00b7 25% \u00b7 October 21st, 2025"
+    },
+    {
+      "name": "Written assignment (750 words) - Thinking Through the Subjectivist/Objectivist Continuum",
+      "type": "assignment",
+      "due_date": "2025-10-03",
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Written assignment (750 words) - Thinking Through the Subjectivist/Objectivist Continuum \u00b7 20% \u00b7 October 3rd, 2025"
+    },
+    {
+      "name": "Written Assignment (1500 words) - Explaining Ruby Franke",
+      "type": "assignment",
+      "due_date": "2025-11-21",
+      "due_time": null,
+      "weight_pct": 25.0,
+      "confidence": 1,
+      "source_quote": "Written Assignment (1500 words) - Explaining Ruby Franke \u00b7 25% \u00b7 November 21st, 2025"
+    },
+    {
+      "name": "In-person final exam",
+      "type": "exam",
+      "due_date": "2025-12-04",
+      "due_time": "14:30",
+      "weight_pct": 30.0,
+      "confidence": 1,
+      "source_quote": "In-person final exam \u00b7 30% \u00b7 December 4th 2025, 2:30PM"
+    }
+  ],
+  "grading_notes": null
+}

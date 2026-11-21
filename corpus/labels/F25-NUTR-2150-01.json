@@ -1,0 +1,82 @@
+{
+  "course_code": "NUTR*2150",
+  "course_title": "Introduction to Nutritional and Food Sciences",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/nutr-2150-01-nutr_2150_01/index.html",
+  "assessments": [
+    {
+      "name": "Quiz 1",
+      "type": "quiz",
+      "due_date": "2025-09-25",
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "Quiz 1 \u00b7 5% \u00b7 Sept 25"
+    },
+    {
+      "name": "Quiz 2",
+      "type": "quiz",
+      "due_date": "2025-10-07",
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "Quiz 2 \u00b7 5% \u00b7 Oct 7"
+    },
+    {
+      "name": "Quiz 3",
+      "type": "quiz",
+      "due_date": "2025-10-16",
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "Quiz 3 \u00b7 5% \u00b7 Oct 16"
+    },
+    {
+      "name": "Midterm",
+      "type": "midterm",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 30.0,
+      "confidence": 1,
+      "source_quote": "Midterm \u00b7 30% \u00b7 10/23"
+    },
+    {
+      "name": "Quiz 4",
+      "type": "quiz",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "Quiz 4 \u00b7 5% \u00b7 10/30"
+    },
+    {
+      "name": "Quiz 5",
+      "type": "quiz",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "Quiz 5 \u00b7 5% \u00b7 11/6"
+    },
+    {
+      "name": "Quiz 6",
+      "type": "quiz",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "Quiz 6 \u00b7 5% \u00b7 11/20"
+    },
+    {
+      "name": "Final Exam",
+      "type": "exam",
+      "due_date": "2025-12-08",
+      "due_time": "08:30",
+      "weight_pct": 40.0,
+      "confidence": 1,
+      "source_quote": "Final Exam \u00b7 40% \u00b7 exam block \u00b7 Date: 2025-12-08"
+    }
+  ],
+  "grading_notes": "There are two grading schemes in this course in order to minimize the effect of poor performance on Term Tests or Data Analysis Assignments. The scheme that will give you the highest grade will be selected automatically. Quiz Total: 30% Quiz 1-6 each worth 5% and non-cumulative Midterm Total: 30% Final exam 40%"
+}

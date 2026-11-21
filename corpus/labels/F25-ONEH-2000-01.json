@@ -1,0 +1,82 @@
+{
+  "course_code": "ONEH*2000",
+  "course_title": "Case Studies in One Health",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/oneh-2000-01-oneh_2000_01/index.html",
+  "assessments": [
+    {
+      "name": "Initial personal reflection",
+      "type": "other",
+      "due_date": "2025-09-14",
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "Initial personal reflection \u00b7 5% \u00b7 September 14"
+    },
+    {
+      "name": "Current event report",
+      "type": "assignment",
+      "due_date": "2025-10-05",
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Current event report \u00b7 20% \u00b7 October 5"
+    },
+    {
+      "name": "Grand Challenge A analysis",
+      "type": "other",
+      "due_date": "2025-10-21",
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "Grand Challenge A analysis \u00b7 5% \u00b7 October 21"
+    },
+    {
+      "name": "Grand Challenge B analysis",
+      "type": "other",
+      "due_date": "2025-10-28",
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "Grand Challenge B analysis \u00b7 5% \u00b7 October 28"
+    },
+    {
+      "name": "Grand Challenge C analysis",
+      "type": "other",
+      "due_date": "2025-11-11",
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "Grand Challenge C analysis \u00b7 5% \u00b7 November 11"
+    },
+    {
+      "name": "Participation",
+      "type": "participation",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Participation \u00b7 20% \u00b7 Throughout"
+    },
+    {
+      "name": "Final group presentation",
+      "type": "other",
+      "due_date": "2025-11-16",
+      "due_time": null,
+      "weight_pct": 30.0,
+      "confidence": 1,
+      "source_quote": "Final group presentation \u00b7 30% \u00b7 November 16"
+    },
+    {
+      "name": "Final personal reflection",
+      "type": "other",
+      "due_date": "2025-12-07",
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Final personal reflection \u00b7 10% \u00b7 December 7"
+    }
+  ],
+  "grading_notes": null
+}

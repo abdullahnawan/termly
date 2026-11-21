@@ -45,3 +45,11 @@ next-env.d.ts
 
 # Local Claude Code config, not part of the project
 .claude/
+
+# Published course-outline PDFs. Re-download with: python -m parser.collect
+/corpus/raw/
+/parser/.venv/
+
+# Python
+__pycache__/
+*.py[cod]

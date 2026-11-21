@@ -1,0 +1,55 @@
+{
+  "course_code": "JUST*1040",
+  "course_title": "Health and Fitness Practicum I",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/just-1040-01-just_1040_01/index.html",
+  "assessments": [
+    {
+      "name": "Fitness Assessment (PIN Test)",
+      "type": "other",
+      "due_date": "2025-11-17",
+      "due_time": null,
+      "weight_pct": 25.0,
+      "confidence": 1,
+      "source_quote": "Fitness Assessment (PIN Test) \u00b7 25% \u00b7 Nov. 17th & 24th"
+    },
+    {
+      "name": "1.5 Mile run",
+      "type": "other",
+      "due_date": "2025-10-27",
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "1.5 Mile run \u00b7 20% \u00b7 Oct. 27th"
+    },
+    {
+      "name": "In-Class Group Presentations",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "In-Class Group Presentations \u00b7 20% \u00b7 As scheduled"
+    },
+    {
+      "name": "Participation & Performance",
+      "type": "participation",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Participation & Performance \u00b7 20% \u00b7 Weekly"
+    },
+    {
+      "name": "Final Test",
+      "type": "other",
+      "due_date": "2025-12-01",
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Final Test \u00b7 15% \u00b7 Dec. 1st"
+    }
+  ],
+  "grading_notes": null
+}

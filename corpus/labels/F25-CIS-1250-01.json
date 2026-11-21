@@ -1,0 +1,55 @@
+{
+  "course_code": "CIS*1250",
+  "course_title": "Software Design I",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/cis-1250-01-cis_1250_01/index.html",
+  "assessments": [
+    {
+      "name": "Writing Assignments (3)",
+      "type": "assignment",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Writing Assignments (3) \u00b7 10% \u00b7 Sep 26, Oct 25, Nov 7"
+    },
+    {
+      "name": "Design Assignments (2)",
+      "type": "assignment",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 25.0,
+      "confidence": 1,
+      "source_quote": "Design Assignments (2) \u00b7 25% \u00b7 Oct 17, Nov 21"
+    },
+    {
+      "name": "Lab Assignments",
+      "type": "lab",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Lab Assignments \u00b7 20% \u00b7 Weekly"
+    },
+    {
+      "name": "Quizzes (2)",
+      "type": "quiz",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Quizzes (2) \u00b7 20% \u00b7 Oct 7, Nov 11"
+    },
+    {
+      "name": "Final Exam",
+      "type": "exam",
+      "due_date": "2025-12-12",
+      "due_time": "11:30",
+      "weight_pct": 25.0,
+      "confidence": 1,
+      "source_quote": "Final Exam \u00b7 25% \u00b7 Date: 2025-12-12"
+    }
+  ],
+  "grading_notes": "The course is divided into two section, the first is the (Writing Assignments + Quizzes+ Final Exam) and the second is the (Design Assignments + Lab Assignments). You must achieve a passing grade in each of the combined sections (i.e., 25/50 for a combined section) to pass the course. A failing grade in either of the combined sections results in the following calculation for your final grade: Final Grade = MIN(45,total grade)."
+}

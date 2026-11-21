@@ -1,0 +1,37 @@
+{
+  "course_code": "MICR*2420",
+  "course_title": "Introduction to Microbiology and Immunity",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/micr-2420-01-micr_2420_01/index.html",
+  "assessments": [
+    {
+      "name": "Midterm",
+      "type": "midterm",
+      "due_date": "2025-10-06",
+      "due_time": null,
+      "weight_pct": 30.0,
+      "confidence": 1,
+      "source_quote": "Midterm \u00b7 30% \u00b7 October 6th; in class (ALEX 200)"
+    },
+    {
+      "name": "Lab",
+      "type": "lab",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 25.0,
+      "confidence": 1,
+      "source_quote": "Lab \u00b7 25% \u00b7 See Lab Report Schedule on CourseLink"
+    },
+    {
+      "name": "Final Exam",
+      "type": "exam",
+      "due_date": "2025-12-09",
+      "due_time": "10:30",
+      "weight_pct": 45.0,
+      "confidence": 1,
+      "source_quote": "Final Exam \u00b7 45% \u00b7 December 9th, 8:30-10:30 AM & Location TBD (in-person)"
+    }
+  ],
+  "grading_notes": null
+}

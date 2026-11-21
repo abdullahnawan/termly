@@ -1,0 +1,64 @@
+{
+  "course_code": "LARC*1950",
+  "course_title": "History of Cultural Form",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/larc-1950-01-larc_1950_01/index.html",
+  "assessments": [
+    {
+      "name": "Journal Submission #1",
+      "type": "other",
+      "due_date": "2025-10-08",
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Journal Submission #1 \u00b7 15% \u00b7 October 8th"
+    },
+    {
+      "name": "Quiz #1",
+      "type": "quiz",
+      "due_date": "2025-10-08",
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Quiz #1 \u00b7 10% \u00b7 October 8th"
+    },
+    {
+      "name": "Assignment #1",
+      "type": "assignment",
+      "due_date": "2025-10-22",
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Assignment #1 \u00b7 20% \u00b7 October 22nd"
+    },
+    {
+      "name": "Quiz #2",
+      "type": "quiz",
+      "due_date": "2025-11-19",
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Quiz #2 \u00b7 15% \u00b7 November 19th"
+    },
+    {
+      "name": "Assignment #2",
+      "type": "assignment",
+      "due_date": "2025-11-24",
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Assignment #2 \u00b7 20% \u00b7 November 24th"
+    },
+    {
+      "name": "Journal #2",
+      "type": "other",
+      "due_date": "2025-11-26",
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Journal #2 \u00b7 20% \u00b7 November 26th"
+    }
+  ],
+  "grading_notes": null
+}

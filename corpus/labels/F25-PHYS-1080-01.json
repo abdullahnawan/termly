@@ -1,0 +1,145 @@
+{
+  "course_code": "PHYS*1080",
+  "course_title": "Physics for Life Sciences",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/phys-1080-01-phys_1080_01/index.html",
+  "assessments": [
+    {
+      "name": "Online pretests - 10 pretests; equally weighted",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Online pretests - 10 pretests; equally weighted \u00b7 10%"
+    },
+    {
+      "name": "In-person Quizzes - 5 quizzes; equally weighted",
+      "type": "quiz",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 40.0,
+      "confidence": 1,
+      "source_quote": "In-person Quizzes - 5 quizzes; equally weighted \u00b7 40%"
+    },
+    {
+      "name": "At-home Labs - 5 labs, each worth 3%",
+      "type": "lab",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "At-home Labs - 5 labs, each worth 3% \u00b7 15%"
+    },
+    {
+      "name": "In-person Final Exam",
+      "type": "exam",
+      "due_date": "2025-12-01",
+      "due_time": "08:30",
+      "weight_pct": 35.0,
+      "confidence": 1,
+      "source_quote": "In-person Final Exam \u00b7 35% \u00b7 Date: 2025-12-01"
+    },
+    {
+      "name": "1",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 4.0,
+      "confidence": 1,
+      "source_quote": "1 \u00b7 4"
+    },
+    {
+      "name": "2",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 6.0,
+      "confidence": 1,
+      "source_quote": "2 \u00b7 6"
+    },
+    {
+      "name": "3",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 8.0,
+      "confidence": 1,
+      "source_quote": "3 \u00b7 8"
+    },
+    {
+      "name": "4",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "4 \u00b7 10"
+    },
+    {
+      "name": "5",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 12.0,
+      "confidence": 1,
+      "source_quote": "5 \u00b7 12"
+    },
+    {
+      "name": "0",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 3.0,
+      "confidence": 1,
+      "source_quote": "0 \u00b7 3"
+    },
+    {
+      "name": "1",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "1 \u00b7 5"
+    },
+    {
+      "name": "2",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 6.0,
+      "confidence": 1,
+      "source_quote": "2 \u00b7 6"
+    },
+    {
+      "name": "3",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 7.0,
+      "confidence": 1,
+      "source_quote": "3 \u00b7 7"
+    },
+    {
+      "name": "4",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 9.0,
+      "confidence": 1,
+      "source_quote": "4 \u00b7 9"
+    },
+    {
+      "name": "5",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 11.0,
+      "confidence": 1,
+      "source_quote": "5 \u00b7 11"
+    }
+  ],
+  "grading_notes": null
+}

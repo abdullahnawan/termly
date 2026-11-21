@@ -1,0 +1,55 @@
+{
+  "course_code": "BADM*1040",
+  "course_title": "Marketing",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/badm-1040-01-badm_1040_01/index.html",
+  "assessments": [
+    {
+      "name": "Test (5% each)",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Test (5% each) \u00b7 20% \u00b7 Sept 19, Oct 3,Nov 7,Nov 21"
+    },
+    {
+      "name": "Topic brief presentations",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Topic brief presentations \u00b7 10% \u00b7 on-going"
+    },
+    {
+      "name": "Midterm",
+      "type": "midterm",
+      "due_date": "2025-10-24",
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Midterm \u00b7 20% \u00b7 Oct 24"
+    },
+    {
+      "name": "Final exam (take home)",
+      "type": "exam",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 30.0,
+      "confidence": 1,
+      "source_quote": "Final exam (take home) \u00b7 30% \u00b7 End of term"
+    },
+    {
+      "name": "Group report & presentation",
+      "type": "assignment",
+      "due_date": "2025-11-28",
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Group report & presentation \u00b7 20% \u00b7 Nov 28"
+    }
+  ],
+  "grading_notes": null
+}

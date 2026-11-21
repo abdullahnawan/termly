@@ -1,0 +1,181 @@
+{
+  "course_code": "CVOA*1050",
+  "course_title": "Anatomy and Terminology",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/cvoa-1050-01-cvoa_1050_01/index.html",
+  "assessments": [
+    {
+      "name": "Anatomy Test #1",
+      "type": "other",
+      "due_date": "2025-10-02",
+      "due_time": null,
+      "weight_pct": 13.0,
+      "confidence": 1,
+      "source_quote": "Anatomy Test #1 \u00b7 13% (20% of Anatomy Module) \u00b7 Oct. 2, 2025 (in class)"
+    },
+    {
+      "name": "Anatomy Assignment #1",
+      "type": "assignment",
+      "due_date": "2025-10-02",
+      "due_time": "16:00",
+      "weight_pct": 3.25,
+      "confidence": 1,
+      "source_quote": "Anatomy Assignment #1 \u00b7 3.25% (5% of Anatomy Module) \u00b7 Oct. 2, 2025 by 4pm"
+    },
+    {
+      "name": "Anatomy Test #2",
+      "type": "other",
+      "due_date": "2025-11-06",
+      "due_time": null,
+      "weight_pct": 13.0,
+      "confidence": 1,
+      "source_quote": "Anatomy Test #2 \u00b7 13% (20% of Anatomy Module) \u00b7 Nov. 6, 2025 (in class)"
+    },
+    {
+      "name": "Anatomy Assignment #2",
+      "type": "assignment",
+      "due_date": "2025-11-12",
+      "due_time": "16:00",
+      "weight_pct": 9.75,
+      "confidence": 1,
+      "source_quote": "Anatomy Assignment #2 \u00b7 9.75% (15% of Anatomy Module) \u00b7 Nov. 12, 2025 by 4pm"
+    },
+    {
+      "name": "Anatomy In Class Assignments",
+      "type": "assignment",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 6.5,
+      "confidence": 1,
+      "source_quote": "Anatomy In Class Assignments \u00b7 6.5% (10% of Anatomy Module) \u00b7 Throughout the semester at the discretion of the instructor."
+    },
+    {
+      "name": "Anatomy Final Exam",
+      "type": "exam",
+      "due_date": "2025-12-01",
+      "due_time": "14:30",
+      "weight_pct": 19.5,
+      "confidence": 1,
+      "source_quote": "Anatomy Final Exam \u00b7 19.5% (30% of Anatomy Module) \u00b7 See exam schedule for date and time. \u00b7 Date: 2025-12-01"
+    },
+    {
+      "name": "Terminology Quiz #1",
+      "type": "quiz",
+      "due_date": "2025-09-19",
+      "due_time": "09:00",
+      "weight_pct": 1.05,
+      "confidence": 1,
+      "source_quote": "Terminology Quiz #1 \u00b7 1.05% (3% of Terminology Module) \u00b7 Sept. 19, 2025 by 9am"
+    },
+    {
+      "name": "Terminology Quiz #2",
+      "type": "quiz",
+      "due_date": "2025-09-26",
+      "due_time": "09:00",
+      "weight_pct": 1.05,
+      "confidence": 1,
+      "source_quote": "Terminology Quiz #2 \u00b7 1.05% (3% of Terminology Module) \u00b7 Sept. 26, 2025 by 9am"
+    },
+    {
+      "name": "Terminology Quiz #3",
+      "type": "quiz",
+      "due_date": "2025-10-03",
+      "due_time": "09:00",
+      "weight_pct": 1.05,
+      "confidence": 1,
+      "source_quote": "Terminology Quiz #3 \u00b7 1.05% (3% of Terminology Module) \u00b7 Oct. 3, 2025 by 9am"
+    },
+    {
+      "name": "Terminology Quiz #4",
+      "type": "quiz",
+      "due_date": "2025-10-10",
+      "due_time": "09:00",
+      "weight_pct": 1.05,
+      "confidence": 1,
+      "source_quote": "Terminology Quiz #4 \u00b7 1.05% (3% of Terminology Module) \u00b7 Oct. 10, 2025 by 9am"
+    },
+    {
+      "name": "Terminology Test #1",
+      "type": "other",
+      "due_date": "2025-10-17",
+      "due_time": null,
+      "weight_pct": 7.0,
+      "confidence": 1,
+      "source_quote": "Terminology Test #1 \u00b7 7% (20% of Terminology Module) \u00b7 Oct. 17, 2025 (in class)"
+    },
+    {
+      "name": "Terminology Assignment #1",
+      "type": "assignment",
+      "due_date": "2025-10-17",
+      "due_time": "09:00",
+      "weight_pct": 3.85,
+      "confidence": 1,
+      "source_quote": "Terminology Assignment #1 \u00b7 3.85% (11% of Terminology Module) \u00b7 Oct. 17, 2025 by 9am"
+    },
+    {
+      "name": "Terminology Quiz #5",
+      "type": "quiz",
+      "due_date": "2025-10-24",
+      "due_time": "09:00",
+      "weight_pct": 1.05,
+      "confidence": 1,
+      "source_quote": "Terminology Quiz #5 \u00b7 1.05% (3% of Terminology Module) \u00b7 Oct. 24, 2025 by 9am"
+    },
+    {
+      "name": "Terminology Quiz #6",
+      "type": "quiz",
+      "due_date": "2025-10-31",
+      "due_time": "09:00",
+      "weight_pct": 1.05,
+      "confidence": 1,
+      "source_quote": "Terminology Quiz #6 \u00b7 1.05% (3% of Terminology Module) \u00b7 Oct. 31, 2025 by 9am"
+    },
+    {
+      "name": "Terminology Quiz #7",
+      "type": "quiz",
+      "due_date": "2025-11-07",
+      "due_time": "09:00",
+      "weight_pct": 1.05,
+      "confidence": 1,
+      "source_quote": "Terminology Quiz #7 \u00b7 1.05% (3% of Terminology Module) \u00b7 Nov. 7, 2025 by 9am"
+    },
+    {
+      "name": "Terminology Quiz #8",
+      "type": "quiz",
+      "due_date": "2025-11-14",
+      "due_time": "09:00",
+      "weight_pct": 1.05,
+      "confidence": 1,
+      "source_quote": "Terminology Quiz #8 \u00b7 1.05% (3% of Terminology Module) \u00b7 Nov. 14, 2025 by 9am"
+    },
+    {
+      "name": "Terminology Quiz #9",
+      "type": "quiz",
+      "due_date": "2025-11-21",
+      "due_time": "09:00",
+      "weight_pct": 1.05,
+      "confidence": 1,
+      "source_quote": "Terminology Quiz #9 \u00b7 1.05% (3% of Terminology Module) \u00b7 Nov. 21, 2025 by 9am"
+    },
+    {
+      "name": "Terminology Assignment #2",
+      "type": "assignment",
+      "due_date": "2025-11-21",
+      "due_time": "09:00",
+      "weight_pct": 4.2,
+      "confidence": 1,
+      "source_quote": "Terminology Assignment #2 \u00b7 4.2% (12% of Terminology Module) \u00b7 Nov. 21, 2025 by 9am"
+    },
+    {
+      "name": "Terminology Final Exam",
+      "type": "exam",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 10.5,
+      "confidence": 1,
+      "source_quote": "Terminology Final Exam \u00b7 10.5% (30% of Terminology Module) \u00b7 See exam schedule for date and time."
+    }
+  ],
+  "grading_notes": "This course is made up of 2 independent modules, Anatomy and Terminology. Each module is graded separately, with Anatomy making up 65% of the overall course grade and Terminology make up 35% of the overall course grade. A passing grade of 50% must be achieved in each module in order to successfully complete this course. Failing to meet a passing grade of 50% in either module will result in a failing grade and the final grade will be equal to that failing percentage. Any student with a failing fi"
+}

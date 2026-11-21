@@ -1,0 +1,37 @@
+{
+  "course_code": "JUST*1000",
+  "course_title": "Health and Wellness I",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/just-1000-01-just_1000_01/index.html",
+  "assessments": [
+    {
+      "name": "Midterm",
+      "type": "midterm",
+      "due_date": "2025-10-27",
+      "due_time": null,
+      "weight_pct": 35.0,
+      "confidence": 1,
+      "source_quote": "Midterm \u00b7 35% \u00b7 Monday, October 27th"
+    },
+    {
+      "name": "Assignment",
+      "type": "assignment",
+      "due_date": "2025-11-17",
+      "due_time": null,
+      "weight_pct": 30.0,
+      "confidence": 1,
+      "source_quote": "Assignment \u00b7 30% \u00b7 Monday, November 17th"
+    },
+    {
+      "name": "Final Exam",
+      "type": "exam",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 35.0,
+      "confidence": 1,
+      "source_quote": "Final Exam \u00b7 35% \u00b7 TBA"
+    }
+  ],
+  "grading_notes": null
+}

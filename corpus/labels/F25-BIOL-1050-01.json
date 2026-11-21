@@ -1,0 +1,46 @@
+{
+  "course_code": "BIOL*1050",
+  "course_title": "Biology of Plants & Animals in Managed Ecosystems",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/biol-1050-01-biol_1050_01/index.html",
+  "assessments": [
+    {
+      "name": "Midterm Exam 1",
+      "type": "midterm",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 12.0,
+      "confidence": 1,
+      "source_quote": "Midterm Exam 1 \u00b7 12%"
+    },
+    {
+      "name": "Midterm Exam 2",
+      "type": "midterm",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 13.0,
+      "confidence": 1,
+      "source_quote": "Midterm Exam 2 \u00b7 13%"
+    },
+    {
+      "name": "Weekly Lab Assignments",
+      "type": "lab",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 40.0,
+      "confidence": 1,
+      "source_quote": "Weekly Lab Assignments \u00b7 40%"
+    },
+    {
+      "name": "Final Exam",
+      "type": "exam",
+      "due_date": "2025-12-05",
+      "due_time": "11:30",
+      "weight_pct": 35.0,
+      "confidence": 1,
+      "source_quote": "Final Exam \u00b7 35% \u00b7 Date: 2025-12-05"
+    }
+  ],
+  "grading_notes": "Grading Policies Tracking Marks: We will use CourseLink to collate marks throughout the semester. It is your responsibility to review these grades and report any discrepancies. Keep paper and/or other reliable back-up copies of all in-and out-of-class assignments: You may be asked to resubmit work at any time. Assignment of grades at the University of Guelph is outlined in the Undergraduate Calendar. The definitions for each of the numeric grade ranges are as follows: 80-100 (A) Excellent. An ou"
+}

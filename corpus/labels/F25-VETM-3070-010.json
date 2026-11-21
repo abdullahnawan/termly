@@ -1,0 +1,64 @@
+{
+  "course_code": "VETM*3070",
+  "course_title": "Veterinary Anatomy",
+  "term": "F25",
+  "section": "010",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/vetm-3070-010-vetm_3070_010/index.html",
+  "assessments": [
+    {
+      "name": "Viva Voce* (4)",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Viva Voce* (4) \u00b7 15% \u00b7 EnCampus Portal"
+    },
+    {
+      "name": "Fall Bellringer",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 25.0,
+      "confidence": 1,
+      "source_quote": "Fall Bellringer \u00b7 25% \u00b7 EnCampus Portal"
+    },
+    {
+      "name": "Winter Bellringer",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 25.0,
+      "confidence": 1,
+      "source_quote": "Winter Bellringer \u00b7 25% \u00b7 EnCampus Portal"
+    },
+    {
+      "name": "Written Final",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Written Final \u00b7 20% \u00b7 EnCampus Portal"
+    },
+    {
+      "name": "Imaging",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 10.0,
+      "confidence": 1,
+      "source_quote": "Imaging \u00b7 10% \u00b7 EnCampus Portal"
+    },
+    {
+      "name": "Principles of Surgery",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 5.0,
+      "confidence": 1,
+      "source_quote": "Principles of Surgery \u00b7 5% \u00b7 EnCampus Portal"
+    }
+  ],
+  "grading_notes": "Midterms 40% Viva Voce* (4) 15% Fall Bellringer 25% Finals 60% Winter Bellringer 25% Written 20% Imaging 10% Principles of Surgery 5% *These Viva-style midterms are graded as Outstanding/Pass/Fail. Outstanding - 100%; Pass - 75%; Fail - 40%. Your best 4 out of 5 Vivas will count toward your final grade."
+}

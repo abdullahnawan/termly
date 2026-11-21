@@ -1,0 +1,55 @@
+{
+  "course_code": "CJPP*6100",
+  "course_title": "Governing Criminal Justice",
+  "term": "F25",
+  "section": "01",
+  "source_url": "https://calendar.uoguelph.ca/syllabi/2025-fall/cjpp-6100-01-cjpp_6100_01/index.html",
+  "assessments": [
+    {
+      "name": "Participation",
+      "type": "participation",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Participation \u00b7 15% \u00b7 ongoing"
+    },
+    {
+      "name": "Discussion Leader",
+      "type": "other",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Discussion Leader \u00b7 20% \u00b7 as per sign-up"
+    },
+    {
+      "name": "Analysis Paper",
+      "type": "assignment",
+      "due_date": null,
+      "due_time": null,
+      "weight_pct": 20.0,
+      "confidence": 1,
+      "source_quote": "Analysis Paper \u00b7 20% \u00b7 ongoing"
+    },
+    {
+      "name": "Paper Proposal",
+      "type": "assignment",
+      "due_date": "2025-10-16",
+      "due_time": "23:59",
+      "weight_pct": 15.0,
+      "confidence": 1,
+      "source_quote": "Paper Proposal \u00b7 15% \u00b7 October 16 (11:59pm)"
+    },
+    {
+      "name": "Final Paper",
+      "type": "assignment",
+      "due_date": "2025-12-02",
+      "due_time": "23:59",
+      "weight_pct": 30.0,
+      "confidence": 1,
+      "source_quote": "Final Paper \u00b7 30% \u00b7 December 2 (11:59pm)"
+    }
+  ],
+  "grading_notes": null
+}
