@@ -1,6 +1,12 @@
 import Link from "next/link";
 import { redirect } from "next/navigation";
 
+import {
+  currentAcademicTerm,
+  onboardingDone,
+  schoolLabel,
+  termLabel,
+} from "@/lib/profile";
 import { createClient, getUser } from "@/lib/supabase/server";
 
 export const metadata = { title: "Your term — Termly" };
@@ -8,6 +14,21 @@ export const metadata = { title: "Your term — Termly" };
 // All of this is the signed-in user's own data, so there's no shell worth
 // prerendering. Wrapping it in Suspense would just flash.
 export const instant = false;
+
+function statusLabel(status: string): string {
+  switch (status) {
+    case "pending":
+      return "uploaded";
+    case "parsed":
+      return "needs review";
+    case "failed":
+      return "couldn't read";
+    case "confirmed":
+      return "confirmed";
+    default:
+      return status;
+  }
+}
 
 /**
  * Not much here yet. Once Syllabus Sync lands this becomes the next 14 days,
@@ -25,9 +46,27 @@ export default async function DashboardPage() {
   // just to get a single result.
   const { data: profile } = await supabase
     .from("profiles")
-    .select("school, program, daily_ai_cap")
+    .select("school, program, term_sequence, daily_ai_cap")
     .eq("id", user.id)
     .maybeSingle();
+
+  if (!onboardingDone(profile?.school, profile?.term_sequence)) {
+    redirect("/onboarding");
+  }
+
+  const term = currentAcademicTerm(profile?.term_sequence ?? []);
+
+  const { data: outlines } = await supabase
+    .from("syllabi")
+    .select("id, parse_status, created_at, courses(course_code, title, term)")
+    .eq("user_id", user.id)
+    .order("created_at", { ascending: false });
+
+  const termOutlines =
+    outlines?.filter((row) => {
+      const course = Array.isArray(row.courses) ? row.courses[0] : row.courses;
+      return course?.term === term;
+    }) ?? [];
 
   const name =
     (user.user_metadata?.full_name as string | undefined)?.split(" ")[0] ??
@@ -59,8 +98,12 @@ export default async function DashboardPage() {
           {name ? `Hello, ${name}.` : "Your term"}
         </h1>
         <p className="mt-2.5 max-w-[56ch] text-[0.9375rem] leading-relaxed text-ink-soft">
-          Account’s set up. Nothing in your term yet, because Syllabus Sync
-          isn’t built. That’s what I’m working on next.
+          {termLabel(term)} at {schoolLabel(profile?.school)}.{" "}
+          {termOutlines.length === 0
+            ? "Nothing uploaded yet."
+            : termOutlines.length === 1
+              ? "One outline uploaded."
+              : `${termOutlines.length} outlines uploaded.`}
         </p>
 
         <dl className="mt-8 grid max-w-[34rem] grid-cols-[auto_1fr] gap-x-6 gap-y-2 border-t border-rule pt-4 text-[0.875rem]">
@@ -68,10 +111,17 @@ export default async function DashboardPage() {
           <dd className="text-ink">{user.email}</dd>
 
           <dt className="text-ink-faint">School</dt>
+          <dd className="text-ink">{schoolLabel(profile?.school)}</dd>
+
+          <dt className="text-ink-faint">Term</dt>
           <dd className="text-ink">
-            {profile?.school ?? (
-              <span className="text-ink-faint">not set yet</span>
-            )}
+            {termLabel(term)}{" "}
+            <Link
+              href="/onboarding"
+              className="text-cool underline decoration-rule underline-offset-4 hover:decoration-cool"
+            >
+              Change
+            </Link>
           </dd>
 
           <dt className="text-ink-faint">Program</dt>
@@ -85,31 +135,58 @@ export default async function DashboardPage() {
           <dd className="tnum text-ink">{profile?.daily_ai_cap ?? 10}</dd>
         </dl>
 
-        <ul className="mt-10 space-y-0 border-t border-rule">
-          {[
-            {
-              name: "Syllabus Sync",
-              detail: "Upload an outline, confirm the dates, and they go in your calendar.",
-            },
-          ].map((feature) => (
-            <li
-              key={feature.name}
-              className="flex flex-col gap-1 border-b border-rule-soft py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6"
+        <section className="mt-10 border-t border-rule pt-6">
+          <div className="flex flex-wrap items-baseline justify-between gap-3">
+            <div>
+              <h2 className="font-display text-[1.125rem] font-medium text-ink">
+                Syllabus Sync
+              </h2>
+              <p className="mt-0.5 text-[0.875rem] text-ink-soft">
+                Upload an outline. Confirming the dates comes next.
+              </p>
+            </div>
+            <Link
+              href="/syllabus"
+              className="rounded-sm bg-ink px-3.5 py-2 font-display text-[0.875rem] font-medium text-paper transition-colors hover:bg-ink-soft"
             >
-              <div className="min-w-0">
-                <h2 className="font-display text-[1rem] font-medium text-ink">
-                  {feature.name}
-                </h2>
-                <p className="mt-0.5 text-[0.875rem] text-ink-soft">
-                  {feature.detail}
-                </p>
-              </div>
-              <span className="shrink-0 text-[0.8125rem] text-ink-faint">
-                not built yet
-              </span>
-            </li>
-          ))}
-        </ul>
+              Upload outline
+            </Link>
+          </div>
+
+          {termOutlines.length === 0 ? (
+            <p className="mt-5 text-[0.875rem] text-ink-faint">
+              No PDFs for {termLabel(term)} yet.
+            </p>
+          ) : (
+            <ul className="mt-5 border-t border-rule-soft">
+              {termOutlines.map((row) => {
+                const course = Array.isArray(row.courses)
+                  ? row.courses[0]
+                  : row.courses;
+                return (
+                  <li
+                    key={row.id}
+                    className="flex flex-col gap-1 border-b border-rule-soft py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6"
+                  >
+                    <div className="min-w-0">
+                      <p className="font-mono text-[0.9375rem] text-ink">
+                        {course?.course_code ?? "Course"}
+                      </p>
+                      {course?.title && (
+                        <p className="mt-0.5 text-[0.875rem] text-ink-soft">
+                          {course.title}
+                        </p>
+                      )}
+                    </div>
+                    <span className="shrink-0 text-[0.8125rem] text-ink-faint">
+                      {statusLabel(row.parse_status)}
+                    </span>
+                  </li>
+                );
+              })}
+            </ul>
+          )}
+        </section>
       </main>
     </div>
   );

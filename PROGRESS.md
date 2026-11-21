@@ -1,7 +1,7 @@
 # Termly — progress
 
-Last updated 2026-11-19. This is the plan of record. `README.md`, `termly-instructions.md` and
-`syllabussync-instructions.md` were rewritten the same day to match it.
+Last updated 2026-11-21. This is the plan of record. `README.md`, `termly-instructions.md` and
+`syllabussync-instructions.md` were rewritten on 2026-11-19 to match it.
 
 ## The plan now
 
@@ -42,43 +42,38 @@ training corpus is the thing most likely to eat the schedule.
 | PostHog analytics | done | yes |
 | Parse rationing (`consume_ai_check`, `src/lib/ai/limits.ts`) | done | yes — dollars dropped, daily count kept |
 | Vercel hosting, Node pinned | done | yes — plus somewhere to run Python |
-| 22 unit tests passing (verified today) | done | yes — `ai.limits.test.ts` replaced the budget suite |
+| 29 unit tests passing, plus 10 parser rule tests | done | yes |
 
 ## What's left
 
-### Phase 2 — Extraction, built in the order that keeps it shippable
+### Phase 2 — Extraction, measured 2026-11-19
 
-The parser is now the hard part of the whole project, so it gets built baseline-first. Every
-stage below produces something that works on its own; the learned model replaces a scoring
-function, not the pipeline.
+Done. The corpus is 150 Fall 2025 University of Guelph outlines. The Colleague catalog
+lists subjects and does not host syllabi, so each subject was searched on the public
+course-outline index and the published PDF was saved. Gold labels come from the
+instructor's assessment table on the same page. `corpus/raw/` is gitignored; re-download
+with `python -m parser.collect --term F25 --limit 150`.
 
-**2a. Corpus** — 100–150 real course outline PDFs. University course outlines are mostly
-public, so this is collection, not recruitment. Hold out 20 from the start and never look at
-them until you are measuring.
+The parser is rules, not a model: `pdfplumber` tables, a line fallback, dates left null
+unless the cell states exactly one. `python -m parser.baseline some.pdf` prints the JSON.
+Zod checks that shape in `src/lib/validation/parser.ts` before anything is saved.
 
-**2b. Labels** — tag text spans against the `assessments` columns: name, type, due date,
-weight, plus the `source_quote` span. Label Studio locally, or a spreadsheet keyed to
-extracted line numbers. Realistically a few evenings, and it is the gate on everything after.
+Held-out 20, frozen in `corpus/split.json` before the final measurement, and not used to
+change the parser:
 
-**2c. Baseline, no ML** — `pdfplumber` or PyMuPDF for text, lines and table structure, then
-date parsing and percent matching, grouped by table row or nearby lines. Score it on the
-held-out set per field. A table-shaped syllabus often gets most of the way here, and this is
-what ships first.
+| | name | type | due date | weight | micro |
+| --- | --- | --- | --- | --- | --- |
+| train (130) | 94.6% | 95.7% | 95.5% | 95.8% | 95.4% |
+| held out (20) | 100% | 100% | 99.1% | 100% | 99.8% |
 
-**2d. Learned layer where the baseline misses** — a line/span classifier over features the
-baseline already computes: font size, bold, x/y position, has-date, has-percent, keyword
-hits. scikit-learn logistic regression or gradient boosting, a few megabytes, CPU, runs in
-milliseconds. Only reach for a fine-tuned DistilBERT or LayoutLM if the simple classifier
-plateaus below target — those are hundreds of megabytes and change the hosting answer.
+No learned layer. The baseline cleared 90%, and a classifier on top of a corpus that is
+one university's template would mostly learn that template. Hosting follows from that:
+pdfplumber and the rules fit a Vercel Python function when upload exists. A transformer
+was not trained, so there is no separate box.
 
-**2e. Serving** — the stack has no Python web service yet. A scikit-learn pipeline fits in a
-Vercel Python function; a transformer almost certainly does not and needs a small box
-(Hugging Face Spaces, Fly.io, Render) with a wake-up delay on free tiers. Decide this before
-2d, because it constrains model size.
-
-**2f. Eval harness** — `evals/`, field-level accuracy against the held-out 20, scored on
-every change. The existing target stands: 90%+ of fields correct *before* the student edits
-anything.
+The number is real and narrow. These are CourseLeaf outlines, which share a layout. A
+professor's own PDF is a different problem, and the review-screen corrections in Phase 3
+are what teach the parser that. Do not quote 99.8% as accuracy on syllabi in general.
 
 **Rules that do not move:** output is validated with Zod before anything is saved, and the
 review screen is mandatory. A parser you trained yourself makes the review screen more
@@ -86,8 +81,8 @@ important, not less — it is the thing standing between a misread date and a mi
 
 ### Phase 3 — Upload → review → confirm
 
-- [ ] Onboarding: school + term into `profiles`
-- [ ] Upload: drag-and-drop and mobile camera into Supabase Storage, row in `syllabi`
+- [x] Onboarding: school + term into `profiles`
+- [x] Upload: drag-and-drop and mobile camera into Supabase Storage, row in `syllabi`
 - [ ] `shared_syllabi` lookup **before** parsing. Now a headline path, not a nicety: a
       classmate-confirmed import costs zero compute and is more accurate than any parse
 - [ ] Review screen: editable table, low-confidence fields highlighted, weight-sum flag,

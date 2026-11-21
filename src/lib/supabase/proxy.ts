@@ -8,7 +8,7 @@ import type { Database } from "@/types/database";
 const AUTH_ROUTES = ["/login"];
 
 /** Signed-out users are bounced away from these. */
-const PROTECTED_ROUTES = ["/dashboard", "/syllabus", "/check", "/path"];
+const PROTECTED_ROUTES = ["/dashboard", "/onboarding", "/syllabus", "/check", "/path"];
 
 function matches(pathname: string, routes: string[]) {
   return routes.some(

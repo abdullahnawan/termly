@@ -14,6 +14,7 @@ export const EVENTS = {
   waitlistJoined: "waitlist_joined",
   signInStarted: "sign_in_started",
   signedIn: "signed_in",
+  onboardingCompleted: "onboarding_completed",
   syllabusUploaded: "syllabus_uploaded",
   syllabusParsed: "syllabus_parsed",
   /** One per field they had to fix. This is how we measure accuracy. */
