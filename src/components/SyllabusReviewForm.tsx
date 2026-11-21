@@ -70,7 +70,21 @@ export function SyllabusReviewForm({
       course_code: courseCode,
       syllabus_id: syllabusId,
       assessment_count: rows.length,
+      shared_ok: result.sharedOk !== false,
     });
+
+    if (result.sharedOk === false) {
+      setError(
+        "Deadlines are saved for you, but classmates didn't get the shared copy. You can keep using your list.",
+      );
+      setPending(false);
+      // Still leave them on the page so they see the warning, then go home.
+      window.setTimeout(() => {
+        router.replace("/dashboard");
+        router.refresh();
+      }, 2500);
+      return;
+    }
 
     router.replace("/dashboard");
     router.refresh();

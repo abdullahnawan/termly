@@ -1,7 +1,12 @@
 "use server";
 
 import { diffAssessmentCorrections } from "@/lib/corrections";
-import { dueFields, reviewInputSchema } from "@/lib/review";
+import { one } from "@/lib/one";
+import {
+  confidenceFromParse,
+  dueFields,
+  reviewInputSchema,
+} from "@/lib/review";
 import { upsertSharedOnConfirm } from "@/lib/shared-syllabi-write";
 import { createClient, getUser } from "@/lib/supabase/server";
 import {
@@ -13,11 +18,13 @@ import type { Json } from "@/types/database";
 export type ConfirmState = {
   ok?: boolean;
   error?: string;
+  /** False when deadlines saved but classmates did not get the shared copy. */
+  sharedOk?: boolean;
 };
 
 /**
  * Writes the edited assessment list as confirmed rows, marks the course
- * in progress, and marks the syllabus confirmed. Shared upsert is separate.
+ * in progress, and marks the syllabus confirmed.
  */
 export async function confirmSyllabusReview(
   syllabusId: string,
@@ -49,14 +56,13 @@ export async function confirmSyllabusReview(
     .maybeSingle();
 
   if (error || !syllabus) return { error: "That outline wasn't found." };
-  if (syllabus.parse_status !== "parsed" && syllabus.parse_status !== "confirmed") {
+  // Re-confirm would rewrite live rows and shared counts; edit means re-parse.
+  if (syllabus.parse_status !== "parsed") {
     return { error: "Read the outline before confirming." };
   }
   if (!syllabus.course_id) return { error: "That outline has no course." };
 
-  const course = Array.isArray(syllabus.courses)
-    ? syllabus.courses[0]
-    : syllabus.courses;
+  const course = one(syllabus.courses);
   if (!course) return { error: "That outline has no course." };
 
   const original = parsedSyllabusSchema.safeParse(syllabus.raw_ai_json);
@@ -64,46 +70,31 @@ export async function confirmSyllabusReview(
     return { error: "The stored parse looks broken. Re-read the PDF." };
   }
 
+  const assessments = edited.data.assessments.map((row) => ({
+    ...row,
+    confidence: confidenceFromParse(original.data.assessments, row),
+  }));
+
   const nextJson: ParsedSyllabus = {
     ...original.data,
     course_code: course.course_code,
     term: course.term,
     course_title: course.title ?? original.data.course_title,
-    assessments: edited.data.assessments,
+    assessments,
     grading_notes: edited.data.grading_notes,
   };
 
-  const corrections = diffAssessmentCorrections(
-    original.data.assessments,
-    edited.data.assessments,
-  );
-  if (corrections.length > 0) {
-    const labelRows = corrections.map((correction) => ({
-      user_id: user.id,
-      syllabus_id: syllabusId,
-      model: original.data.model,
-      before_json: (correction.before ?? null) as unknown as Json,
-      after_json: (correction.after ?? null) as unknown as Json,
-    }));
-    const labelled = await supabase.from("parse_corrections").insert(labelRows);
-    if (labelled.error) {
-      console.error("parse_corrections insert failed", labelled.error.message);
-    }
-  }
-
-  // Replace any previous rows for this course. Confirm is the source of truth.
-  const deleted = await supabase
+  const { data: previous, error: previousError } = await supabase
     .from("assessments")
-    .delete()
+    .select("id")
     .eq("course_id", syllabus.course_id)
     .eq("user_id", user.id);
-  if (deleted.error) return { error: "Couldn't update the assessments." };
+  if (previousError) return { error: "Couldn't update the assessments." };
 
-  const rows = edited.data.assessments.map((row) => {
+  const rows = assessments.map((row) => {
     const due = dueFields(row);
     return {
       course_id: syllabus.course_id!,
-      // Trigger overwrites this from the course; the generated types still require it.
       user_id: user.id,
       name: row.name,
       type: row.type,
@@ -116,9 +107,25 @@ export async function confirmSyllabusReview(
     };
   });
 
+  // Insert first so a failure leaves the old rows in place.
   const inserted = await supabase.from("assessments").insert(rows);
   if (inserted.error) {
     return { error: inserted.error.message || "Couldn't save the assessments." };
+  }
+
+  const oldIds = (previous ?? []).map((row) => row.id);
+  if (oldIds.length > 0) {
+    const deleted = await supabase
+      .from("assessments")
+      .delete()
+      .in("id", oldIds)
+      .eq("user_id", user.id);
+    if (deleted.error) {
+      return {
+        error:
+          "New deadlines saved, but old ones could not be cleared. Refresh and check the list.",
+      };
+    }
   }
 
   const courseUpdate = await supabase
@@ -144,17 +151,36 @@ export async function confirmSyllabusReview(
     return { error: "Assessments saved, but the syllabus status didn't update." };
   }
 
+  const corrections = diffAssessmentCorrections(
+    original.data.assessments,
+    assessments,
+  );
+  if (corrections.length > 0) {
+    const labelRows = corrections.map((correction) => ({
+      user_id: user.id,
+      syllabus_id: syllabusId,
+      model: original.data.model,
+      before_json: (correction.before ?? null) as unknown as Json,
+      after_json: (correction.after ?? null) as unknown as Json,
+    }));
+    const labelled = await supabase.from("parse_corrections").insert(labelRows);
+    if (labelled.error) {
+      console.error("parse_corrections insert failed", labelled.error.message);
+    }
+  }
+
+  let sharedOk = true;
   try {
     await upsertSharedOnConfirm({
       school: profile.school,
       courseCode: course.course_code,
       term: course.term,
-      assessments: edited.data.assessments,
+      assessments,
     });
   } catch (shareError) {
-    // Confirm already stuck for this student; sharing is best-effort for classmates.
+    sharedOk = false;
     console.error("shared_syllabi upsert failed", shareError);
   }
 
-  return { ok: true };
+  return { ok: true, sharedOk };
 }

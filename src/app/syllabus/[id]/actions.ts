@@ -1,11 +1,8 @@
 "use server";
 
-import { mkdtemp, writeFile, rm } from "node:fs/promises";
-import { tmpdir } from "node:os";
-import path from "node:path";
-
 import { recordParse, releaseParse, reserveParse } from "@/lib/ai/limits";
-import { runLocalBaseline } from "@/lib/parser/run-local";
+import { one } from "@/lib/one";
+import { runBaselineOnBytes } from "@/lib/parser/run-local";
 import { findSharedSyllabus } from "@/lib/shared-syllabi";
 import { createClient, getUser } from "@/lib/supabase/server";
 import {
@@ -58,9 +55,7 @@ async function loadOwnedPending(
     return { ok: false, error: "That outline was already processed." };
   }
 
-  const course = Array.isArray(syllabus.courses)
-    ? syllabus.courses[0]
-    : syllabus.courses;
+  const course = one(syllabus.courses);
   if (!course || !syllabus.course_id) {
     return { ok: false, error: "That outline has no course." };
   }
@@ -180,80 +175,72 @@ export async function parseUploadedSyllabus(
     return { error: reserved.message };
   }
 
-  const tempRoot = await mkdtemp(path.join(tmpdir(), "termly-parse-"));
-  const pdfPath = path.join(tempRoot, "outline.pdf");
+  const downloaded = await data.supabase.storage
+    .from("syllabi")
+    .download(data.filePath);
 
-  try {
-    const downloaded = await data.supabase.storage
-      .from("syllabi")
-      .download(data.filePath);
-
-    if (downloaded.error || !downloaded.data) {
-      await releaseParse(data.userId);
-      return { error: "Couldn't download the PDF. Try uploading again." };
-    }
-
-    const bytes = Buffer.from(await downloaded.data.arrayBuffer());
-    await writeFile(pdfPath, bytes);
-
-    let parsed: ParsedSyllabus;
-    try {
-      parsed = await runLocalBaseline(pdfPath);
-    } catch (error) {
-      await releaseParse(data.userId);
-      const message =
-        error instanceof Error ? error.message : "The parser failed.";
-      await data.supabase
-        .from("syllabi")
-        .update({
-          parse_status: "failed",
-          error_message: message.slice(0, 500),
-        })
-        .eq("id", data.syllabusId)
-        .eq("user_id", data.userId);
-      return { error: message };
-    }
-
-    // Trust the course the student named; the PDF may omit or misread the code.
-    parsed = {
-      ...parsed,
-      course_code: data.course.course_code,
-      term: data.course.term,
-      course_title:
-        parsed.course_title || data.course.title || data.course.course_code,
-    };
-
-    const checked = parsedSyllabusSchema.safeParse(parsed);
-    if (!checked.success) {
-      await releaseParse(data.userId);
-      const message =
-        checked.error.issues[0]?.message ??
-        "The parser output failed validation.";
-      await data.supabase
-        .from("syllabi")
-        .update({
-          parse_status: "failed",
-          error_message: message.slice(0, 500),
-        })
-        .eq("id", data.syllabusId)
-        .eq("user_id", data.userId);
-      return { error: message };
-    }
-
-    const saved = await saveParsed(data, checked.data, "parser");
-    if (!saved.ok) {
-      await releaseParse(data.userId);
-      return saved;
-    }
-
-    await recordParse({
-      userId: data.userId,
-      feature: "syllabus_parse",
-      model: checked.data.model,
-    });
-
-    return saved;
-  } finally {
-    await rm(tempRoot, { recursive: true, force: true });
+  if (downloaded.error || !downloaded.data) {
+    await releaseParse(data.userId);
+    return { error: "Couldn't download the PDF. Try uploading again." };
   }
+
+  const bytes = Buffer.from(await downloaded.data.arrayBuffer());
+
+  let parsed: ParsedSyllabus;
+  try {
+    parsed = await runBaselineOnBytes(bytes);
+  } catch (error) {
+    await releaseParse(data.userId);
+    const message =
+      error instanceof Error ? error.message : "The parser failed.";
+    await data.supabase
+      .from("syllabi")
+      .update({
+        parse_status: "failed",
+        error_message: message.slice(0, 500),
+      })
+      .eq("id", data.syllabusId)
+      .eq("user_id", data.userId);
+    return { error: message };
+  }
+
+  // Trust the course the student named; the PDF may omit or misread the code.
+  parsed = {
+    ...parsed,
+    course_code: data.course.course_code,
+    term: data.course.term,
+    course_title:
+      parsed.course_title || data.course.title || data.course.course_code,
+  };
+
+  const checked = parsedSyllabusSchema.safeParse(parsed);
+  if (!checked.success) {
+    await releaseParse(data.userId);
+    const message =
+      checked.error.issues[0]?.message ??
+      "The parser output failed validation.";
+    await data.supabase
+      .from("syllabi")
+      .update({
+        parse_status: "failed",
+        error_message: message.slice(0, 500),
+      })
+      .eq("id", data.syllabusId)
+      .eq("user_id", data.userId);
+    return { error: message };
+  }
+
+  const saved = await saveParsed(data, checked.data, "parser");
+  if (!saved.ok) {
+    await releaseParse(data.userId);
+    return saved;
+  }
+
+  await recordParse({
+    userId: data.userId,
+    feature: "syllabus_parse",
+    model: checked.data.model,
+  });
+
+  return saved;
 }

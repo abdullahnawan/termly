@@ -1,0 +1,3 @@
+# Used by the Vercel Python parse function in api/parse.py
+pdfplumber==0.11.9
+pypdfium2==4.30.0

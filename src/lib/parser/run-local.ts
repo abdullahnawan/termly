@@ -2,8 +2,11 @@ import "server-only";
 
 import { spawn } from "node:child_process";
 import { existsSync } from "node:fs";
+import { writeFile, mkdtemp, rm } from "node:fs/promises";
+import { tmpdir } from "node:os";
 import path from "node:path";
 
+import { env } from "@/lib/env";
 import {
   parsedSyllabusSchema,
   type ParsedSyllabus,
@@ -19,17 +22,62 @@ function pythonBin(repoRoot: string): string | null {
   return null;
 }
 
-/**
- * Runs the rules baseline on a local PDF path. Throws a short message the
- * UI can show; Zod rejection means the parse is unusable.
- */
-export async function runLocalBaseline(pdfPath: string): Promise<ParsedSyllabus> {
-  const repoRoot = process.cwd();
-  const python = pythonBin(repoRoot);
-  if (!python) {
+function parseApiUrl(): string | null {
+  if (process.env.PARSE_API_URL) return process.env.PARSE_API_URL;
+  // On Vercel the Python function lives at /api/parse beside the Next app.
+  if (process.env.VERCEL_URL) return `https://${process.env.VERCEL_URL}/api/parse`;
+  if (process.env.VERCEL) return `${env.NEXT_PUBLIC_SITE_URL}/api/parse`;
+  return null;
+}
+
+async function runViaHttp(pdfBytes: Buffer): Promise<ParsedSyllabus> {
+  const url = parseApiUrl();
+  if (!url) {
     throw new Error(
       "Parser isn't installed. From the repo: python -m venv parser/.venv && parser/.venv/Scripts/pip install -r parser/requirements.txt",
     );
+  }
+
+  const response = await fetch(url, {
+    method: "POST",
+    headers: { "content-type": "application/pdf" },
+    body: new Uint8Array(pdfBytes),
+    signal: AbortSignal.timeout(PARSE_TIMEOUT_MS),
+  });
+
+  const raw = await response.text();
+  let json: unknown;
+  try {
+    json = JSON.parse(raw);
+  } catch {
+    throw new Error("The parser returned something that isn't JSON.");
+  }
+
+  if (!response.ok) {
+    const message =
+      typeof json === "object" &&
+      json &&
+      "error" in json &&
+      typeof (json as { error: unknown }).error === "string"
+        ? (json as { error: string }).error
+        : `The parser HTTP call failed (${response.status}).`;
+    throw new Error(message);
+  }
+
+  const parsed = parsedSyllabusSchema.safeParse(json);
+  if (!parsed.success) {
+    throw new Error(
+      parsed.error.issues[0]?.message ?? "The parser output failed validation.",
+    );
+  }
+  return parsed.data;
+}
+
+async function runViaSpawn(pdfPath: string): Promise<ParsedSyllabus> {
+  const repoRoot = process.cwd();
+  const python = pythonBin(repoRoot);
+  if (!python) {
+    throw new Error("no local python");
   }
 
   const raw = await new Promise<string>((resolve, reject) => {
@@ -85,6 +133,33 @@ export async function runLocalBaseline(pdfPath: string): Promise<ParsedSyllabus>
       parsed.error.issues[0]?.message ?? "The parser output failed validation.",
     );
   }
-
   return parsed.data;
+}
+
+/** Runs the rules baseline on PDF bytes (local venv, else Vercel /api/parse). */
+export async function runLocalBaseline(pdfPath: string): Promise<ParsedSyllabus> {
+  const repoRoot = process.cwd();
+  if (pythonBin(repoRoot)) {
+    return runViaSpawn(pdfPath);
+  }
+  const bytes = await import("node:fs/promises").then((fs) =>
+    fs.readFile(pdfPath),
+  );
+  return runViaHttp(bytes);
+}
+
+/** Same as runLocalBaseline but from an in-memory PDF (avoids a second read). */
+export async function runBaselineOnBytes(pdfBytes: Buffer): Promise<ParsedSyllabus> {
+  const repoRoot = process.cwd();
+  if (pythonBin(repoRoot)) {
+    const tempRoot = await mkdtemp(path.join(tmpdir(), "termly-parse-"));
+    const pdfPath = path.join(tempRoot, "outline.pdf");
+    try {
+      await writeFile(pdfPath, pdfBytes);
+      return await runViaSpawn(pdfPath);
+    } finally {
+      await rm(tempRoot, { recursive: true, force: true });
+    }
+  }
+  return runViaHttp(pdfBytes);
 }

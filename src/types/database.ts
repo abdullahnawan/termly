@@ -22,33 +22,24 @@ export type Database = {
     Tables: {
       ai_usage: {
         Row: {
-          cost_usd: number
           created_at: string
           feature: Database["public"]["Enums"]["ai_feature"]
           id: string
-          input_tokens: number
           model: string
-          output_tokens: number
           user_id: string
         }
         Insert: {
-          cost_usd?: number
           created_at?: string
           feature: Database["public"]["Enums"]["ai_feature"]
           id?: string
-          input_tokens?: number
           model: string
-          output_tokens?: number
           user_id: string
         }
         Update: {
-          cost_usd?: number
           created_at?: string
           feature?: Database["public"]["Enums"]["ai_feature"]
           id?: string
-          input_tokens?: number
           model?: string
-          output_tokens?: number
           user_id?: string
         }
         Relationships: []
@@ -112,80 +103,6 @@ export type Database = {
           },
         ]
       }
-      attempts: {
-        Row: {
-          confidence: number | null
-          course_id: string | null
-          created_at: string
-          explanation: string | null
-          flagged: boolean
-          helpful: boolean | null
-          hint: string | null
-          id: string
-          image_paths: string[]
-          leak_guard_hit: boolean
-          mistake_tag: string | null
-          model: string | null
-          question_text: string | null
-          token_cost: number | null
-          topic: string | null
-          user_id: string
-          verdict: Database["public"]["Enums"]["cmw_verdict"]
-          wrong_step_index: number | null
-          wrong_step_text: string | null
-        }
-        Insert: {
-          confidence?: number | null
-          course_id?: string | null
-          created_at?: string
-          explanation?: string | null
-          flagged?: boolean
-          helpful?: boolean | null
-          hint?: string | null
-          id?: string
-          image_paths?: string[]
-          leak_guard_hit?: boolean
-          mistake_tag?: string | null
-          model?: string | null
-          question_text?: string | null
-          token_cost?: number | null
-          topic?: string | null
-          user_id: string
-          verdict: Database["public"]["Enums"]["cmw_verdict"]
-          wrong_step_index?: number | null
-          wrong_step_text?: string | null
-        }
-        Update: {
-          confidence?: number | null
-          course_id?: string | null
-          created_at?: string
-          explanation?: string | null
-          flagged?: boolean
-          helpful?: boolean | null
-          hint?: string | null
-          id?: string
-          image_paths?: string[]
-          leak_guard_hit?: boolean
-          mistake_tag?: string | null
-          model?: string | null
-          question_text?: string | null
-          token_cost?: number | null
-          topic?: string | null
-          user_id?: string
-          verdict?: Database["public"]["Enums"]["cmw_verdict"]
-          wrong_step_index?: number | null
-          wrong_step_text?: string | null
-        }
-        Relationships: [
-          {
-            foreignKeyName: "attempts_course_id_fkey"
-            columns: ["course_id"]
-            isOneToOne: false
-            referencedRelation: "courses"
-            referencedColumns: ["id"]
-          },
-        ]
-      }
       calendar_tokens: {
         Row: {
           created_at: string
@@ -201,42 +118,6 @@ export type Database = {
           created_at?: string
           token?: string
           user_id?: string
-        }
-        Relationships: []
-      }
-      catalog: {
-        Row: {
-          course_code: string
-          credits: number | null
-          description: string | null
-          id: string
-          school: string
-          scraped_at: string | null
-          source_url: string | null
-          terms_offered: Database["public"]["Enums"]["term_offering"][]
-          title: string | null
-        }
-        Insert: {
-          course_code: string
-          credits?: number | null
-          description?: string | null
-          id?: string
-          school: string
-          scraped_at?: string | null
-          source_url?: string | null
-          terms_offered?: Database["public"]["Enums"]["term_offering"][]
-          title?: string | null
-        }
-        Update: {
-          course_code?: string
-          credits?: number | null
-          description?: string | null
-          id?: string
-          school?: string
-          scraped_at?: string | null
-          source_url?: string | null
-          terms_offered?: Database["public"]["Enums"]["term_offering"][]
-          title?: string | null
         }
         Relationships: []
       }
@@ -311,36 +192,6 @@ export type Database = {
           },
         ]
       }
-      prereqs: {
-        Row: {
-          course_code: string
-          expression: Json
-          id: string
-          kind: Database["public"]["Enums"]["prereq_kind"]
-          needs_review: boolean
-          raw_text: string
-          school: string
-        }
-        Insert: {
-          course_code: string
-          expression: Json
-          id?: string
-          kind?: Database["public"]["Enums"]["prereq_kind"]
-          needs_review?: boolean
-          raw_text: string
-          school: string
-        }
-        Update: {
-          course_code?: string
-          expression?: Json
-          id?: string
-          kind?: Database["public"]["Enums"]["prereq_kind"]
-          needs_review?: boolean
-          raw_text?: string
-          school?: string
-        }
-        Relationships: []
-      }
       profiles: {
         Row: {
           created_at: string
@@ -414,7 +265,6 @@ export type Database = {
           model: string | null
           parse_status: Database["public"]["Enums"]["parse_status"]
           raw_ai_json: Json | null
-          token_cost: number | null
           updated_at: string
           user_id: string
         }
@@ -427,7 +277,6 @@ export type Database = {
           model?: string | null
           parse_status?: Database["public"]["Enums"]["parse_status"]
           raw_ai_json?: Json | null
-          token_cost?: number | null
           updated_at?: string
           user_id: string
         }
@@ -440,7 +289,6 @@ export type Database = {
           model?: string | null
           parse_status?: Database["public"]["Enums"]["parse_status"]
           raw_ai_json?: Json | null
-          token_cost?: number | null
           updated_at?: string
           user_id?: string
         }
@@ -498,10 +346,6 @@ export type Database = {
       [_ in never]: never
     }
     Functions: {
-      ai_spend_this_month: {
-        Args: Record<PropertyKey, never>
-        Returns: number
-      }
       consume_ai_check: {
         Args: { p_user_id: string; p_cap: number }
         Returns: number
@@ -512,11 +356,7 @@ export type Database = {
       }
     }
     Enums: {
-      ai_feature:
-        | "syllabus_parse"
-        | "checkmywork"
-        | "prereq_parse"
-        | "leak_guard"
+      ai_feature: "syllabus_parse"
       assessment_type:
         | "exam"
         | "midterm"
@@ -526,11 +366,8 @@ export type Database = {
         | "project"
         | "participation"
         | "other"
-      cmw_verdict: "correct" | "error_found" | "unreadable"
       course_status: "planned" | "in_progress" | "completed"
       parse_status: "pending" | "parsed" | "failed" | "confirmed"
-      prereq_kind: "prereq" | "coreq" | "restriction"
-      term_offering: "F" | "W" | "S"
     }
     CompositeTypes: {
       [_ in never]: never
@@ -658,12 +495,7 @@ export type CompositeTypes<
 export const Constants = {
   public: {
     Enums: {
-      ai_feature: [
-        "syllabus_parse",
-        "checkmywork",
-        "prereq_parse",
-        "leak_guard",
-      ],
+      ai_feature: ["syllabus_parse"],
       assessment_type: [
         "exam",
         "midterm",
@@ -674,11 +506,8 @@ export const Constants = {
         "participation",
         "other",
       ],
-      cmw_verdict: ["correct", "error_found", "unreadable"],
       course_status: ["planned", "in_progress", "completed"],
       parse_status: ["pending", "parsed", "failed", "confirmed"],
-      prereq_kind: ["prereq", "coreq", "restriction"],
-      term_offering: ["F", "W", "S"],
     },
   },
 } as const

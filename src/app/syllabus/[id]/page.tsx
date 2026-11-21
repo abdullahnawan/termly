@@ -2,6 +2,7 @@ import Link from "next/link";
 import { redirect } from "next/navigation";
 
 import { SyllabusProcessForm } from "@/components/SyllabusProcessForm";
+import { one } from "@/lib/one";
 import { onboardingDone, termLabel } from "@/lib/profile";
 import { findSharedSyllabus } from "@/lib/shared-syllabi";
 import { createClient, getUser } from "@/lib/supabase/server";
@@ -41,10 +42,7 @@ export default async function SyllabusProcessPage({ params }: PageProps) {
 
   if (!syllabus) redirect("/dashboard");
 
-  const course = Array.isArray(syllabus.courses)
-    ? syllabus.courses[0]
-    : syllabus.courses;
-
+  const course = one(syllabus.courses);
   if (!course) redirect("/dashboard");
 
   if (syllabus.parse_status === "parsed") {

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { redirect } from "next/navigation";
 
+import { one } from "@/lib/one";
 import {
   currentAcademicTerm,
   onboardingDone,
@@ -63,10 +64,7 @@ export default async function DashboardPage() {
     .order("created_at", { ascending: false });
 
   const termOutlines =
-    outlines?.filter((row) => {
-      const course = Array.isArray(row.courses) ? row.courses[0] : row.courses;
-      return course?.term === term;
-    }) ?? [];
+    outlines?.filter((row) => one(row.courses)?.term === term) ?? [];
 
   const name =
     (user.user_metadata?.full_name as string | undefined)?.split(" ")[0] ??
@@ -160,9 +158,7 @@ export default async function DashboardPage() {
           ) : (
             <ul className="mt-5 border-t border-rule-soft">
               {termOutlines.map((row) => {
-                const course = Array.isArray(row.courses)
-                  ? row.courses[0]
-                  : row.courses;
+                const course = one(row.courses);
                 return (
                   <li
                     key={row.id}

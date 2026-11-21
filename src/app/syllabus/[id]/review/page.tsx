@@ -2,6 +2,7 @@ import Link from "next/link";
 import { redirect } from "next/navigation";
 
 import { SyllabusReviewForm } from "@/components/SyllabusReviewForm";
+import { one } from "@/lib/one";
 import { onboardingDone, termLabel } from "@/lib/profile";
 import { assessmentsFromParsed } from "@/lib/review";
 import { createClient, getUser } from "@/lib/supabase/server";
@@ -48,9 +49,7 @@ export default async function SyllabusReviewPage({ params }: PageProps) {
     redirect("/dashboard");
   }
 
-  const course = Array.isArray(syllabus.courses)
-    ? syllabus.courses[0]
-    : syllabus.courses;
+  const course = one(syllabus.courses);
   if (!course) redirect("/dashboard");
 
   const parsed = parsedSyllabusSchema.safeParse(syllabus.raw_ai_json);

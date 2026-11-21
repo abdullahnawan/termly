@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 
 import {
+  confidenceFromParse,
   dueFields,
   isLowConfidence,
   reviewInputSchema,
@@ -39,11 +40,11 @@ describe("review confidence", () => {
 });
 
 describe("dueFields", () => {
-  it("builds a timed due_at", () => {
-    expect(dueFields({ due_date: "2025-12-12", due_time: "11:30" })).toEqual({
-      due_at: "2025-12-12T11:30:00",
-      has_due_time: true,
-    });
+  it("builds a timed due_at in America/Toronto", () => {
+    const result = dueFields({ due_date: "2025-12-12", due_time: "11:30" });
+    expect(result.has_due_time).toBe(true);
+    // December is EST (UTC-5) in Toronto.
+    expect(result.due_at).toBe("2025-12-12T11:30:00-05:00");
   });
 
   it("stores all-day dates without a time", () => {
@@ -58,6 +59,28 @@ describe("dueFields", () => {
       due_at: null,
       has_due_time: false,
     });
+  });
+});
+
+describe("confidenceFromParse", () => {
+  it("keeps the parser confidence when the client tampers", () => {
+    const original = [
+      {
+        name: "Final",
+        type: "exam" as const,
+        due_date: null,
+        due_time: null,
+        weight_pct: 40,
+        confidence: 0.91,
+        source_quote: "Final · 40%",
+      },
+    ];
+    expect(
+      confidenceFromParse(original, {
+        ...original[0]!,
+        confidence: 0.1,
+      }),
+    ).toBe(0.91);
   });
 });
 

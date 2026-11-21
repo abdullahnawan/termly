@@ -1,6 +1,6 @@
 # Termly — progress
 
-Last updated 2026-11-21 (Phase 3 complete). This is the plan of record.
+Last updated 2026-11-21 (Phase 3 complete; audit fixes). This is the plan of record.
 `README.md`, `termly-instructions.md` and `syllabussync-instructions.md` were rewritten
 on 2026-11-19 to match the one-feature scope.
 
@@ -148,9 +148,8 @@ Neither has touched a database yet — see Loose ends.
 
 ## Loose ends
 
-- **`0008` has not been run anywhere.** The Supabase project is paused, so the live schema
-  still has the three dead tables and the cost columns, and `tests/rls.test.ts` as written
-  would fail against it. Unpause the project, apply `0008`, then `npm run test:rls`. It is
-  irreversible and drops a storage bucket, so read it once more before you run it
+- **`0008` applied on live** (dead tables and cost columns gone). Hosted Supabase blocks
+  `DELETE` on `storage.objects`, so remove the empty `checkmywork` bucket from the Storage
+  UI if it is still there. Then `npm run test:rls`
 - No screenshots in the README
 - `npm audit`: 5 highs, all lint-time `braces` via `eslint-config-next`, left alone on purpose

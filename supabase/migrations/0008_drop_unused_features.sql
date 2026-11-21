@@ -52,11 +52,9 @@ alter table public.ai_usage
 
 -- ==========================================================  storage bucket
 
--- The CheckMyWork photo bucket. Delete the objects first or the bucket row
--- won't go. If this fails with "must be owner of table objects", do it from
--- the Storage UI instead — same note as 0005.
-delete from storage.objects where bucket_id = 'checkmywork';
-delete from storage.buckets where id = 'checkmywork';
+-- Direct DELETE on storage.objects is blocked on hosted Supabase. Remove the
+-- empty checkmywork bucket from the Storage UI (or Storage API) instead, then
+-- drop its policies if they remain.
 
 drop policy if exists "checkmywork: owner reads"   on storage.objects;
 drop policy if exists "checkmywork: owner uploads" on storage.objects;
