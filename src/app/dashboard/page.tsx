@@ -187,6 +187,13 @@ export default async function DashboardPage() {
                         >
                           {statusLabel(row.parse_status)}
                         </Link>
+                      ) : row.parse_status === "parsed" ? (
+                        <Link
+                          href={`/syllabus/${row.id}/review`}
+                          className="text-cool underline decoration-rule underline-offset-4 hover:decoration-cool"
+                        >
+                          {statusLabel(row.parse_status)}
+                        </Link>
                       ) : (
                         statusLabel(row.parse_status)
                       )}

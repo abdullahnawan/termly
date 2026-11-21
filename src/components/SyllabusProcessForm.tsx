@@ -46,7 +46,7 @@ export function SyllabusProcessForm({
       assessment_count: sharedCount,
     });
 
-    router.replace("/dashboard");
+    router.replace(`/syllabus/${syllabusId}/review`);
     router.refresh();
   }
 

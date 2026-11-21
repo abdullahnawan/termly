@@ -87,7 +87,7 @@ important, not less — it is the thing standing between a misread date and a mi
 - [x] `shared_syllabi` lookup **before** parsing. Now a headline path, not a nicety: a
       classmate-confirmed import costs zero compute and is more accurate than any parse.
       Miss path runs the local `rules-1` baseline and stores `raw_ai_json` as `parsed`.
-- [ ] Review screen: editable table, low-confidence fields highlighted, weight-sum flag,
+- [x] Review screen: editable table, low-confidence fields highlighted, weight-sum flag,
       vague dates (`Week 7`, `TBA`) left null rather than guessed, "Confirm" sets
       `assessments.confirmed` and the course to `in_progress`
 - [ ] Upsert the cleaned list into `shared_syllabi`, with the `confirmed_by_count` rule

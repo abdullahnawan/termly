@@ -47,7 +47,10 @@ export default async function SyllabusProcessPage({ params }: PageProps) {
 
   if (!course) redirect("/dashboard");
 
-  if (syllabus.parse_status === "parsed" || syllabus.parse_status === "confirmed") {
+  if (syllabus.parse_status === "parsed") {
+    redirect(`/syllabus/${id}/review`);
+  }
+  if (syllabus.parse_status === "confirmed") {
     redirect("/dashboard");
   }
 
