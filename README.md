@@ -65,6 +65,9 @@ npm run dev
 | `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` | same page. Public, ships to the browser |
 | `SUPABASE_SERVICE_ROLE_KEY` | same page, `service_role`. Skips row-level security, server only |
 | `NEXT_PUBLIC_SITE_URL` | `http://localhost:3000`, or the real origin in production |
+| `GOOGLE_OAUTH_CLIENT_ID` | same Google OAuth client as Supabase Auth → Google |
+| `GOOGLE_OAUTH_CLIENT_SECRET` | same client secret; used to refresh Google tokens server-side |
+| `TOKEN_ENCRYPTION_KEY` | `openssl rand -base64 32` — seals Google refresh tokens at rest |
 | `NEXT_PUBLIC_POSTHOG_KEY` | optional. Analytics does nothing without it |
 
 ### Schema
@@ -110,12 +113,12 @@ Then in Supabase, Authentication, Providers, Google: paste the client ID and sec
 
 `admin.ts` starts with `import "server-only"`, so importing it from a client component is a build error instead of a leaked key.
 
-**Row-level security** is on for all nine tables, in four shapes:
+**Row-level security** is on for all tables, in four shapes:
 
 - *Owner read/write* — `profiles`, `courses`, `syllabi`, `assessments`
 - *Owner read-only* — `ai_usage`, `usage_daily`, `calendar_tokens`. Written by the server
 - *Signed-in read* — `shared_syllabi`
-- *Sealed* — `waitlist`. RLS on, no policies, so only the service key gets in
+- *Sealed* — `waitlist`, `google_tokens`. RLS on, no policies, so only the service key gets in
 
 A couple of those are doing real work:
 
@@ -156,7 +159,7 @@ Parsing one file: `parser/.venv/Scripts/python -m parser.baseline path.pdf` afte
 | 1 | Schema, RLS, Google sign-in, landing page, waitlist | done |
 | 2 | Extraction: 150 Guelph outlines, rules baseline, eval harness | done — 99.8% of fields on 20 held out |
 | 3 | Upload, classmate-confirmed import, review screen, confirm | done |
-| 4 | Google Calendar write path, `.ics` fallback, OAuth verification | |
+| 4 | Google Calendar write path, `.ics` fallback, OAuth verification | in progress — write path + `.ics` shipped; Google verification still open |
 | 5 | Grade calculator, crunch-week warnings, dashboard, delete-my-data, mobile polish | |
 
 Target is a public launch in the first week of Winter term. Phase 2 is measured, not eyeballed: 90%+ of fields correct on a held-out set before a student edits anything.

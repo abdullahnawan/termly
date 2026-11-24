@@ -102,20 +102,19 @@ Cost is not the problem: the Calendar API is free, with per-minute rather than d
 (10,000 requests/minute per project, 600/minute per user). Termly writes a handful of events
 per student per term and will never come near them. The cost is OAuth review.
 
-- [ ] Add calendar scope to the Google sign-in. Use the narrowest scope that works —
+- [x] Add calendar scope to the Google sign-in. Use the narrowest scope that works —
       `calendar.app.created` only touches a calendar Termly creates, so a bad write cannot
       damage the student's existing events, and a narrow scope is easier to get approved
-- [ ] Store and refresh the Google refresh token. **Wrinkle to verify early:** Supabase hands
-      you `provider_token` / `provider_refresh_token` on the sign-in session only, and does
-      not refresh Google's token for you. Expect to capture the refresh token yourself
-      (encrypted) and refresh against Google's token endpoint. Prove this on day one of the
-      phase — if it does not work the way you expect, the whole phase changes shape
-- [ ] Create one "Termly" calendar per student, write one event per confirmed assessment,
+- [x] Store and refresh the Google refresh token. Supabase hands `provider_token` /
+      `provider_refresh_token` on the sign-in session only; `/auth/callback` seals them into
+      `google_tokens` (AES-256-GCM via `TOKEN_ENCRYPTION_KEY`) and refreshes against Google's
+      token endpoint with `GOOGLE_OAUTH_CLIENT_ID` / `SECRET`. Re-sign-in once with
+      `prompt=consent` to prove a refresh token lands for your account
+- [x] Create one "Termly" calendar per student, write one event per confirmed assessment,
       all-day when there is no time, titled `ENGG*2120 · Midterm 1 (20%)`
-- [ ] Store the Google event id so re-confirming updates an event instead of duplicating it
-- [ ] Keep the `.ics` feed as the fallback. It needs no OAuth and no Google review, so it
-      covers Outlook and Apple users and keeps the product working while verification is
-      pending. `calendar_tokens` and its reset button already exist for this
+- [x] Store the Google event id so re-confirming updates an event instead of duplicating it
+- [x] Keep the `.ics` feed as the fallback (`/api/calendar/[token].ics`). Dashboard copy +
+      reset link. No OAuth / Google review required
 - [ ] OAuth verification: calendar scopes count as *sensitive*, so until Google approves the
       app, users see an "unverified app" warning and the app is capped at 100 users. That cap
       is fine for a private beta and fatal for a launch. Submission needs a privacy policy

@@ -1,6 +1,8 @@
 import Link from "next/link";
 import { redirect } from "next/navigation";
 
+import { CalendarFeed } from "@/components/CalendarFeed";
+import { env } from "@/lib/env";
 import { one } from "@/lib/one";
 import {
   currentAcademicTerm,
@@ -63,8 +65,18 @@ export default async function DashboardPage() {
     .eq("user_id", user.id)
     .order("created_at", { ascending: false });
 
+  const { data: calendarToken } = await supabase
+    .from("calendar_tokens")
+    .select("token")
+    .eq("user_id", user.id)
+    .maybeSingle();
+
   const termOutlines =
     outlines?.filter((row) => one(row.courses)?.term === term) ?? [];
+
+  const feedUrl = calendarToken
+    ? `${env.NEXT_PUBLIC_SITE_URL}/api/calendar/${calendarToken.token}.ics`
+    : null;
 
   const name =
     (user.user_metadata?.full_name as string | undefined)?.split(" ")[0] ??
@@ -200,6 +212,8 @@ export default async function DashboardPage() {
             </ul>
           )}
         </section>
+
+        {feedUrl && <CalendarFeed feedUrl={feedUrl} />}
       </main>
     </div>
   );

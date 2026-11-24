@@ -51,6 +51,7 @@ export type Database = {
           course_id: string
           created_at: string
           due_at: string | null
+          google_event_id: string | null
           grade_received: number | null
           has_due_time: boolean
           id: string
@@ -67,6 +68,7 @@ export type Database = {
           course_id: string
           created_at?: string
           due_at?: string | null
+          google_event_id?: string | null
           grade_received?: number | null
           has_due_time?: boolean
           id?: string
@@ -83,6 +85,7 @@ export type Database = {
           course_id?: string
           created_at?: string
           due_at?: string | null
+          google_event_id?: string | null
           grade_received?: number | null
           has_due_time?: boolean
           id?: string
@@ -117,6 +120,33 @@ export type Database = {
         Update: {
           created_at?: string
           token?: string
+          user_id?: string
+        }
+        Relationships: []
+      }
+      google_tokens: {
+        Row: {
+          access_expires_at: string | null
+          access_token_enc: string | null
+          calendar_id: string | null
+          refresh_token_enc: string
+          updated_at: string
+          user_id: string
+        }
+        Insert: {
+          access_expires_at?: string | null
+          access_token_enc?: string | null
+          calendar_id?: string | null
+          refresh_token_enc: string
+          updated_at?: string
+          user_id: string
+        }
+        Update: {
+          access_expires_at?: string | null
+          access_token_enc?: string | null
+          calendar_id?: string | null
+          refresh_token_enc?: string
+          updated_at?: string
           user_id?: string
         }
         Relationships: []

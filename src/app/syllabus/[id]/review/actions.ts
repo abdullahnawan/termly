@@ -1,6 +1,7 @@
 "use server";
 
 import { diffAssessmentCorrections } from "@/lib/corrections";
+import { syncCourseToGoogle } from "@/lib/google/calendar";
 import { one } from "@/lib/one";
 import {
   confidenceFromParse,
@@ -180,6 +181,17 @@ export async function confirmSyllabusReview(
   } catch (shareError) {
     sharedOk = false;
     console.error("shared_syllabi upsert failed", shareError);
+  }
+
+  // Best-effort. Missing Google tokens or unverified OAuth still leave .ics.
+  try {
+    await syncCourseToGoogle({
+      userId: user.id,
+      courseId: syllabus.course_id,
+      courseCode: course.course_code,
+    });
+  } catch (calendarError) {
+    console.error("google calendar sync failed", calendarError);
   }
 
   return { ok: true, sharedOk };

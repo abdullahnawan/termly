@@ -40,8 +40,9 @@ export default function LoginPage(props: PageProps<"/login">) {
         </Suspense>
 
         <p className="mt-5 text-[0.8125rem] leading-relaxed text-ink-faint">
-          Termly gets your name and email address, nothing else. It can’t
-          read your mail, your files or your calendar.
+          Termly gets your name, email, and permission to create a separate
+          “Termly” calendar for confirmed deadlines. It can’t read your mail,
+          your files, or your existing calendars.
         </p>
       </main>
     </div>

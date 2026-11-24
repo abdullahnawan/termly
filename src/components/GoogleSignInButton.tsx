@@ -4,11 +4,16 @@ import { useState } from "react";
 
 import { EVENTS, capture } from "@/lib/analytics/posthog";
 import { env } from "@/lib/env";
+import { GOOGLE_CALENDAR_SCOPE } from "@/lib/google/scopes";
 import { createClient } from "@/lib/supabase/client";
 
 /**
  * Google sends people back to Supabase, which forwards to /auth/callback.
  * `next` tags along so someone who hit a signed-in page gets back to it.
+ *
+ * Calendar scope + offline access so the callback can seal a refresh token
+ * and write a Termly-owned calendar later. `prompt=consent` is required the
+ * first time or Google often omits the refresh token.
  */
 export function GoogleSignInButton({ next }: { next?: string }) {
   const [state, setState] = useState<"idle" | "starting" | "failed">("idle");
@@ -25,9 +30,10 @@ export function GoogleSignInButton({ next }: { next?: string }) {
       provider: "google",
       options: {
         redirectTo: callback.toString(),
+        scopes: GOOGLE_CALENDAR_SCOPE,
         queryParams: {
-          // Always ask which account. School vs personal gets mixed up a lot.
-          prompt: "select_account",
+          access_type: "offline",
+          prompt: "consent",
         },
       },
     });
