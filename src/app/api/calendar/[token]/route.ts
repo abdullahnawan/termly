@@ -4,11 +4,10 @@ import { buildIcsCalendar, type IcsAssessment } from "@/lib/calendar/ics";
 import { one } from "@/lib/one";
 import { createAdminClient } from "@/lib/supabase/admin";
 
-export const dynamic = "force-dynamic";
-
 /**
  * Public .ics feed. Auth is the unguessable token in the URL, not a cookie.
  * Confirmed assessments with a due date only — never unconfirmed guesses.
+ * (No `dynamic = "force-dynamic"` — incompatible with cacheComponents.)
  */
 export async function GET(
   _request: Request,
