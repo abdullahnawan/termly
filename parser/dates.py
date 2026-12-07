@@ -88,6 +88,10 @@ def parse_single_date(text: str, term: str) -> str | None:
     if len(found) != 1:
         return None
     match = found[0]
+    # "Nov. 23 - 27" / "Nov 23-27" is a span, not one calendar day.
+    after = raw[match.end() :]
+    if re.match(r"\s*[-–—]\s*\d{1,2}\b", after):
+        return None
     if match.group("iso"):
         return match.group("iso")
     if match.group("mdy_m"):

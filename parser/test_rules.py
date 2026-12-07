@@ -25,6 +25,7 @@ class Dates(unittest.TestCase):
 
     def test_several_dates_are_not_a_guess(self) -> None:
         self.assertIsNone(parse_single_date("Sep 26, Oct 25, Nov 7", "F25"))
+        self.assertIsNone(parse_single_date("Week 11 (Nov. 23 - 27)", "F26"))
 
     def test_vague_dates_stay_empty(self) -> None:
         self.assertIsNone(parse_single_date("Weekly", "F25"))

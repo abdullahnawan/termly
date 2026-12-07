@@ -318,8 +318,17 @@ def parse_looks_usable(assessments: list[dict]) -> bool:
 
 
 def _apply_final(assessments: list[dict], text: str, term: str) -> None:
-    block = _slice(text, "Final Exam", ("Grading Schemes", "Last Day to Drop", "Course Grading"))
+    # Prefer the Assessment Details block for the final, not an earlier
+    # mention like "may be included on the Final Exam".
+    block = _slice(
+        text,
+        "Final Exam (INDIVIDUAL)",
+        ("Grading Schemes", "Last Day to Drop", "Course Grading", "Critical Reflection"),
+    ) or _slice(text, "Final Exam", ("Grading Schemes", "Last Day to Drop", "Course Grading"))
     date_line = date_following(block)
+    # Week ranges belong to labs/projects, not the exam sitting.
+    if date_line and re.search(r"\bweek\b", date_line, re.I):
+        return
     date = parse_single_date(date_line, term) if date_line else None
     time = parse_single_time(date_line) or parse_single_time(block)
     if not date and not time:
