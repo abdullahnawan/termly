@@ -11,6 +11,7 @@ from __future__ import annotations
 import re
 from pathlib import Path
 
+from parser.classify import assessment_type
 from parser.dates import date_following, parse_single_date, parse_single_time
 from parser.rows import clean, column_index, row_to_assessment
 
@@ -20,6 +21,14 @@ _CODE = re.compile(r"\b([A-Z]{2,6}\*\d{4})\b")
 _TERM = re.compile(r"\b(Fall|Winter|Summer)\s+(20)?(\d{2})\b", re.I)
 _SEASON = {"fall": "F", "winter": "W", "summer": "S"}
 _PERCENT_LINE = re.compile(r"(.{3,80}?)(\d+(?:\.\d+)?)\s*%")
+# Assessment Breakdown often prints the weight as a bare number, no "%".
+_BREAKDOWN_WEIGHTED = re.compile(r"^(.+?)\s+(\d+(?:\.\d+)?)\s*%?\s*$")
+_BREAKDOWN_STAR = re.compile(r"^(.+?)\s+\*\s*$")
+_NOISE_NAME = re.compile(
+    r"^(?:\*|•|-|pass:|incomplete:|fail:|log books?|total|name|weighting|"
+    r"description|see note|additional evidence|requires table)",
+    re.I,
+)
 
 
 def _pdfium_text(path: Path) -> str:
@@ -152,10 +161,112 @@ def _from_tables(tables: list[list[list[str | None]]], term: str, text: str) -> 
     return items
 
 
-def _from_lines(text: str, term: str) -> list[dict]:
-    region = _slice(text, "Assessment Breakdown", _REGION_ENDS)
+def _is_noise_name(name: str) -> bool:
+    if len(name) < 3:
+        return True
+    if _NOISE_NAME.match(name):
+        return True
+    # Footnotes and mid-sentence scraps the old % scraper used to catch.
+    if name[:1].islower() and " " in name:
+        return True
+    return False
+
+
+_POOL_WORTH = re.compile(
+    r"\*\s*=\s*drop two lowest.*?worth\s+(\d+(?:\.\d+)?)\s*%",
+    re.I | re.S,
+)
+
+
+def _collapse_star_pool(items: list[dict], region: str) -> list[dict]:
+    """Turn drop-lowest '*' rows into one weighted row when the footnote says so."""
+    worth = _POOL_WORTH.search(region)
+    if not worth:
+        return items
+    stars = [
+        index
+        for index, item in enumerate(items)
+        if item.get("weight_pct") is None and str(item.get("source_quote", "")).endswith("· *")
+    ]
+    if len(stars) < 2:
+        return items
+    first = stars[0]
+    names = [items[index]["name"] for index in stars]
+    pooled = {
+        "name": f"{names[0]} … {names[-1]} (best two)"[:200],
+        "type": assessment_type(names[0]),
+        "due_date": None,
+        "due_time": None,
+        "weight_pct": float(worth.group(1)),
+        "confidence": 0.72,
+        "source_quote": clean(worth.group(0))[:500],
+    }
+    skip = set(stars)
+    out: list[dict] = []
+    inserted = False
+    for index, item in enumerate(items):
+        if index in skip:
+            if not inserted:
+                out.append(pooled)
+                inserted = True
+            continue
+        out.append(item)
+    return out
+
+
+def _from_breakdown_region(region: str, term: str) -> list[dict]:
+    """Plain-text Assessment Breakdown: 'Lab Quiz 1 - AutoCAD 15' (often no %)."""
+    found: list[dict] = []
+    for raw in region.splitlines():
+        line = clean(raw)
+        if not line or _PAGE_HEADER.match(line):
+            continue
+        if line.lower().startswith("name ") and "weight" in line.lower():
+            continue
+        if re.match(r"^total\b", line, re.I):
+            break
+
+        star = _BREAKDOWN_STAR.match(line)
+        if star:
+            name = clean(star.group(1)).strip(" -:|")
+            if _is_noise_name(name):
+                continue
+            # "*" = drop-lowest / pooled weight in a footnote — filled in below.
+            found.append(
+                {
+                    "name": name[:200],
+                    "type": assessment_type(name),
+                    "due_date": None,
+                    "due_time": None,
+                    "weight_pct": None,
+                    "confidence": 0.7,
+                    "source_quote": f"{name} · *",
+                }
+            )
+            continue
+
+        match = _BREAKDOWN_WEIGHTED.match(line)
+        if not match:
+            continue
+        name = clean(match.group(1)).strip(" -:|")
+        if _is_noise_name(name):
+            continue
+        item = row_to_assessment(
+            name,
+            match.group(2) + "%",
+            "",
+            term,
+            confidence=0.78,
+        )
+        if item:
+            found.append(item)
+    return _collapse_star_pool(found, region)
+
+
+def _from_percent_scrape(text: str, term: str) -> list[dict]:
+    """Last-resort: lines that contain an explicit percent."""
     lines = []
-    for raw in (region or text).splitlines():
+    for raw in text.splitlines():
         line = clean(raw)
         if line and not _PAGE_HEADER.match(line):
             lines.append(line)
@@ -168,24 +279,42 @@ def _from_lines(text: str, term: str) -> list[dict]:
             continue
         name = clean(match.group(1)).strip(" -:|")
         due = clean(lines[index][match.end() :])
-        extra: list[str] = []
-        nxt = index + 1
-        while nxt < len(lines) and not _PERCENT_LINE.search(lines[nxt]):
-            lowered = lines[nxt].lower()
-            if lowered.startswith(("assessment detail", "grading scheme", "description weighting")):
-                break
-            extra.append(lines[nxt])
-            if len(extra) == 12:
-                nxt += 1
-                break
-            nxt += 1
-        full_name = clean(" ".join([name, *extra])) or name
-        if len(name) >= 3 and name.lower() not in {"weighting", "weight", "description"}:
-            item = row_to_assessment(full_name, match.group(2) + "%", due, term, confidence=0.55)
+        if _is_noise_name(name):
+            index += 1
+            continue
+        # Do not glue following rubric paragraphs onto the name.
+        if len(name) >= 3:
+            item = row_to_assessment(name, match.group(2) + "%", due, term, confidence=0.55)
             if item:
                 found.append(item)
-        index = max(nxt, index + 1)
+        index += 1
     return found
+
+
+def _from_lines(text: str, term: str) -> list[dict]:
+    region = _slice(text, "Assessment Breakdown", _REGION_ENDS)
+    if region:
+        found = _from_breakdown_region(region, term)
+        if found:
+            return found
+    return _from_percent_scrape(region or text, term)
+
+
+def parse_looks_usable(assessments: list[dict]) -> bool:
+    """Reject scrapes that are clearly not a grading table (wrong % sum, junk names)."""
+    if not assessments:
+        return False
+    if any(_is_noise_name(item["name"]) for item in assessments):
+        return False
+    weights = [item["weight_pct"] for item in assessments if item.get("weight_pct") is not None]
+    if len(weights) >= 3:
+        total = sum(weights)
+        if total < 50 or total > 130:
+            return False
+    long_names = sum(1 for item in assessments if len(item["name"]) > 90)
+    if long_names >= max(2, len(assessments) // 2):
+        return False
+    return True
 
 
 def _apply_final(assessments: list[dict], text: str, term: str) -> None:
@@ -213,6 +342,12 @@ def parse_pdf(path: str | Path) -> dict:
     code = code_match.group(1) if code_match else ""
     term = _term_from_text(text, path.stem)
     assessments = _from_tables(tables, term, text) or _from_lines(text, term)
+    if not parse_looks_usable(assessments):
+        raise ValueError(
+            "Couldn't read a clear assessment table from this outline. "
+            "Try a different PDF export, or enter the deadlines on the review "
+            "screen after a classmate confirms the course."
+        )
     _apply_final(assessments, text, term)
     notes = clean(_slice(text, "Grading Schemes", ("Last Day to Drop", "Course Grading Policies")))
     notes = re.sub(r"^Grading Schemes\s*", "", notes).strip()

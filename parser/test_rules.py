@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import unittest
 
+from parser.baseline import _from_breakdown_region, parse_looks_usable
 from parser.dates import date_following, parse_single_date, parse_single_time
 from parser.rows import column_index, row_to_assessment
 from parser.classify import assessment_type
@@ -66,6 +67,52 @@ class Rows(unittest.TestCase):
         self.assertEqual(item["weight_pct"], 20)
         self.assertIsNone(item["due_date"])
         self.assertIn("Quizzes", item["source_quote"])
+
+
+class BreakdownLines(unittest.TestCase):
+    SAMPLE = """
+Name Weighting (%)
+Entrance Survey (REQUIRED, INDIVIDUAL) 0
+Lab Quiz 1 - AutoCAD (INDIVIDUAL) 15
+Critical Reflection #1 & Feedback (INDIVIDUAL) *
+Critical Reflection #5 & Feedback (INDIVIDUAL) 5
+Final Exam (INDIVIDUAL) 25
+Total 100
+* = drop two lowest. In other words, best two of Reflections#1 - #4 is worth 7%
+Log Books
+• Fail: Logbook not present (-100% deduction of Team Deliverables)
+"""
+
+    def test_bare_weights_without_percent_sign(self) -> None:
+        items = _from_breakdown_region(self.SAMPLE, "F26")
+        names = [item["name"] for item in items]
+        self.assertIn("Lab Quiz 1 - AutoCAD (INDIVIDUAL)", names)
+        self.assertIn("Final Exam (INDIVIDUAL)", names)
+        quiz = next(item for item in items if "AutoCAD" in item["name"])
+        self.assertEqual(quiz["weight_pct"], 15)
+
+    def test_star_rows_collapse_to_footnote_weight(self) -> None:
+        items = _from_breakdown_region(self.SAMPLE, "F26")
+        pooled = next(item for item in items if "best two" in item["name"])
+        self.assertEqual(pooled["weight_pct"], 7)
+        self.assertEqual(sum(item["weight_pct"] or 0 for item in items), 52)
+
+    def test_stops_before_footnotes(self) -> None:
+        items = _from_breakdown_region(self.SAMPLE, "F26")
+        for item in items:
+            self.assertNotIn("drop two lowest", item["name"].lower())
+            self.assertNotIn("Logbook", item["name"])
+
+    def test_rejects_footnote_scrape(self) -> None:
+        junk = [
+            {
+                "name": "mplete' and 'Fail' resulting in a deduction",
+                "weight_pct": 25,
+            },
+            {"name": "Peer Evaluations. (", "weight_pct": 50},
+            {"name": "w words). Additional evidence", "weight_pct": 100},
+        ]
+        self.assertFalse(parse_looks_usable(junk))
 
 
 if __name__ == "__main__":
