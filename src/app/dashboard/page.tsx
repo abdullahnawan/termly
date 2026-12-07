@@ -3,6 +3,8 @@ import { redirect } from "next/navigation";
 
 import { CalendarFeed } from "@/components/CalendarFeed";
 import { CourseListItem } from "@/components/CourseListItem";
+import { DeleteAccountPanel } from "@/components/DeleteAccountPanel";
+import { SiteFooter } from "@/components/SiteFooter";
 import { env } from "@/lib/env";
 import { one } from "@/lib/one";
 import {
@@ -192,7 +194,11 @@ export default async function DashboardPage() {
         </section>
 
         {feedUrl && <CalendarFeed feedUrl={feedUrl} />}
+
+        <DeleteAccountPanel />
       </main>
+
+      <SiteFooter />
     </div>
   );
 }

@@ -1,6 +1,8 @@
 import Link from "next/link";
 import { Suspense } from "react";
 
+import { DeletedBanner } from "@/components/DeletedBanner";
+import { SiteFooter } from "@/components/SiteFooter";
 import { TermGrid } from "@/components/TermGrid";
 import { WaitlistForm } from "@/components/WaitlistForm";
 import { getUser } from "@/lib/supabase/server";
@@ -29,6 +31,10 @@ export default function LandingPage() {
       </header>
 
       <main className="mx-auto w-full max-w-[64rem] flex-1 px-4 sm:px-6">
+        <Suspense fallback={null}>
+          <DeletedBanner />
+        </Suspense>
+
         {/* ------------------------------------------------------------- hero */}
         <section className="pb-12 pt-10 sm:pb-16 sm:pt-14">
           <h1 className="max-w-[26ch] font-display text-[2.25rem] font-semibold leading-[1.05] tracking-tight text-ink sm:text-[3.25rem]">
@@ -121,15 +127,7 @@ export default function LandingPage() {
         </section>
       </main>
 
-      <footer className="border-t border-rule-soft">
-        <div className="mx-auto flex max-w-[64rem] flex-col gap-1.5 px-4 py-5 text-[0.8125rem] text-ink-faint sm:flex-row sm:items-center sm:justify-between sm:px-6">
-          <p>
-            Being built in the open — sign-in and the waitlist are live.
-            Syllabus Sync is next.
-          </p>
-          <p>Guelph, Ontario</p>
-        </div>
-      </footer>
+      <SiteFooter note="Being built in the open — Guelph, Ontario." />
     </div>
   );
 }

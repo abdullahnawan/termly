@@ -1,6 +1,6 @@
 # Termly — progress
 
-Last updated 2026-11-21 (Phase 3 complete; audit fixes). This is the plan of record.
+Last updated 2026-12-06 (privacy/terms/support + delete-my-data). This is the plan of record.
 `README.md`, `termly-instructions.md` and `syllabussync-instructions.md` were rewritten
 on 2026-11-19 to match the one-feature scope.
 
@@ -125,10 +125,13 @@ per student per term and will never come near them. The cost is OAuth review.
 
 ### Phase 5 — Launch readiness
 
-Grade calculator ("you need X% on the final", drop-lowest rules, over-100% stated plainly),
-crunch-week warnings (ISO week grouping, 3+ items or 40%+ total weight, 14 days out),
-dashboard showing the next 14 days, **delete-my-data** before any public launch, mobile polish
-to Lighthouse 90+. Tests for the calculator and the week grouping.
+- [x] Privacy policy (`/privacy`), terms (`/terms`), support (`/support`), footer links
+- [x] **Delete my data** on the dashboard — Termly Google calendar, outline PDFs, waitlist
+      email, then auth user (cascades profile/courses/assessments/tokens)
+- [ ] Grade calculator ("you need X% on the final", drop-lowest rules, over-100% stated plainly)
+- [ ] Crunch-week warnings (ISO week grouping, 3+ items or 40%+ total weight, 14 days out)
+- [ ] Dashboard showing the next 14 days
+- [ ] Mobile polish to Lighthouse 90+. Tests for the calculator and the week grouping.
 
 ## Decisions waiting on you
 

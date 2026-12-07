@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Suspense } from "react";
 
 import { GoogleSignInButton } from "@/components/GoogleSignInButton";
+import { SiteFooter } from "@/components/SiteFooter";
 
 export const metadata = { title: "Sign in — Termly" };
 
@@ -42,9 +43,26 @@ export default function LoginPage(props: PageProps<"/login">) {
         <p className="mt-5 text-[0.8125rem] leading-relaxed text-ink-faint">
           Termly gets your name, email, and permission to create a separate
           “Termly” calendar for confirmed deadlines. It can’t read your mail,
-          your files, or your existing calendars.
+          your files, or your existing calendars. By continuing you agree to
+          the{" "}
+          <Link
+            href="/terms"
+            className="text-cool underline decoration-rule underline-offset-4 hover:decoration-cool"
+          >
+            terms
+          </Link>{" "}
+          and{" "}
+          <Link
+            href="/privacy"
+            className="text-cool underline decoration-rule underline-offset-4 hover:decoration-cool"
+          >
+            privacy policy
+          </Link>
+          .
         </p>
       </main>
+
+      <SiteFooter />
     </div>
   );
 }

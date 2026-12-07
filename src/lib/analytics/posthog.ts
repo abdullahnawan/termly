@@ -23,6 +23,7 @@ export const EVENTS = {
   calendarFeedCopied: "calendar_feed_copied",
   courseEdited: "course_edited",
   courseDeleted: "course_deleted",
+  accountDeleteStarted: "account_delete_started",
 } as const;
 
 export type EventName = (typeof EVENTS)[keyof typeof EVENTS];

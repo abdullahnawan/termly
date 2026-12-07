@@ -209,3 +209,53 @@ export async function deleteCourseGoogleEvents(args: {
 
   return { ok: true };
 }
+
+/**
+ * Deletes every Termly-written event, then the secondary "Termly" calendar
+ * itself. Used by delete-my-data before the auth user is removed.
+ */
+export async function deleteTermlyCalendar(args: {
+  userId: string;
+}): Promise<{ ok: boolean; reason?: string }> {
+  const accessToken = await getGoogleAccessToken(args.userId);
+  if (!accessToken) {
+    return { ok: false, reason: "no_google_token" };
+  }
+
+  const calendarId = await getStoredCalendarId(args.userId);
+  if (!calendarId) {
+    return { ok: false, reason: "no_calendar" };
+  }
+
+  const admin = createAdminClient();
+  const { data: rows } = await admin
+    .from("assessments")
+    .select("google_event_id")
+    .eq("user_id", args.userId)
+    .not("google_event_id", "is", null);
+
+  for (const row of rows ?? []) {
+    const eventId = row.google_event_id;
+    if (!eventId) continue;
+    const deleted = await googleFetch(
+      accessToken,
+      `/calendars/${encodeURIComponent(calendarId)}/events/${encodeURIComponent(eventId)}`,
+      { method: "DELETE" },
+    );
+    if (!deleted.ok && deleted.status !== 404 && deleted.status !== 410) {
+      console.error("delete calendar event failed", await deleted.text());
+    }
+  }
+
+  const removed = await googleFetch(
+    accessToken,
+    `/calendars/${encodeURIComponent(calendarId)}`,
+    { method: "DELETE" },
+  );
+  if (!removed.ok && removed.status !== 404 && removed.status !== 410) {
+    console.error("delete Termly calendar failed", await removed.text());
+    return { ok: false, reason: "calendar_delete_failed" };
+  }
+
+  return { ok: true };
+}
