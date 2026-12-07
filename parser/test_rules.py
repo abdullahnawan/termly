@@ -6,6 +6,7 @@ import unittest
 
 from parser.baseline import _from_breakdown_region, parse_looks_usable
 from parser.dates import date_following, parse_single_date, parse_single_time
+from parser.details import detail_blocks, due_from_body
 from parser.rows import column_index, row_to_assessment
 from parser.classify import assessment_type
 
@@ -95,11 +96,10 @@ Log Books
         quiz = next(item for item in items if "AutoCAD" in item["name"])
         self.assertEqual(quiz["weight_pct"], 15)
 
-    def test_star_rows_collapse_to_footnote_weight(self) -> None:
+    def test_star_rows_kept_individually(self) -> None:
         items = _from_breakdown_region(self.SAMPLE, "F26")
-        pooled = next(item for item in items if "best two" in item["name"])
-        self.assertEqual(pooled["weight_pct"], 7)
-        self.assertEqual(sum(item["weight_pct"] or 0 for item in items), 52)
+        stars = [item for item in items if "Reflection #" in item["name"] and item["weight_pct"] is None]
+        self.assertGreaterEqual(len(stars), 3)
 
     def test_stops_before_footnotes(self) -> None:
         items = _from_breakdown_region(self.SAMPLE, "F26")
@@ -117,6 +117,38 @@ Log Books
             {"name": "w words). Additional evidence", "weight_pct": 100},
         ]
         self.assertFalse(parse_looks_usable(junk))
+
+
+class DetailDates(unittest.TestCase):
+    def test_due_by_weekday_month_day(self) -> None:
+        date, time = due_from_body(
+            "Individual Assessment. Submit in Feedback Fruits, by 11:59 pm\n"
+            "DUE: Reflection due by Sunday, September 27\n",
+            "F26",
+        )
+        self.assertEqual(date, "2026-09-27")
+        self.assertEqual(time, "23:59")
+
+    def test_week_span_stays_blank(self) -> None:
+        date, _time = due_from_body(
+            "DUE: Quiz takes place during the Computer Lab in Week 8 (Nov 2 - 6)\n",
+            "F26",
+        )
+        self.assertIsNone(date)
+
+    def test_blocks_split_on_outcomes(self) -> None:
+        region = (
+            "Quizzes\n"
+            "Entrance Survey (Required) n/a\n"
+            "DUE: October 1, 2026\n"
+            "Course Learning Outcomes Assessed: 7\n"
+            "Critical Reflection 1 *\n"
+            "DUE: Reflection due by Sunday, September 27\n"
+            "Course Learning Outcomes Assessed: 8\n"
+        )
+        blocks = detail_blocks(region)
+        self.assertEqual(len(blocks), 2)
+        self.assertEqual(blocks[0][0], "Entrance Survey (Required)")
 
 
 if __name__ == "__main__":

@@ -13,6 +13,7 @@ from pathlib import Path
 
 from parser.classify import assessment_type
 from parser.dates import date_following, parse_single_date, parse_single_time
+from parser.details import apply_detail_dates
 from parser.rows import clean, column_index, row_to_assessment
 
 MODEL = "rules-1"
@@ -178,40 +179,9 @@ _POOL_WORTH = re.compile(
 )
 
 
-def _collapse_star_pool(items: list[dict], region: str) -> list[dict]:
-    """Turn drop-lowest '*' rows into one weighted row when the footnote says so."""
-    worth = _POOL_WORTH.search(region)
-    if not worth:
-        return items
-    stars = [
-        index
-        for index, item in enumerate(items)
-        if item.get("weight_pct") is None and str(item.get("source_quote", "")).endswith("· *")
-    ]
-    if len(stars) < 2:
-        return items
-    first = stars[0]
-    names = [items[index]["name"] for index in stars]
-    pooled = {
-        "name": f"{names[0]} … {names[-1]} (best two)"[:200],
-        "type": assessment_type(names[0]),
-        "due_date": None,
-        "due_time": None,
-        "weight_pct": float(worth.group(1)),
-        "confidence": 0.72,
-        "source_quote": clean(worth.group(0))[:500],
-    }
-    skip = set(stars)
-    out: list[dict] = []
-    inserted = False
-    for index, item in enumerate(items):
-        if index in skip:
-            if not inserted:
-                out.append(pooled)
-                inserted = True
-            continue
-        out.append(item)
-    return out
+def _drop_lowest_note(region: str) -> str | None:
+    match = _POOL_WORTH.search(region)
+    return clean(match.group(0))[:500] if match else None
 
 
 def _from_breakdown_region(region: str, term: str) -> list[dict]:
@@ -260,7 +230,7 @@ def _from_breakdown_region(region: str, term: str) -> list[dict]:
         )
         if item:
             found.append(item)
-    return _collapse_star_pool(found, region)
+    return found
 
 
 def _from_percent_scrape(text: str, term: str) -> list[dict]:
@@ -357,9 +327,36 @@ def parse_pdf(path: str | Path) -> dict:
             "Try a different PDF export, or enter the deadlines on the review "
             "screen after a classmate confirms the course."
         )
+    breakdown = _slice(text, "Assessment Breakdown", _REGION_ENDS)
+    # Drop-lowest "*" rows have no individual weight; credit the footnote pool
+    # once so the review screen still sums near 100%. Do this before dates so
+    # source_quote still ends with "· *".
+    worth = _POOL_WORTH.search(breakdown or "")
+    if worth:
+        stars = [
+            item
+            for item in assessments
+            if item.get("weight_pct") is None
+            and str(item.get("source_quote", "")).endswith("· *")
+        ]
+        if stars:
+            stars[0]["weight_pct"] = float(worth.group(1))
+            stars[0]["source_quote"] = (
+                f"{stars[0]['source_quote']} · pool {worth.group(1)}%"
+            )[:500]
+
+    details = _slice(
+        text,
+        "Assessment Details",
+        ("Grading Schemes", "Last Day to Drop", "Course Grading Policies", "University Policies"),
+    )
+    apply_detail_dates(assessments, details, term)
     _apply_final(assessments, text, term)
     notes = clean(_slice(text, "Grading Schemes", ("Last Day to Drop", "Course Grading Policies")))
     notes = re.sub(r"^Grading Schemes\s*", "", notes).strip()
+    drop_note = _drop_lowest_note(breakdown or "")
+    if drop_note:
+        notes = f"{drop_note}\n{notes}".strip() if notes else drop_note
     return {
         "course_code": code,
         "course_title": _title(text, code)[:200],
