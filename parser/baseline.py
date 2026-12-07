@@ -350,7 +350,7 @@ def parse_pdf(path: str | Path) -> dict:
         "Assessment Details",
         ("Grading Schemes", "Last Day to Drop", "Course Grading Policies", "University Policies"),
     )
-    apply_detail_dates(assessments, details, term)
+    apply_detail_dates(assessments, details, term, full_text=text)
     _apply_final(assessments, text, term)
     notes = clean(_slice(text, "Grading Schemes", ("Last Day to Drop", "Course Grading Policies")))
     notes = re.sub(r"^Grading Schemes\s*", "", notes).strip()

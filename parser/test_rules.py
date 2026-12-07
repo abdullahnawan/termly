@@ -6,7 +6,7 @@ import unittest
 
 from parser.baseline import _from_breakdown_region, parse_looks_usable
 from parser.dates import date_following, parse_single_date, parse_single_time
-from parser.details import detail_blocks, due_from_body
+from parser.details import detail_blocks, due_from_body, resolve_due_text, week_windows
 from parser.rows import column_index, row_to_assessment
 from parser.classify import assessment_type
 
@@ -129,10 +129,48 @@ class DetailDates(unittest.TestCase):
         self.assertEqual(date, "2026-09-27")
         self.assertEqual(time, "23:59")
 
-    def test_week_span_stays_blank(self) -> None:
+    def test_week_span_resolves_to_lab_day(self) -> None:
         date, _time = due_from_body(
             "DUE: Quiz takes place during the Computer Lab in Week 8 (Nov 2 - 6)\n",
             "F26",
+        )
+        self.assertEqual(date, "2026-11-02")
+
+    def test_days_after_week_lab(self) -> None:
+        weeks = week_windows("Week 7 (Oct. 26 - 30)", "F26")
+        schedule = [("2026-10-26", "AutoCAD 4 - Section Views Project Prototype Demonstration")]
+        date = resolve_due_text(
+            "Report due 2 days after Week 7 Design Lab",
+            "F26",
+            weeks=weeks,
+            schedule=schedule,
+        )
+        self.assertEqual(date, "2026-10-28")
+
+    def test_one_week_after_lab_colon_week(self) -> None:
+        weeks = week_windows("Week 3: Sep. 27 - Oct. 2", "F26")
+        date = resolve_due_text(
+            "Sketch is due one week after the computer lab (in Week 3: Sep. 27 - Oct. 2)",
+            "F26",
+            weeks=weeks,
+            schedule=[("2026-09-21", "Hand Sketch – Perspective")],
+        )
+        self.assertEqual(date, "2026-09-28")
+        # Without a schedule row, fall back to week-start + 7 days.
+        fallback = resolve_due_text(
+            "Sketch is due one week after the computer lab (in Week 3: Sep. 27 - Oct. 2)",
+            "F26",
+            weeks=weeks,
+            schedule=[],
+        )
+        self.assertEqual(fallback, "2026-10-04")
+
+    def test_registrar_stays_blank(self) -> None:
+        date = resolve_due_text(
+            "As set by Registrar. Location: In-person",
+            "F26",
+            weeks={},
+            schedule=[],
         )
         self.assertIsNone(date)
 

@@ -75,6 +75,13 @@ def _year_for(month: int, term: str) -> int:
     return year
 
 
+def iso_from_month_day(month: int, day: int, term: str) -> str | None:
+    if not (1 <= month <= 12 and 1 <= day <= 31):
+        return None
+    year = _year_for(month, term)
+    return f"{year:04d}-{month:02d}-{day:02d}"
+
+
 def parse_single_date(text: str, term: str) -> str | None:
     """One concrete date, or None when the cell is blank, vague, or several dates."""
     if text is None:
