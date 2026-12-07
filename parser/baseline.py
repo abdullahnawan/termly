@@ -200,7 +200,7 @@ def _apply_final(assessments: list[dict], text: str, term: str) -> None:
             continue
         if date:
             item["due_date"] = date
-            item["source_quote"] = (item["source_quote"] + f" · Date: {date}")[:240]
+            item["source_quote"] = (item["source_quote"] + f" · Date: {date}")[:500]
         if time and not item["due_time"]:
             item["due_time"] = time
         break
@@ -218,7 +218,7 @@ def parse_pdf(path: str | Path) -> dict:
     notes = re.sub(r"^Grading Schemes\s*", "", notes).strip()
     return {
         "course_code": code,
-        "course_title": _title(text, code),
+        "course_title": _title(text, code)[:200],
         "term": term,
         "assessments": assessments,
         "grading_notes": notes[:500] or None,

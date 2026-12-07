@@ -76,11 +76,12 @@ def row_to_assessment(
         return None
     quote = " · ".join(part for part in (name, weight_text, due_text) if part)
     return {
-        "name": name,
+        # Zod + the review UI cap names at 200; long PDF cells get clipped.
+        "name": name[:200],
         "type": assessment_type(name),
         "due_date": parse_single_date(due_text, term),
         "due_time": parse_single_time(due_text),
         "weight_pct": weight,
         "confidence": confidence,
-        "source_quote": quote[:240],
+        "source_quote": quote[:500],
     }

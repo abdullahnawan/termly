@@ -20,14 +20,22 @@ const isoDate = z.string().regex(/^\d{4}-\d{2}-\d{2}$/, "Use YYYY-MM-DD.");
 const clockTime = z.string().regex(/^\d{2}:\d{2}$/, "Use HH:MM.");
 
 export const parsedAssessmentSchema = z.object({
-  name: z.string().trim().min(1).max(200),
+  name: z
+    .string()
+    .trim()
+    .min(1)
+    .max(200, "Assessment name is too long (max 200 characters)."),
   type: assessmentTypeSchema,
   due_date: isoDate.nullable(),
   due_time: clockTime.nullable(),
   /** Null when the outline never states a weight. Over 100 is allowed; the review screen flags it. */
   weight_pct: z.number().min(0).max(1000).nullable(),
   confidence: z.number().min(0).max(1),
-  source_quote: z.string().trim().min(1).max(500),
+  source_quote: z
+    .string()
+    .trim()
+    .min(1)
+    .max(500, "Source quote is too long (max 500 characters)."),
 });
 
 export const parsedSyllabusSchema = z.object({
@@ -35,7 +43,11 @@ export const parsedSyllabusSchema = z.object({
     .string()
     .trim()
     .regex(/^[A-Z]{2,6}\*\d{4}$/, "Course code looks like CIS*1250."),
-  course_title: z.string().trim().min(1).max(200),
+  course_title: z
+    .string()
+    .trim()
+    .min(1)
+    .max(200, "Course title is too long (max 200 characters)."),
   term: z.string().regex(/^[FWS]\d{2}$/, "Term looks like F25."),
   assessments: z.array(parsedAssessmentSchema).min(1),
   grading_notes: z.string().trim().max(500).nullable(),

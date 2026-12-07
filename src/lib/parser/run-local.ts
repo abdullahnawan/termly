@@ -14,6 +14,49 @@ import {
 
 const PARSE_TIMEOUT_MS = 60_000;
 
+/** Clip long PDF cells so Zod max lengths don't fail the whole parse. */
+function clipParsedPayload(value: unknown): unknown {
+  if (!value || typeof value !== "object") return value;
+  const root = value as Record<string, unknown>;
+  const assessments = Array.isArray(root.assessments)
+    ? root.assessments.map((row) => {
+        if (!row || typeof row !== "object") return row;
+        const item = row as Record<string, unknown>;
+        return {
+          ...item,
+          name:
+            typeof item.name === "string" ? item.name.slice(0, 200) : item.name,
+          source_quote:
+            typeof item.source_quote === "string"
+              ? item.source_quote.slice(0, 500)
+              : item.source_quote,
+        };
+      })
+    : root.assessments;
+  return {
+    ...root,
+    course_title:
+      typeof root.course_title === "string"
+        ? root.course_title.slice(0, 200)
+        : root.course_title,
+    grading_notes:
+      typeof root.grading_notes === "string"
+        ? root.grading_notes.slice(0, 500)
+        : root.grading_notes,
+    assessments,
+  };
+}
+
+function validateParsed(json: unknown): ParsedSyllabus {
+  const parsed = parsedSyllabusSchema.safeParse(clipParsedPayload(json));
+  if (!parsed.success) {
+    throw new Error(
+      parsed.error.issues[0]?.message ?? "The parser output failed validation.",
+    );
+  }
+  return parsed.data;
+}
+
 function pythonBin(repoRoot: string): string | null {
   const win = path.join(repoRoot, "parser", ".venv", "Scripts", "python.exe");
   const unix = path.join(repoRoot, "parser", ".venv", "bin", "python");
@@ -83,13 +126,7 @@ async function runViaHttp(pdfBytes: Buffer): Promise<ParsedSyllabus> {
     throw new Error(message);
   }
 
-  const parsed = parsedSyllabusSchema.safeParse(json);
-  if (!parsed.success) {
-    throw new Error(
-      parsed.error.issues[0]?.message ?? "The parser output failed validation.",
-    );
-  }
-  return parsed.data;
+  return validateParsed(json);
 }
 
 async function runViaSpawn(pdfPath: string): Promise<ParsedSyllabus> {
@@ -146,13 +183,7 @@ async function runViaSpawn(pdfPath: string): Promise<ParsedSyllabus> {
     throw new Error("The parser returned something that isn't JSON.");
   }
 
-  const parsed = parsedSyllabusSchema.safeParse(json);
-  if (!parsed.success) {
-    throw new Error(
-      parsed.error.issues[0]?.message ?? "The parser output failed validation.",
-    );
-  }
-  return parsed.data;
+  return validateParsed(json);
 }
 
 /** Runs the rules baseline on PDF bytes (local venv, else Vercel /api/parse). */
