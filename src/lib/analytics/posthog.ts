@@ -21,6 +21,8 @@ export const EVENTS = {
   assessmentEdited: "assessment_edited",
   assessmentsConfirmed: "assessments_confirmed",
   calendarFeedCopied: "calendar_feed_copied",
+  courseEdited: "course_edited",
+  courseDeleted: "course_deleted",
 } as const;
 
 export type EventName = (typeof EVENTS)[keyof typeof EVENTS];

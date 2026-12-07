@@ -161,3 +161,51 @@ export async function syncCourseToGoogle(args: {
 
   return { ok: true };
 }
+
+/**
+ * Removes Termly calendar events for a course. Call before deleting the
+ * course (or its assessments) so Google doesn't keep orphans.
+ */
+export async function deleteCourseGoogleEvents(args: {
+  userId: string;
+  courseId: string;
+}): Promise<{ ok: boolean; reason?: string }> {
+  const accessToken = await getGoogleAccessToken(args.userId);
+  if (!accessToken) {
+    return { ok: false, reason: "no_google_token" };
+  }
+
+  const calendarId = await getStoredCalendarId(args.userId);
+  if (!calendarId) {
+    return { ok: false, reason: "no_calendar" };
+  }
+
+  const admin = createAdminClient();
+  const { data: rows, error } = await admin
+    .from("assessments")
+    .select("id, google_event_id")
+    .eq("course_id", args.courseId)
+    .eq("user_id", args.userId)
+    .not("google_event_id", "is", null);
+
+  if (error || !rows) {
+    return { ok: false, reason: "load_failed" };
+  }
+
+  for (const row of rows) {
+    const eventId = row.google_event_id;
+    if (!eventId) continue;
+
+    const deleted = await googleFetch(
+      accessToken,
+      `/calendars/${encodeURIComponent(calendarId)}/events/${encodeURIComponent(eventId)}`,
+      { method: "DELETE" },
+    );
+    // 404/410 = already gone — treat as success.
+    if (!deleted.ok && deleted.status !== 404 && deleted.status !== 410) {
+      console.error("delete calendar event failed", await deleted.text());
+    }
+  }
+
+  return { ok: true };
+}

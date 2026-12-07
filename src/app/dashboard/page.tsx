@@ -2,6 +2,7 @@ import Link from "next/link";
 import { redirect } from "next/navigation";
 
 import { CalendarFeed } from "@/components/CalendarFeed";
+import { CourseListItem } from "@/components/CourseListItem";
 import { env } from "@/lib/env";
 import { one } from "@/lib/one";
 import {
@@ -61,7 +62,9 @@ export default async function DashboardPage() {
 
   const { data: outlines } = await supabase
     .from("syllabi")
-    .select("id, parse_status, created_at, courses(course_code, title, term)")
+    .select(
+      "id, parse_status, created_at, courses(id, course_code, title, term)",
+    )
     .eq("user_id", user.id)
     .order("created_at", { ascending: false });
 
@@ -171,42 +174,17 @@ export default async function DashboardPage() {
             <ul className="mt-5 border-t border-rule-soft">
               {termOutlines.map((row) => {
                 const course = one(row.courses);
+                if (!course) return null;
                 return (
-                  <li
+                  <CourseListItem
                     key={row.id}
-                    className="flex flex-col gap-1 border-b border-rule-soft py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6"
-                  >
-                    <div className="min-w-0">
-                      <p className="font-mono text-[0.9375rem] text-ink">
-                        {course?.course_code ?? "Course"}
-                      </p>
-                      {course?.title && (
-                        <p className="mt-0.5 text-[0.875rem] text-ink-soft">
-                          {course.title}
-                        </p>
-                      )}
-                    </div>
-                    <span className="shrink-0 text-[0.8125rem] text-ink-faint">
-                      {row.parse_status === "pending" ||
-                      row.parse_status === "failed" ? (
-                        <Link
-                          href={`/syllabus/${row.id}`}
-                          className="text-cool underline decoration-rule underline-offset-4 hover:decoration-cool"
-                        >
-                          {statusLabel(row.parse_status)}
-                        </Link>
-                      ) : row.parse_status === "parsed" ? (
-                        <Link
-                          href={`/syllabus/${row.id}/review`}
-                          className="text-cool underline decoration-rule underline-offset-4 hover:decoration-cool"
-                        >
-                          {statusLabel(row.parse_status)}
-                        </Link>
-                      ) : (
-                        statusLabel(row.parse_status)
-                      )}
-                    </span>
-                  </li>
+                    courseId={course.id}
+                    courseCode={course.course_code}
+                    title={course.title}
+                    syllabusId={row.id}
+                    parseStatus={row.parse_status}
+                    statusLabel={statusLabel(row.parse_status)}
+                  />
                 );
               })}
             </ul>
