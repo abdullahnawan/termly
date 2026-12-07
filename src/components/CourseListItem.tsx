@@ -56,7 +56,7 @@ export function CourseListItem({
         </Link>
       );
     }
-    return <span>{statusLabel}</span>;
+    return <span className="text-ink-faint">{statusLabel}</span>;
   }
 
   function save() {
@@ -93,7 +93,7 @@ export function CourseListItem({
 
   if (editing) {
     return (
-      <li className="border-b border-rule-soft py-3.5">
+      <li className="border-b border-rule-soft py-4">
         <div className="grid max-w-[28rem] gap-3">
           <label className="grid gap-1">
             <span className="text-[0.75rem] text-ink-faint">Course code</span>
@@ -119,7 +119,7 @@ export function CourseListItem({
               type="button"
               onClick={save}
               disabled={pending}
-              className="rounded-sm bg-ink px-3 py-1.5 font-display text-[0.8125rem] font-medium text-paper transition-colors hover:bg-ink-soft disabled:opacity-60"
+              className="rounded-sm bg-ink px-3.5 py-2 font-display text-[0.875rem] font-medium text-paper transition-colors hover:bg-ink-soft disabled:opacity-60"
             >
               {pending ? "Saving…" : "Save"}
             </button>
@@ -132,7 +132,7 @@ export function CourseListItem({
                 setError(null);
               }}
               disabled={pending}
-              className="rounded-sm border border-rule bg-paper-raised px-3 py-1.5 font-display text-[0.8125rem] font-medium text-ink transition-colors hover:border-ink-faint disabled:opacity-60"
+              className="rounded-sm border border-rule bg-paper-raised px-3.5 py-2 font-display text-[0.875rem] font-medium text-ink transition-colors hover:border-ink-faint disabled:opacity-60"
             >
               Cancel
             </button>
@@ -147,67 +147,79 @@ export function CourseListItem({
     );
   }
 
-  return (
-    <li className="flex flex-col gap-2 border-b border-rule-soft py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6">
-      <div className="min-w-0">
+  if (confirmingDelete) {
+    return (
+      <li className="border-b border-rule-soft py-4">
         <p className="font-mono text-[0.9375rem] text-ink">{courseCode}</p>
-        {title && (
-          <p className="mt-0.5 text-[0.875rem] text-ink-soft">{title}</p>
-        )}
-        <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-[0.8125rem]">
+        <p className="mt-2 max-w-[48ch] text-[0.875rem] text-ink-soft">
+          Delete this course, its outline, assessments, and Termly calendar
+          events?
+        </p>
+        <div className="mt-3 flex flex-wrap gap-2">
           <button
             type="button"
-            onClick={() => {
-              setConfirmingDelete(false);
-              setEditing(true);
-              setError(null);
-            }}
-            className="text-cool underline decoration-rule underline-offset-4 hover:decoration-cool"
+            onClick={remove}
+            disabled={pending}
+            className="rounded-sm bg-load px-3.5 py-2 font-display text-[0.875rem] font-medium text-paper transition-colors hover:opacity-90 disabled:opacity-60"
           >
-            Edit
+            {pending ? "Deleting…" : "Delete course"}
           </button>
-          {confirmingDelete ? (
-            <>
-              <span className="text-ink-faint">Delete this course and its calendar events?</span>
-              <button
-                type="button"
-                onClick={remove}
-                disabled={pending}
-                className="text-load underline decoration-rule underline-offset-4 hover:decoration-load disabled:opacity-60"
-              >
-                {pending ? "Deleting…" : "Confirm delete"}
-              </button>
-              <button
-                type="button"
-                onClick={() => setConfirmingDelete(false)}
-                disabled={pending}
-                className="text-ink-faint underline decoration-rule underline-offset-4 hover:decoration-cool disabled:opacity-60"
-              >
-                Cancel
-              </button>
-            </>
-          ) : (
-            <button
-              type="button"
-              onClick={() => {
-                setConfirmingDelete(true);
-                setError(null);
-              }}
-              className="text-ink-faint underline decoration-rule underline-offset-4 hover:decoration-cool"
-            >
-              Delete
-            </button>
-          )}
+          <button
+            type="button"
+            onClick={() => setConfirmingDelete(false)}
+            disabled={pending}
+            className="rounded-sm border border-rule bg-paper-raised px-3.5 py-2 font-display text-[0.875rem] font-medium text-ink transition-colors hover:border-ink-faint disabled:opacity-60"
+          >
+            Cancel
+          </button>
         </div>
         {error && (
-          <p role="alert" className="mt-1.5 text-[0.8125rem] text-load">
+          <p role="alert" className="mt-2 text-[0.8125rem] text-load">
             {error}
           </p>
         )}
+      </li>
+    );
+  }
+
+  return (
+    <li className="border-b border-rule-soft py-4">
+      <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between sm:gap-6">
+        <div className="min-w-0">
+          <p className="font-mono text-[0.9375rem] text-ink">{courseCode}</p>
+          {title && (
+            <p className="mt-0.5 text-[0.875rem] text-ink-soft">{title}</p>
+          )}
+          <p className="mt-1.5 text-[0.8125rem]">{statusControl()}</p>
+        </div>
+        <div className="flex shrink-0 flex-wrap gap-2">
+          <button
+            type="button"
+            onClick={() => {
+              setEditing(true);
+              setError(null);
+            }}
+            className="rounded-sm border border-rule bg-paper-raised px-3.5 py-2 font-display text-[0.875rem] font-medium text-ink transition-colors hover:border-ink-faint"
+          >
+            Edit
+          </button>
+          <button
+            type="button"
+            onClick={() => {
+              setConfirmingDelete(true);
+              setError(null);
+            }}
+            className="rounded-sm border border-rule bg-paper-raised px-3.5 py-2 font-display text-[0.875rem] font-medium text-ink transition-colors hover:border-ink-faint"
+          >
+            Delete
+          </button>
+        </div>
       </div>
-      <span className="shrink-0 text-[0.8125rem] text-ink-faint">
-        {statusControl()}
-      </span>
+      {error && (
+        <p role="alert" className="mt-2 text-[0.8125rem] text-load">
+          {error}
+        </p>
+      )}
     </li>
   );
 }
