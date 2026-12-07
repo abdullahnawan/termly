@@ -24,10 +24,24 @@ function pythonBin(repoRoot: string): string | null {
 
 function parseApiUrl(): string | null {
   if (process.env.PARSE_API_URL) return process.env.PARSE_API_URL;
-  // On Vercel the Python function lives at /api/parse beside the Next app.
-  if (process.env.VERCEL_URL) return `https://${process.env.VERCEL_URL}/api/parse`;
-  if (process.env.VERCEL) return `${env.NEXT_PUBLIC_SITE_URL}/api/parse`;
+  // Prefer the public site URL. VERCEL_URL is the deployment hostname and
+  // often sits behind Vercel Authentication, which returns HTML to server
+  // fetches — that showed up as "isn't JSON" on confirm/parse.
+  if (process.env.VERCEL || process.env.VERCEL_URL) {
+    return `${env.NEXT_PUBLIC_SITE_URL.replace(/\/$/, "")}/api/parse`;
+  }
   return null;
+}
+
+function parseRequestHeaders(): HeadersInit {
+  const headers: Record<string, string> = {
+    "content-type": "application/pdf",
+  };
+  const bypass = process.env.VERCEL_AUTOMATION_BYPASS_SECRET;
+  if (bypass) {
+    headers["x-vercel-protection-bypass"] = bypass;
+  }
+  return headers;
 }
 
 async function runViaHttp(pdfBytes: Buffer): Promise<ParsedSyllabus> {
@@ -40,7 +54,7 @@ async function runViaHttp(pdfBytes: Buffer): Promise<ParsedSyllabus> {
 
   const response = await fetch(url, {
     method: "POST",
-    headers: { "content-type": "application/pdf" },
+    headers: parseRequestHeaders(),
     body: new Uint8Array(pdfBytes),
     signal: AbortSignal.timeout(PARSE_TIMEOUT_MS),
   });
@@ -50,7 +64,12 @@ async function runViaHttp(pdfBytes: Buffer): Promise<ParsedSyllabus> {
   try {
     json = JSON.parse(raw);
   } catch {
-    throw new Error("The parser returned something that isn't JSON.");
+    const hint = raw.trimStart().startsWith("<")
+      ? " Got an HTML page instead (often Vercel auth or a wrong URL)."
+      : ` First bytes: ${JSON.stringify(raw.slice(0, 120))}`;
+    throw new Error(
+      `The parser returned something that isn't JSON (HTTP ${response.status}).${hint}`,
+    );
   }
 
   if (!response.ok) {
