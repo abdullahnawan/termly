@@ -75,6 +75,9 @@ Name Weighting (%)
 Entrance Survey (REQUIRED, INDIVIDUAL) 0
 Lab Quiz 1 - AutoCAD (INDIVIDUAL) 15
 Critical Reflection #1 & Feedback (INDIVIDUAL) *
+Critical Reflection #2 & Feedback (INDIVIDUAL) *
+Critical Reflection #3 & Feedback (INDIVIDUAL) *
+Critical Reflection #4 & Feedback (INDIVIDUAL) *
 Critical Reflection #5 & Feedback (INDIVIDUAL) 5
 Final Exam (INDIVIDUAL) 25
 Total 100
