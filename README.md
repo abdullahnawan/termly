@@ -28,7 +28,7 @@ Two things worth knowing about the design:
 
 **The review screen is not optional.** A parser that is wrong about a date is worse than no parser, because a student who trusts it misses an exam. Nothing reaches a calendar until a human has looked at it, and a vague date (`Week 7`, `TBA`) is left blank rather than guessed.
 
-**The parser is ours.** Extraction runs on a model trained and hosted here instead of a paid API, so an upload costs no money and there is nothing to pass on to students. It starts as layout rules over the PDF — tables, dates, percentages — and a learned layer goes on top only where the rules measurably miss. Every correction a student makes on the review screen is a labelled example of something the parser got wrong, which is where the training data for the next version comes from.
+**The parser is ours.** Extraction is a set of layout rules over the PDF (tables, dates, percentages) written for this project, not a paid API, so an upload costs no money and there is nothing to pass on to students. There is no trained model: the rules got 99.8% of fields right on 20 held-out University of Guelph outlines, so a learned layer was not added. Those outlines share one template, so that figure is not accuracy on syllabi in general. Every correction a student makes on the review screen is saved as a labelled example of something the parser got wrong.
 
 Termly used to be three features: this one, a work-checker and a degree planner. Cutting the other two was the best decision in the project — one thing that works beats three that half-work. The scope cut and what's left is in [PROGRESS.md](PROGRESS.md).
 
@@ -40,7 +40,7 @@ Termly used to be three features: this one, a work-checker and a degree planner.
 | --- | --- |
 | App | Next.js 16 (App Router), TypeScript, Tailwind v4 |
 | Database, auth, files | Supabase: Postgres, Google sign-in, row-level security |
-| Extraction | Python. `pdfplumber` for text and table structure, scikit-learn for the spans rules miss. Trained here, so a parse costs CPU and not dollars |
+| Extraction | Python. `pdfplumber` for text and table structure, plus layout rules. No ML model and no paid API, so a parse costs CPU and not dollars |
 | Calendar | Google Calendar API, with a per-user `.ics` feed as the fallback for Outlook and Apple, and for while OAuth review is pending |
 | Hosting | Vercel |
 | Analytics | PostHog |
